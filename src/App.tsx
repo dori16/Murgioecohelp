@@ -1,0 +1,145 @@
+import { useCallback, useEffect, useState } from 'react';
+import { useRegisterSW } from 'virtual:pwa-register/react';
+import { Icon, type IconName } from './components/Icon.tsx';
+import { Toaster, toast } from './components/ui.tsx';
+import { StreetPicker } from './components/StreetPicker.tsx';
+import { Today } from './views/Today.tsx';
+import { CalendarView } from './views/CalendarView.tsx';
+import { WasteView } from './views/WasteView.tsx';
+import { ReuseView } from './views/ReuseView.tsx';
+import { ContactsView } from './views/ContactsView.tsx';
+import { GamesView } from './views/GamesView.tsx';
+import { armLocalTimer } from './lib/notify.ts';
+import { getPrefs } from './lib/prefs.ts';
+
+export type Tab = 'oggi' | 'calendario' | 'rifiuti' | 'riuso' | 'gioca' | 'contatti';
+
+const TABS: { id: Tab; label: string; icon: IconName; mobile: boolean }[] = [
+  { id: 'oggi', label: 'Oggi', icon: 'moon', mobile: true },
+  { id: 'calendario', label: 'Calendario', icon: 'calendar', mobile: true },
+  { id: 'rifiuti', label: 'Rifiuti', icon: 'search', mobile: true },
+  { id: 'riuso', label: 'Riuso', icon: 'reuse', mobile: true },
+  { id: 'gioca', label: 'Gioca', icon: 'game', mobile: false },
+  { id: 'contatti', label: 'Contatti', icon: 'phone', mobile: true }
+];
+
+const ALIASES: Record<string, Tab> = {
+  calendar: 'calendario', ask: 'rifiuti', rifiutologo: 'rifiuti', game: 'gioca', giochi: 'gioca', contacts: 'contatti'
+};
+
+function tabFromUrl(): Tab {
+  const q = new URLSearchParams(location.search).get('tab') ?? location.hash.slice(1);
+  const t = (ALIASES[q] ?? q) as Tab;
+  return TABS.some((x) => x.id === t) ? t : 'oggi';
+}
+
+export function App() {
+  const [tab, setTab] = useState<Tab>(tabFromUrl);
+  const [picking, setPicking] = useState(false);
+
+  const go = useCallback((t: Tab) => {
+    setTab(t);
+    history.replaceState(null, '', t === 'oggi' ? '/' : `/?tab=${t}`);
+    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+  }, []);
+
+  useEffect(() => {
+    const onPop = () => setTab(tabFromUrl());
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+
+  // Il service worker apre /?tab=oggi al tocco della notifica
+  useEffect(() => {
+    if (!('serviceWorker' in navigator)) return;
+    const onMsg = () => setTab(tabFromUrl());
+    navigator.serviceWorker.addEventListener('controllerchange', onMsg);
+    return () => navigator.serviceWorker.removeEventListener('controllerchange', onMsg);
+  }, []);
+
+  const {
+    needRefresh: [needRefresh],
+    updateServiceWorker
+  } = useRegisterSW({
+    onRegisteredSW(_url, reg) {
+      armLocalTimer();
+      // controlla aggiornamenti ogni ora
+      if (reg) window.setInterval(() => void reg.update(), 60 * 60 * 1000);
+    },
+    onOfflineReady() {
+      toast('Pronta anche offline', 'ok');
+    }
+  });
+
+  useEffect(() => {
+    const onVisible = () => document.visibilityState === 'visible' && armLocalTimer();
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
+  }, []);
+
+  // primo avvio: chiedi la via
+  useEffect(() => {
+    if (!getPrefs().street && !localStorage.getItem('murgio.onboarded')) {
+      localStorage.setItem('murgio.onboarded', '1');
+      const id = window.setTimeout(() => setPicking(true), 600);
+      return () => window.clearTimeout(id);
+    }
+  }, []);
+
+  return (
+    <>
+      <div className="wallpaper" aria-hidden="true" />
+      <Toaster />
+      <div className="app">
+        <header className="topbar">
+          <img className="crest" src="/img/murgio-thumbs.jpg" alt="Stemma Corpo Ambientale Nazionale Martina Franca" />
+          <div className="who">
+            <b>Murgio Eco-Helper</b>
+            <span>Corpo Ambientale Nazionale · Martina Franca</span>
+          </div>
+          <div className="spacer" />
+          <nav className="nav-desktop glass" aria-label="Sezioni">
+            {TABS.map((t) => (
+              <button key={t.id} aria-current={tab === t.id ? 'page' : undefined} onClick={() => go(t.id)}>
+                <Icon name={t.icon} size={16} />
+                {t.label}
+              </button>
+            ))}
+          </nav>
+        </header>
+
+        {needRefresh && (
+          <div className="glass card no-print" style={{ display: 'flex', gap: 12, alignItems: 'center', marginBottom: 16 }}>
+            <Icon name="refresh" />
+            <span style={{ flex: 1 }}>È disponibile una nuova versione.</span>
+            <button className="btn sm" onClick={() => void updateServiceWorker(true)}>Aggiorna</button>
+          </div>
+        )}
+
+        <main>
+          {tab === 'oggi' && <Today go={go} pickStreet={() => setPicking(true)} />}
+          {tab === 'calendario' && <CalendarView pickStreet={() => setPicking(true)} />}
+          {tab === 'rifiuti' && <WasteView go={go} />}
+          {tab === 'riuso' && <ReuseView />}
+          {tab === 'gioca' && <GamesView />}
+          {tab === 'contatti' && <ContactsView />}
+        </main>
+
+        <footer className="small muted no-print" style={{ textAlign: 'center', marginTop: 36, lineHeight: 1.6 }}>
+          Dati: calendari GIAL Ambiente / ARO TA2. In caso di festività il servizio può variare: fa fede il calendario ufficiale.
+        </footer>
+      </div>
+
+      <nav className="tabbar glass" aria-label="Sezioni">
+        {TABS.filter((t) => t.mobile).map((t) => (
+          <button key={t.id} aria-current={tab === t.id ? 'page' : undefined} onClick={() => go(t.id)}>
+            <Icon name={t.icon} size={23} />
+            {t.label}
+          </button>
+        ))}
+      </nav>
+
+      {picking && <StreetPicker onClose={() => setPicking(false)} />}
+    </>
+  );
+}

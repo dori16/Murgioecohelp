@@ -1,0 +1,2389 @@
+[
+{
+"name": "1: Centro & Muretti a Secco",
+"worldWidth": 3200,
+"skyTop": "#1e40af",
+"skyBottom": "#bae6fd",
+"groundColor": "#4d7c0f",
+"earthColor": "#78350f",
+"trulliX": [
+260,
+920,
+1680,
+2450
+],
+"pits": [
+{
+"x": 760,
+"w": 110
+},
+{
+"x": 1520,
+"w": 120
+},
+{
+"x": 2280,
+"w": 120
+}
+],
+"platforms": [
+{
+"x": 240,
+"y": 265,
+"w": 130,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 440,
+"y": 215,
+"w": 140,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 730,
+"y": 255,
+"w": 170,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1020,
+"y": 245,
+"w": 130,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1220,
+"y": 195,
+"w": 150,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1490,
+"y": 250,
+"w": 180,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1840,
+"y": 230,
+"w": 140,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2050,
+"y": 180,
+"w": 140,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2250,
+"y": 250,
+"w": 170,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2620,
+"y": 240,
+"w": 150,
+"h": 22,
+"type": "stone"
+}
+],
+"qBlocks": [
+{
+"x": 300,
+"y": 165,
+"hit": false,
+"tipIdx": 0
+},
+{
+"x": 640,
+"y": 225,
+"hit": false,
+"tipIdx": 1
+},
+{
+"x": 1280,
+"y": 105,
+"hit": false,
+"tipIdx": 2
+},
+{
+"x": 1900,
+"y": 135,
+"hit": false,
+"tipIdx": 3
+},
+{
+"x": 2680,
+"y": 145,
+"hit": false,
+"tipIdx": 4
+}
+],
+"trash": [
+{
+"x": 180,
+"y": 315,
+"emoji": "🧴",
+"label": "Bottiglia PET"
+},
+{
+"x": 280,
+"y": 230,
+"emoji": "🥫",
+"label": "Lattina"
+},
+{
+"x": 480,
+"y": 180,
+"emoji": "📰",
+"label": "Giornale"
+},
+{
+"x": 530,
+"y": 180,
+"emoji": "🧃",
+"label": "Tetrapak"
+},
+{
+"x": 790,
+"y": 220,
+"emoji": "🍾",
+"label": "Bottiglia Vetro"
+},
+{
+"x": 1060,
+"y": 210,
+"emoji": "🍎",
+"label": "Scarto Organico"
+},
+{
+"x": 1260,
+"y": 160,
+"emoji": "📦",
+"label": "Cartone"
+},
+{
+"x": 1560,
+"y": 215,
+"emoji": "🧴",
+"label": "Flacone"
+},
+{
+"x": 1880,
+"y": 195,
+"emoji": "🥫",
+"label": "Scatoletta"
+},
+{
+"x": 2090,
+"y": 145,
+"emoji": "🫙",
+"label": "Vasetto Vetro"
+},
+{
+"x": 2310,
+"y": 215,
+"emoji": "🧃",
+"label": "Brik Succo"
+},
+{
+"x": 2660,
+"y": 205,
+"emoji": "🍾",
+"label": "Vetro"
+},
+{
+"x": 2860,
+"y": 315,
+"emoji": "🌿",
+"label": "Eco-Foglia"
+}
+],
+"enemies": [
+{
+"x": 520,
+"minX": 430,
+"maxX": 690,
+"vx": 1.5,
+"alive": true
+},
+{
+"x": 1120,
+"minX": 940,
+"maxX": 1420,
+"vx": -1.7,
+"alive": true
+},
+{
+"x": 1920,
+"minX": 1740,
+"maxX": 2180,
+"vx": 1.8,
+"alive": true
+},
+{
+"x": 2560,
+"minX": 2450,
+"maxX": 2880,
+"vx": -2,
+"alive": true
+}
+],
+"flagX": 3020
+},
+{
+"name": "2: Bosco Pianelle & Trulli",
+"worldWidth": 3600,
+"skyTop": "#0B2545",
+"skyBottom": "#fde68a",
+"groundColor": "#15803d",
+"earthColor": "#5c3c28",
+"trulliX": [
+320,
+1100,
+1950,
+2850
+],
+"pits": [
+{
+"x": 640,
+"w": 120
+},
+{
+"x": 1340,
+"w": 130
+},
+{
+"x": 2060,
+"w": 130
+},
+{
+"x": 2780,
+"w": 135
+}
+],
+"platforms": [
+{
+"x": 220,
+"y": 260,
+"w": 120,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 420,
+"y": 205,
+"w": 130,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 620,
+"y": 250,
+"w": 160,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 920,
+"y": 235,
+"w": 130,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1120,
+"y": 180,
+"w": 140,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1320,
+"y": 245,
+"w": 170,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1660,
+"y": 225,
+"w": 130,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1860,
+"y": 170,
+"w": 140,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2040,
+"y": 245,
+"w": 170,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2420,
+"y": 220,
+"w": 140,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2760,
+"y": 240,
+"w": 170,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 3040,
+"y": 195,
+"w": 140,
+"h": 22,
+"type": "wood"
+}
+],
+"qBlocks": [
+{
+"x": 265,
+"y": 160,
+"hit": false,
+"tipIdx": 5
+},
+{
+"x": 970,
+"y": 140,
+"hit": false,
+"tipIdx": 0
+},
+{
+"x": 1710,
+"y": 130,
+"hit": false,
+"tipIdx": 2
+},
+{
+"x": 2470,
+"y": 125,
+"hit": false,
+"tipIdx": 4
+},
+{
+"x": 3090,
+"y": 105,
+"hit": false,
+"tipIdx": 1
+}
+],
+"trash": [
+{
+"x": 250,
+"y": 225,
+"emoji": "🧴",
+"label": "Plastica"
+},
+{
+"x": 460,
+"y": 170,
+"emoji": "🥫",
+"label": "Lattina"
+},
+{
+"x": 680,
+"y": 215,
+"emoji": "🍾",
+"label": "Vetro"
+},
+{
+"x": 960,
+"y": 200,
+"emoji": "📰",
+"label": "Carta"
+},
+{
+"x": 1160,
+"y": 145,
+"emoji": "🧃",
+"label": "Tetrapak"
+},
+{
+"x": 1390,
+"y": 210,
+"emoji": "🍎",
+"label": "Organico"
+},
+{
+"x": 1700,
+"y": 190,
+"emoji": "🧴",
+"label": "Flacone"
+},
+{
+"x": 1900,
+"y": 135,
+"emoji": "🫙",
+"label": "Barattolo"
+},
+{
+"x": 2100,
+"y": 210,
+"emoji": "📦",
+"label": "Scatola"
+},
+{
+"x": 2460,
+"y": 185,
+"emoji": "🥫",
+"label": "Alluminio"
+},
+{
+"x": 2820,
+"y": 205,
+"emoji": "🍾",
+"label": "Bottiglia"
+},
+{
+"x": 3080,
+"y": 160,
+"emoji": "🌿",
+"label": "Eco-Foglia"
+},
+{
+"x": 3250,
+"y": 315,
+"emoji": "🧴",
+"label": "Plastica"
+}
+],
+"enemies": [
+{
+"x": 480,
+"minX": 380,
+"maxX": 600,
+"vx": 1.9,
+"alive": true
+},
+{
+"x": 1050,
+"minX": 840,
+"maxX": 1290,
+"vx": -2.1,
+"alive": true
+},
+{
+"x": 1780,
+"minX": 1550,
+"maxX": 2010,
+"vx": 2.2,
+"alive": true
+},
+{
+"x": 2520,
+"minX": 2240,
+"maxX": 2730,
+"vx": -2.3,
+"alive": true
+},
+{
+"x": 3150,
+"minX": 2960,
+"maxX": 3340,
+"vx": 2.1,
+"alive": true
+}
+],
+"flagX": 3420
+},
+{
+"name": "3: Contrada Ortolini & Riuso",
+"worldWidth": 3900,
+"skyTop": "#312e81",
+"skyBottom": "#fbcfe8",
+"groundColor": "#166534",
+"earthColor": "#451a03",
+"trulliX": [
+360,
+1250,
+2200,
+3150
+],
+"pits": [
+{
+"x": 680,
+"w": 130
+},
+{
+"x": 1420,
+"w": 135
+},
+{
+"x": 2160,
+"w": 140
+},
+{
+"x": 2920,
+"w": 145
+}
+],
+"platforms": [
+{
+"x": 230,
+"y": 255,
+"w": 120,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 430,
+"y": 200,
+"w": 130,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 660,
+"y": 245,
+"w": 165,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 960,
+"y": 230,
+"w": 130,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1180,
+"y": 175,
+"w": 140,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1400,
+"y": 240,
+"w": 175,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1760,
+"y": 215,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1980,
+"y": 165,
+"w": 140,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2140,
+"y": 240,
+"w": 175,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2520,
+"y": 210,
+"w": 140,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2900,
+"y": 235,
+"w": 175,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 3250,
+"y": 185,
+"w": 145,
+"h": 22,
+"type": "wood"
+}
+],
+"qBlocks": [
+{
+"x": 270,
+"y": 155,
+"hit": false,
+"tipIdx": 1
+},
+{
+"x": 1005,
+"y": 130,
+"hit": false,
+"tipIdx": 3
+},
+{
+"x": 1800,
+"y": 115,
+"hit": false,
+"tipIdx": 5
+},
+{
+"x": 2560,
+"y": 110,
+"hit": false,
+"tipIdx": 2
+},
+{
+"x": 3295,
+"y": 90,
+"hit": false,
+"tipIdx": 4
+}
+],
+"trash": [
+{
+"x": 260,
+"y": 220,
+"emoji": "🧴",
+"label": "Plastica"
+},
+{
+"x": 470,
+"y": 165,
+"emoji": "🥫",
+"label": "Lattina"
+},
+{
+"x": 720,
+"y": 210,
+"emoji": "🍾",
+"label": "Vetro"
+},
+{
+"x": 1000,
+"y": 195,
+"emoji": "📰",
+"label": "Carta"
+},
+{
+"x": 1220,
+"y": 140,
+"emoji": "🧃",
+"label": "Tetrapak"
+},
+{
+"x": 1470,
+"y": 205,
+"emoji": "🍎",
+"label": "Organico"
+},
+{
+"x": 1800,
+"y": 180,
+"emoji": "🧴",
+"label": "Flacone"
+},
+{
+"x": 2020,
+"y": 130,
+"emoji": "🫙",
+"label": "Barattolo"
+},
+{
+"x": 2210,
+"y": 205,
+"emoji": "📦",
+"label": "Scatola"
+},
+{
+"x": 2560,
+"y": 175,
+"emoji": "🥫",
+"label": "Alluminio"
+},
+{
+"x": 2970,
+"y": 200,
+"emoji": "🍾",
+"label": "Bottiglia"
+},
+{
+"x": 3290,
+"y": 150,
+"emoji": "🌿",
+"label": "Eco-Foglia"
+},
+{
+"x": 3520,
+"y": 315,
+"emoji": "♻️",
+"label": "Riuso"
+}
+],
+"enemies": [
+{
+"x": 490,
+"minX": 390,
+"maxX": 620,
+"vx": 2.1,
+"alive": true
+},
+{
+"x": 1110,
+"minX": 880,
+"maxX": 1360,
+"vx": -2.3,
+"alive": true
+},
+{
+"x": 1890,
+"minX": 1650,
+"maxX": 2100,
+"vx": 2.4,
+"alive": true
+},
+{
+"x": 2650,
+"minX": 2380,
+"maxX": 2850,
+"vx": -2.5,
+"alive": true
+},
+{
+"x": 3360,
+"minX": 3150,
+"maxX": 3620,
+"vx": 2.4,
+"alive": true
+}
+],
+"flagX": 3720
+},
+{
+"name": "4: Monte Tullio & Belvedere",
+"worldWidth": 4050,
+"skyTop": "#0f766e",
+"skyBottom": "#fef08a",
+"groundColor": "#4d7c0f",
+"earthColor": "#78350f",
+"trulliX": [
+340,
+1280,
+2260,
+3220
+],
+"pits": [
+{
+"x": 690,
+"w": 135
+},
+{
+"x": 1460,
+"w": 140
+},
+{
+"x": 2220,
+"w": 145
+},
+{
+"x": 2980,
+"w": 150
+}
+],
+"platforms": [
+{
+"x": 240,
+"y": 250,
+"w": 120,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 450,
+"y": 195,
+"w": 125,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 670,
+"y": 240,
+"w": 170,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 990,
+"y": 225,
+"w": 130,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1220,
+"y": 170,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1440,
+"y": 235,
+"w": 175,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1800,
+"y": 210,
+"w": 130,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2020,
+"y": 160,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2200,
+"y": 235,
+"w": 180,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2580,
+"y": 205,
+"w": 135,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2960,
+"y": 230,
+"w": 180,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 3320,
+"y": 180,
+"w": 145,
+"h": 22,
+"type": "wood"
+}
+],
+"qBlocks": [
+{
+"x": 280,
+"y": 150,
+"hit": false,
+"tipIdx": 0
+},
+{
+"x": 1030,
+"y": 125,
+"hit": false,
+"tipIdx": 2
+},
+{
+"x": 1840,
+"y": 110,
+"hit": false,
+"tipIdx": 4
+},
+{
+"x": 2620,
+"y": 105,
+"hit": false,
+"tipIdx": 1
+},
+{
+"x": 3365,
+"y": 85,
+"hit": false,
+"tipIdx": 3
+}
+],
+"trash": [
+{
+"x": 270,
+"y": 215,
+"emoji": "🧴",
+"label": "Plastica"
+},
+{
+"x": 485,
+"y": 160,
+"emoji": "🥫",
+"label": "Lattina"
+},
+{
+"x": 740,
+"y": 205,
+"emoji": "🍾",
+"label": "Vetro"
+},
+{
+"x": 1025,
+"y": 190,
+"emoji": "📰",
+"label": "Carta"
+},
+{
+"x": 1255,
+"y": 135,
+"emoji": "🧃",
+"label": "Tetrapak"
+},
+{
+"x": 1510,
+"y": 200,
+"emoji": "🍎",
+"label": "Organico"
+},
+{
+"x": 1835,
+"y": 175,
+"emoji": "🧴",
+"label": "Flacone"
+},
+{
+"x": 2055,
+"y": 125,
+"emoji": "🫙",
+"label": "Barattolo"
+},
+{
+"x": 2270,
+"y": 200,
+"emoji": "📦",
+"label": "Scatola"
+},
+{
+"x": 2615,
+"y": 170,
+"emoji": "🥫",
+"label": "Alluminio"
+},
+{
+"x": 3030,
+"y": 195,
+"emoji": "🍾",
+"label": "Bottiglia"
+},
+{
+"x": 3360,
+"y": 145,
+"emoji": "🌿",
+"label": "Eco-Foglia"
+},
+{
+"x": 3650,
+"y": 315,
+"emoji": "♻️",
+"label": "Riuso"
+}
+],
+"enemies": [
+{
+"x": 510,
+"minX": 400,
+"maxX": 640,
+"vx": 2.2,
+"alive": true
+},
+{
+"x": 1140,
+"minX": 900,
+"maxX": 1400,
+"vx": -2.4,
+"alive": true
+},
+{
+"x": 1920,
+"minX": 1680,
+"maxX": 2150,
+"vx": 2.5,
+"alive": true
+},
+{
+"x": 2710,
+"minX": 2420,
+"maxX": 2910,
+"vx": -2.6,
+"alive": true
+},
+{
+"x": 3450,
+"minX": 3220,
+"maxX": 3740,
+"vx": 2.5,
+"alive": true
+}
+],
+"flagX": 3870
+},
+{
+"name": "5: Agro Nord — Carpari & Trasconi",
+"worldWidth": 4200,
+"skyTop": "#1d4ed8",
+"skyBottom": "#99f6e4",
+"groundColor": "#15803d",
+"earthColor": "#5c3c28",
+"trulliX": [
+380,
+1340,
+2360,
+3360
+],
+"pits": [
+{
+"x": 710,
+"w": 140
+},
+{
+"x": 1510,
+"w": 145
+},
+{
+"x": 2310,
+"w": 150
+},
+{
+"x": 3100,
+"w": 155
+}
+],
+"platforms": [
+{
+"x": 250,
+"y": 245,
+"w": 120,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 460,
+"y": 190,
+"w": 125,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 690,
+"y": 235,
+"w": 175,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1020,
+"y": 220,
+"w": 130,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1260,
+"y": 165,
+"w": 135,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1490,
+"y": 230,
+"w": 180,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1860,
+"y": 205,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2090,
+"y": 155,
+"w": 135,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2290,
+"y": 230,
+"w": 185,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2680,
+"y": 200,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 3080,
+"y": 225,
+"w": 185,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 3450,
+"y": 175,
+"w": 145,
+"h": 22,
+"type": "stone"
+}
+],
+"qBlocks": [
+{
+"x": 290,
+"y": 145,
+"hit": false,
+"tipIdx": 5
+},
+{
+"x": 1060,
+"y": 120,
+"hit": false,
+"tipIdx": 1
+},
+{
+"x": 1900,
+"y": 105,
+"hit": false,
+"tipIdx": 3
+},
+{
+"x": 2720,
+"y": 100,
+"hit": false,
+"tipIdx": 0
+},
+{
+"x": 3495,
+"y": 80,
+"hit": false,
+"tipIdx": 2
+}
+],
+"trash": [
+{
+"x": 280,
+"y": 210,
+"emoji": "🧴",
+"label": "Plastica"
+},
+{
+"x": 495,
+"y": 155,
+"emoji": "🥫",
+"label": "Lattina"
+},
+{
+"x": 760,
+"y": 200,
+"emoji": "🍾",
+"label": "Vetro"
+},
+{
+"x": 1055,
+"y": 185,
+"emoji": "📰",
+"label": "Carta"
+},
+{
+"x": 1295,
+"y": 130,
+"emoji": "🧃",
+"label": "Tetrapak"
+},
+{
+"x": 1560,
+"y": 195,
+"emoji": "🍎",
+"label": "Organico"
+},
+{
+"x": 1895,
+"y": 170,
+"emoji": "🧴",
+"label": "Flacone"
+},
+{
+"x": 2125,
+"y": 120,
+"emoji": "🫙",
+"label": "Barattolo"
+},
+{
+"x": 2360,
+"y": 195,
+"emoji": "📦",
+"label": "Scatola"
+},
+{
+"x": 2715,
+"y": 165,
+"emoji": "🥫",
+"label": "Alluminio"
+},
+{
+"x": 3150,
+"y": 190,
+"emoji": "🍾",
+"label": "Bottiglia"
+},
+{
+"x": 3490,
+"y": 140,
+"emoji": "🌿",
+"label": "Eco-Foglia"
+},
+{
+"x": 3800,
+"y": 315,
+"emoji": "♻️",
+"label": "Riuso"
+}
+],
+"enemies": [
+{
+"x": 525,
+"minX": 410,
+"maxX": 660,
+"vx": 2.3,
+"alive": true
+},
+{
+"x": 1180,
+"minX": 930,
+"maxX": 1450,
+"vx": -2.5,
+"alive": true
+},
+{
+"x": 1980,
+"minX": 1730,
+"maxX": 2220,
+"vx": 2.6,
+"alive": true
+},
+{
+"x": 2810,
+"minX": 2510,
+"maxX": 3020,
+"vx": -2.7,
+"alive": true
+},
+{
+"x": 3590,
+"minX": 3340,
+"maxX": 3890,
+"vx": 2.6,
+"alive": true
+}
+],
+"flagX": 4020
+},
+{
+"name": "6: Agro Est — Pergolo & Lamia",
+"worldWidth": 4350,
+"skyTop": "#4338ca",
+"skyBottom": "#fed7aa",
+"groundColor": "#166534",
+"earthColor": "#451a03",
+"trulliX": [
+400,
+1420,
+2460,
+3500
+],
+"pits": [
+{
+"x": 740,
+"w": 145
+},
+{
+"x": 1570,
+"w": 150
+},
+{
+"x": 2410,
+"w": 155
+},
+{
+"x": 3220,
+"w": 160
+}
+],
+"platforms": [
+{
+"x": 260,
+"y": 240,
+"w": 120,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 470,
+"y": 185,
+"w": 125,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 720,
+"y": 230,
+"w": 180,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1050,
+"y": 215,
+"w": 130,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1300,
+"y": 160,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1550,
+"y": 225,
+"w": 185,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1920,
+"y": 200,
+"w": 135,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2150,
+"y": 150,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2390,
+"y": 225,
+"w": 190,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2790,
+"y": 195,
+"w": 135,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 3200,
+"y": 220,
+"w": 190,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 3580,
+"y": 170,
+"w": 145,
+"h": 22,
+"type": "wood"
+}
+],
+"qBlocks": [
+{
+"x": 300,
+"y": 140,
+"hit": false,
+"tipIdx": 4
+},
+{
+"x": 1090,
+"y": 115,
+"hit": false,
+"tipIdx": 0
+},
+{
+"x": 1960,
+"y": 100,
+"hit": false,
+"tipIdx": 2
+},
+{
+"x": 2830,
+"y": 95,
+"hit": false,
+"tipIdx": 5
+},
+{
+"x": 3625,
+"y": 75,
+"hit": false,
+"tipIdx": 1
+}
+],
+"trash": [
+{
+"x": 290,
+"y": 205,
+"emoji": "🧴",
+"label": "Plastica"
+},
+{
+"x": 505,
+"y": 150,
+"emoji": "🥫",
+"label": "Lattina"
+},
+{
+"x": 790,
+"y": 195,
+"emoji": "🍾",
+"label": "Vetro"
+},
+{
+"x": 1085,
+"y": 180,
+"emoji": "📰",
+"label": "Carta"
+},
+{
+"x": 1335,
+"y": 125,
+"emoji": "🧃",
+"label": "Tetrapak"
+},
+{
+"x": 1620,
+"y": 190,
+"emoji": "🍎",
+"label": "Organico"
+},
+{
+"x": 1955,
+"y": 165,
+"emoji": "🧴",
+"label": "Flacone"
+},
+{
+"x": 2185,
+"y": 115,
+"emoji": "🫙",
+"label": "Barattolo"
+},
+{
+"x": 2460,
+"y": 190,
+"emoji": "📦",
+"label": "Scatola"
+},
+{
+"x": 2825,
+"y": 160,
+"emoji": "🥫",
+"label": "Alluminio"
+},
+{
+"x": 3270,
+"y": 185,
+"emoji": "🍾",
+"label": "Bottiglia"
+},
+{
+"x": 3620,
+"y": 135,
+"emoji": "🌿",
+"label": "Eco-Foglia"
+},
+{
+"x": 3940,
+"y": 315,
+"emoji": "♻️",
+"label": "Riuso"
+}
+],
+"enemies": [
+{
+"x": 540,
+"minX": 425,
+"maxX": 685,
+"vx": 2.4,
+"alive": true
+},
+{
+"x": 1220,
+"minX": 960,
+"maxX": 1500,
+"vx": -2.6,
+"alive": true
+},
+{
+"x": 2040,
+"minX": 1790,
+"maxX": 2300,
+"vx": 2.7,
+"alive": true
+},
+{
+"x": 2910,
+"minX": 2610,
+"maxX": 3140,
+"vx": -2.8,
+"alive": true
+},
+{
+"x": 3720,
+"minX": 3470,
+"maxX": 4030,
+"vx": 2.7,
+"alive": true
+}
+],
+"flagX": 4170
+},
+{
+"name": "7: San Paolo & Capitolo",
+"worldWidth": 4500,
+"skyTop": "#0369a1",
+"skyBottom": "#bbf7d0",
+"groundColor": "#15803d",
+"earthColor": "#78350f",
+"trulliX": [
+420,
+1480,
+2560,
+3640
+],
+"pits": [
+{
+"x": 770,
+"w": 150
+},
+{
+"x": 1630,
+"w": 155
+},
+{
+"x": 2510,
+"w": 160
+},
+{
+"x": 3340,
+"w": 165
+}
+],
+"platforms": [
+{
+"x": 270,
+"y": 235,
+"w": 120,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 480,
+"y": 180,
+"w": 125,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 750,
+"y": 225,
+"w": 185,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1080,
+"y": 210,
+"w": 130,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1340,
+"y": 155,
+"w": 135,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1610,
+"y": 220,
+"w": 190,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1980,
+"y": 195,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2210,
+"y": 145,
+"w": 135,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2490,
+"y": 220,
+"w": 195,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2900,
+"y": 190,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 3320,
+"y": 215,
+"w": 195,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 3710,
+"y": 165,
+"w": 145,
+"h": 22,
+"type": "stone"
+}
+],
+"qBlocks": [
+{
+"x": 310,
+"y": 135,
+"hit": false,
+"tipIdx": 3
+},
+{
+"x": 1120,
+"y": 110,
+"hit": false,
+"tipIdx": 5
+},
+{
+"x": 2020,
+"y": 95,
+"hit": false,
+"tipIdx": 1
+},
+{
+"x": 2940,
+"y": 90,
+"hit": false,
+"tipIdx": 2
+},
+{
+"x": 3755,
+"y": 70,
+"hit": false,
+"tipIdx": 4
+}
+],
+"trash": [
+{
+"x": 300,
+"y": 200,
+"emoji": "🧴",
+"label": "Plastica"
+},
+{
+"x": 515,
+"y": 145,
+"emoji": "🥫",
+"label": "Lattina"
+},
+{
+"x": 820,
+"y": 190,
+"emoji": "🍾",
+"label": "Vetro"
+},
+{
+"x": 1115,
+"y": 175,
+"emoji": "📰",
+"label": "Carta"
+},
+{
+"x": 1375,
+"y": 120,
+"emoji": "🧃",
+"label": "Tetrapak"
+},
+{
+"x": 1680,
+"y": 185,
+"emoji": "🍎",
+"label": "Organico"
+},
+{
+"x": 2015,
+"y": 160,
+"emoji": "🧴",
+"label": "Flacone"
+},
+{
+"x": 2245,
+"y": 110,
+"emoji": "🫙",
+"label": "Barattolo"
+},
+{
+"x": 2560,
+"y": 185,
+"emoji": "📦",
+"label": "Scatola"
+},
+{
+"x": 2935,
+"y": 155,
+"emoji": "🥫",
+"label": "Alluminio"
+},
+{
+"x": 3390,
+"y": 180,
+"emoji": "🍾",
+"label": "Bottiglia"
+},
+{
+"x": 3750,
+"y": 130,
+"emoji": "🌿",
+"label": "Eco-Foglia"
+},
+{
+"x": 4080,
+"y": 315,
+"emoji": "♻️",
+"label": "Riuso"
+}
+],
+"enemies": [
+{
+"x": 555,
+"minX": 435,
+"maxX": 710,
+"vx": 2.5,
+"alive": true
+},
+{
+"x": 1260,
+"minX": 990,
+"maxX": 1550,
+"vx": -2.7,
+"alive": true
+},
+{
+"x": 2100,
+"minX": 1850,
+"maxX": 2380,
+"vx": 2.8,
+"alive": true
+},
+{
+"x": 3010,
+"minX": 2710,
+"maxX": 3250,
+"vx": -2.9,
+"alive": true
+},
+{
+"x": 3850,
+"minX": 3590,
+"maxX": 4170,
+"vx": 2.8,
+"alive": true
+}
+],
+"flagX": 4320
+},
+{
+"name": "8: Zona Industriale & CCR",
+"worldWidth": 4650,
+"skyTop": "#1e1b4b",
+"skyBottom": "#fde047",
+"groundColor": "#166534",
+"earthColor": "#5c3c28",
+"trulliX": [
+440,
+1540,
+2660,
+3780
+],
+"pits": [
+{
+"x": 800,
+"w": 155
+},
+{
+"x": 1690,
+"w": 160
+},
+{
+"x": 2610,
+"w": 165
+},
+{
+"x": 3460,
+"w": 170
+}
+],
+"platforms": [
+{
+"x": 280,
+"y": 230,
+"w": 120,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 490,
+"y": 175,
+"w": 125,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 780,
+"y": 220,
+"w": 190,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1110,
+"y": 205,
+"w": 130,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1380,
+"y": 150,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1670,
+"y": 215,
+"w": 195,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2040,
+"y": 190,
+"w": 135,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2270,
+"y": 140,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2590,
+"y": 215,
+"w": 200,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 3010,
+"y": 185,
+"w": 135,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 3440,
+"y": 210,
+"w": 200,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 3840,
+"y": 160,
+"w": 145,
+"h": 22,
+"type": "wood"
+}
+],
+"qBlocks": [
+{
+"x": 320,
+"y": 130,
+"hit": false,
+"tipIdx": 2
+},
+{
+"x": 1150,
+"y": 105,
+"hit": false,
+"tipIdx": 4
+},
+{
+"x": 2080,
+"y": 90,
+"hit": false,
+"tipIdx": 0
+},
+{
+"x": 3050,
+"y": 85,
+"hit": false,
+"tipIdx": 3
+},
+{
+"x": 3885,
+"y": 65,
+"hit": false,
+"tipIdx": 5
+}
+],
+"trash": [
+{
+"x": 310,
+"y": 195,
+"emoji": "🧴",
+"label": "Plastica"
+},
+{
+"x": 525,
+"y": 140,
+"emoji": "🥫",
+"label": "Lattina"
+},
+{
+"x": 850,
+"y": 185,
+"emoji": "🍾",
+"label": "Vetro"
+},
+{
+"x": 1145,
+"y": 170,
+"emoji": "📰",
+"label": "Carta"
+},
+{
+"x": 1415,
+"y": 115,
+"emoji": "🧃",
+"label": "Tetrapak"
+},
+{
+"x": 1740,
+"y": 180,
+"emoji": "🍎",
+"label": "Organico"
+},
+{
+"x": 2075,
+"y": 155,
+"emoji": "🧴",
+"label": "Flacone"
+},
+{
+"x": 2305,
+"y": 105,
+"emoji": "🫙",
+"label": "Barattolo"
+},
+{
+"x": 2660,
+"y": 180,
+"emoji": "📦",
+"label": "Scatola"
+},
+{
+"x": 3045,
+"y": 150,
+"emoji": "🥫",
+"label": "Alluminio"
+},
+{
+"x": 3510,
+"y": 175,
+"emoji": "🍾",
+"label": "Bottiglia"
+},
+{
+"x": 3880,
+"y": 125,
+"emoji": "🌿",
+"label": "Eco-Foglia"
+},
+{
+"x": 4220,
+"y": 315,
+"emoji": "♻️",
+"label": "Riuso"
+}
+],
+"enemies": [
+{
+"x": 570,
+"minX": 445,
+"maxX": 735,
+"vx": 2.6,
+"alive": true
+},
+{
+"x": 1300,
+"minX": 1020,
+"maxX": 1600,
+"vx": -2.8,
+"alive": true
+},
+{
+"x": 2160,
+"minX": 1910,
+"maxX": 2480,
+"vx": 2.9,
+"alive": true
+},
+{
+"x": 3110,
+"minX": 2810,
+"maxX": 3370,
+"vx": -3,
+"alive": true
+},
+{
+"x": 3980,
+"minX": 3720,
+"maxX": 4310,
+"vx": 2.9,
+"alive": true
+}
+],
+"flagX": 4470
+},
+{
+"name": "9: Valle d'Itria — Gran Finale CAN",
+"worldWidth": 4850,
+"skyTop": "#064e3b",
+"skyBottom": "#a7f3d0",
+"groundColor": "#15803d",
+"earthColor": "#451a03",
+"trulliX": [
+460,
+1600,
+2760,
+3920
+],
+"pits": [
+{
+"x": 830,
+"w": 160
+},
+{
+"x": 1750,
+"w": 165
+},
+{
+"x": 2710,
+"w": 170
+},
+{
+"x": 3580,
+"w": 175
+}
+],
+"platforms": [
+{
+"x": 290,
+"y": 225,
+"w": 120,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 500,
+"y": 170,
+"w": 125,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 810,
+"y": 215,
+"w": 195,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1140,
+"y": 200,
+"w": 130,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 1420,
+"y": 145,
+"w": 135,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 1730,
+"y": 210,
+"w": 200,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2100,
+"y": 185,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 2330,
+"y": 135,
+"w": 135,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 2690,
+"y": 210,
+"w": 205,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 3120,
+"y": 180,
+"w": 135,
+"h": 22,
+"type": "stone"
+},
+{
+"x": 3560,
+"y": 205,
+"w": 205,
+"h": 22,
+"type": "wood"
+},
+{
+"x": 3970,
+"y": 155,
+"w": 145,
+"h": 22,
+"type": "stone"
+}
+],
+"qBlocks": [
+{
+"x": 330,
+"y": 125,
+"hit": false,
+"tipIdx": 1
+},
+{
+"x": 1180,
+"y": 100,
+"hit": false,
+"tipIdx": 3
+},
+{
+"x": 2140,
+"y": 85,
+"hit": false,
+"tipIdx": 5
+},
+{
+"x": 3160,
+"y": 80,
+"hit": false,
+"tipIdx": 0
+},
+{
+"x": 4015,
+"y": 60,
+"hit": false,
+"tipIdx": 2
+}
+],
+"trash": [
+{
+"x": 320,
+"y": 190,
+"emoji": "🧴",
+"label": "Plastica"
+},
+{
+"x": 535,
+"y": 135,
+"emoji": "🥫",
+"label": "Lattina"
+},
+{
+"x": 880,
+"y": 180,
+"emoji": "🍾",
+"label": "Vetro"
+},
+{
+"x": 1175,
+"y": 165,
+"emoji": "📰",
+"label": "Carta"
+},
+{
+"x": 1455,
+"y": 110,
+"emoji": "🧃",
+"label": "Tetrapak"
+},
+{
+"x": 1800,
+"y": 175,
+"emoji": "🍎",
+"label": "Organico"
+},
+{
+"x": 2135,
+"y": 150,
+"emoji": "🧴",
+"label": "Flacone"
+},
+{
+"x": 2365,
+"y": 100,
+"emoji": "🫙",
+"label": "Barattolo"
+},
+{
+"x": 2760,
+"y": 175,
+"emoji": "📦",
+"label": "Scatola"
+},
+{
+"x": 3155,
+"y": 145,
+"emoji": "🥫",
+"label": "Alluminio"
+},
+{
+"x": 3630,
+"y": 170,
+"emoji": "🍾",
+"label": "Bottiglia"
+},
+{
+"x": 4010,
+"y": 120,
+"emoji": "🌿",
+"label": "Eco-Foglia"
+},
+{
+"x": 4380,
+"y": 315,
+"emoji": "♻️",
+"label": "Riuso"
+}
+],
+"enemies": [
+{
+"x": 585,
+"minX": 455,
+"maxX": 760,
+"vx": 2.7,
+"alive": true
+},
+{
+"x": 1340,
+"minX": 1050,
+"maxX": 1650,
+"vx": -2.9,
+"alive": true
+},
+{
+"x": 2220,
+"minX": 1970,
+"maxX": 2580,
+"vx": 3,
+"alive": true
+},
+{
+"x": 3210,
+"minX": 2910,
+"maxX": 3490,
+"vx": -3.1,
+"alive": true
+},
+{
+"x": 4120,
+"minX": 3850,
+"maxX": 4460,
+"vx": 3,
+"alive": true
+}
+],
+"flagX": 4670
+}
+]

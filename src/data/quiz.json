@@ -1,0 +1,156 @@
+[
+{
+"emoji": "🧾",
+"name": "Scontrino fiscale",
+"sub": "Carta termica del supermercato",
+"answer": "Non Riciclabile",
+"tip": "Gli scontrini su carta termica NON vanno nella carta, ma nel Non Riciclabile!"
+},
+{
+"emoji": "🥂",
+"name": "Bicchiere di vetro da tavola",
+"sub": "Calice o bicchiere rotto",
+"answer": "Non Riciclabile",
+"tip": "Bicchieri e cristallo non sono imballaggi in vetro: vanno nel Non Riciclabile!"
+},
+{
+"emoji": "🍕",
+"name": "Coperchio pulito cartone pizza",
+"sub": "Cartone privo di residui di olio",
+"answer": "Carta e Cartone",
+"tip": "La parte pulita del cartone della pizza va nella Carta e Cartone!"
+},
+{
+"emoji": "🧃",
+"name": "Brik del latte in Tetrapak",
+"sub": "Sciacquato e schiacciato",
+"answer": "Carta e Cartone",
+"tip": "A Martina Franca (ARO TA2) il Tetrapak va nella Carta e Cartone!"
+},
+{
+"emoji": "🥤",
+"name": "Bicchieri e piatti di plastica",
+"sub": "Usa e getta senza residui di cibo",
+"answer": "Plastica e Metalli",
+"tip": "Piatti e bicchieri di plastica puliti vanno in Plastica e Metalli!"
+},
+{
+"emoji": "🍴",
+"name": "Posate di plastica",
+"sub": "Forchette e coltelli usa e getta",
+"answer": "Non Riciclabile",
+"tip": "Attenzione: le posate di plastica vanno nel Non Riciclabile!"
+},
+{
+"emoji": "🥫",
+"name": "Scatoletta del tonno",
+"sub": "Vuota e sciacquata",
+"answer": "Plastica e Metalli",
+"tip": "Lattine e scatolette metalliche vanno insieme alla Plastica e Metalli!"
+},
+{
+"emoji": "🍾",
+"name": "Bottiglia di vino in vetro",
+"sub": "Senza tappo",
+"answer": "Vetro",
+"tip": "Le bottiglie di vetro vanno sfuse nel mastello verde (senza tappo)!"
+},
+{
+"emoji": "🫙",
+"name": "Barattolo di marmellata",
+"sub": "In vetro, senza coperchio metallico",
+"answer": "Vetro",
+"tip": "Il vasetto va nel Vetro, mentre il coperchio metallico va in Plastica e Metalli!"
+},
+{
+"emoji": "🍳",
+"name": "Olio di frittura esausto",
+"sub": "Raccolto in una bottiglia chiusa",
+"answer": "CCR / Raccolta Dedicata",
+"tip": "Mai nel lavandino! Va portato al CCR Ortolini o nei contenitori stradali dedicati!"
+},
+{
+"emoji": "💊",
+"name": "Farmaci scaduti",
+"sub": "Blister e flaconi medicinali",
+"answer": "CCR / Raccolta Dedicata",
+"tip": "I farmaci scaduti vanno nei contenitori presso le Farmacie!"
+},
+{
+"emoji": "🔋",
+"name": "Pile scariche",
+"sub": "Batterie stilo del telecomando",
+"answer": "CCR / Raccolta Dedicata",
+"tip": "Le pile vanno nei contenitori dedicati presso rivenditori o al CCR Ortolini!"
+},
+{
+"emoji": "☕",
+"name": "Fondi di caffè e bustina tè",
+"sub": "Scarti organici della colazione",
+"answer": "Organico",
+"tip": "Fondi di caffè e filtri in carta vanno nell'Organico!"
+},
+{
+"emoji": "🍎",
+"name": "Bucce di frutta e verdura",
+"sub": "In sacchetto compostabile",
+"answer": "Organico",
+"tip": "Gli scarti vegetali vanno nell'Organico con sacchetto compostabile!"
+},
+{
+"emoji": "🏺",
+"name": "Tazzina in ceramica rotta",
+"sub": "Porcellana da cucina",
+"answer": "Non Riciclabile",
+"tip": "Ceramica e porcellana NON vanno nel vetro, ma nel Non Riciclabile!"
+},
+{
+"emoji": "💡",
+"name": "Tubo al Neon o lampadina LED",
+"sub": "Illuminazione a basso consumo",
+"answer": "CCR / Raccolta Dedicata",
+"tip": "Neon e LED sono RAEE e vanno conferiti al CCR di Contrada Ortolini!"
+},
+{
+"emoji": "🧴",
+"name": "Flacone vuoto dello shampoo",
+"sub": "Plastica rigida svuotata",
+"answer": "Plastica e Metalli",
+"tip": "I flaconi vuoti dei detergenti vanno in Plastica e Metalli!"
+},
+{
+"emoji": "📦",
+"name": "Scatola di cartone piegata",
+"sub": "Imballaggio da spedizione",
+"answer": "Carta e Cartone",
+"tip": "Va piegata e conferita nella Carta e Cartone!"
+},
+{
+"emoji": "🧻",
+"name": "Tovagliolo di carta sporco di cibo",
+"sub": "Usato a tavola durante il pasto",
+"answer": "Organico",
+"tip": "I tovaglioli sporchi di alimenti sono compostabili e vanno nell'Organico!"
+},
+{
+"emoji": "📜",
+"name": "Carta forno usata",
+"sub": "Foglio da cottura per teglia",
+"answer": "Non Riciclabile",
+"tip": "La carta forno non è riciclabile nella carta: va nel Non Riciclabile!"
+},
+{
+"emoji": "🥚",
+"name": "Gusci d'uovo",
+"sub": "Residui di cucina",
+"answer": "Organico",
+"tip": "I gusci d'uovo vanno nell'Organico (mastello marrone)!"
+},
+{
+"emoji": "🛋️",
+"name": "Vecchia poltrona o materasso",
+"sub": "Rifiuto ingombrante domestico",
+"answer": "CCR / Raccolta Dedicata",
+"tip": "Va portato al CCR Ortolini o prenotato il ritiro gratuito GIAL (800 150 078)!"
+}
+]

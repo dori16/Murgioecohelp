@@ -1,0 +1,268 @@
+[
+{
+"name": "Scarti di cucina, bucce di frutta e verdura",
+"keywords": "scarti cucina bucce frutta verdura avanzi cibo pasta pane",
+"fraction": "Organico",
+"rule": "Nel Centro Urbano conferire in buste biodegradabili e compostabili nel mastello marrone. NELL'AGRO NON C'È RITIRO PORTA A PORTA DELL'ORGANICO: va gestito con compostaggio domestico o conferito ai CCR (Ortolini o Zona Industriale).",
+"emoji": "🍎"
+},
+{
+"name": "Fondi di caffè e filtri di tè o camomilla",
+"keywords": "fondi caffe filtro te camomilla tisane",
+"fraction": "Organico",
+"rule": "Vanno nell'Organico (mastello marrone). Le capsule in plastica/alluminio vanno svuotate oppure conferite nel Non Riciclabile se non separabili.",
+"emoji": "☕"
+},
+{
+"name": "Gusci d'uovo, lische di pesce e piccole ossa",
+"keywords": "gusci uovo uova lische pesce ossa carne",
+"fraction": "Organico",
+"rule": "Vanno nell'Organico (mastello marrone). Gusci di cozze, vongole e molluschi in grandi quantità vanno invece nel Non Riciclabile.",
+"emoji": "🥚"
+},
+{
+"name": "Salviette e fazzoletti di carta sporchi di cibo",
+"keywords": "salviette tovaglioli fazzoletti carta unti sporchi cibo",
+"fraction": "Organico",
+"rule": "Se sporchi di alimenti (non di sostanze chimiche/trucco) si compostano nell'Organico (mastello marrone).",
+"emoji": "🧻"
+},
+{
+"name": "Tappi di sughero naturale",
+"keywords": "tappi sughero vino spumante",
+"fraction": "Organico",
+"rule": "Il sughero naturale è biodegradabile: conferiscilo nell'Organico (mastello marrone).",
+"emoji": "🍾"
+},
+{
+"name": "Fiori recisi, foglie e piccole potature domestiche",
+"keywords": "fiori recisi foglie piante erba piccole potature giardino",
+"fraction": "Organico",
+"rule": "Piccole quantità domestiche vanno nell'Organico. Per sfalci abbondanti prenota il ritiro gratuito GIAL (800 150 078) o vai al CCR Ortolini.",
+"emoji": "🌿"
+},
+{
+"name": "Ceneri spente di caminetto o stufa a legna",
+"keywords": "cenere ceneri camino caminetto stufa legna pellet",
+"fraction": "Organico",
+"rule": "Solo se completamente fredde e derivanti da legna non trattata, in piccole quantità nell'Organico.",
+"emoji": "🪵"
+},
+{
+"name": "Cartone della pizza (pulito vs unto)",
+"keywords": "cartone pizza scatola pizza sporco unto pulito",
+"fraction": "Carta e Cartone",
+"rule": "Il coperchio e le parti pulite vanno nella Carta (mastello blu). La parte inferiore unta di olio o sporca di mozzarella va strappata e messa nell'Organico o nel Non Riciclabile!",
+"emoji": "🍕"
+},
+{
+"name": "Tetrapak (brik di latte, succhi di frutta, panna)",
+"keywords": "tetrapak brik latte succo frutta panna vino",
+"fraction": "Carta e Cartone",
+"rule": "A Martina Franca (ARO TA2) i contenitori Tetrapak vanno sciacquati, schiacciati e conferiti nella Carta e Cartone (mastello blu).",
+"emoji": "🧃"
+},
+{
+"name": "Giornali, riviste, libri e quaderni",
+"keywords": "giornali riviste libri quaderni fogli appunti volantini",
+"fraction": "Carta e Cartone",
+"rule": "Conferire nella Carta e Cartone (mastello blu), rimuovendo eventuali copertine plastificate o spirali metalliche.",
+"emoji": "📰"
+},
+{
+"name": "Scatole di cartone, imballaggi e cartoncini",
+"keywords": "scatole cartone imballaggi pacchi amazon pasta cereali",
+"fraction": "Carta e Cartone",
+"rule": "Piegare e ridurre il volume delle scatole prima di inserirle nel mastello blu (o legarle ordinatamente accanto al mastello).",
+"emoji": "📦"
+},
+{
+"name": "Sacchetti di carta del pane e rotoli carta igienica",
+"keywords": "sacchetti pane carta rotoli scottex carta igienica",
+"fraction": "Carta e Cartone",
+"rule": "Vanno nella Carta e Cartone (mastello blu), purché non unti o sporchi di cibo.",
+"emoji": "🥖"
+},
+{
+"name": "Bottiglie d'acqua e bibite in plastica",
+"keywords": "bottiglie acqua bibite pet plastica tappo",
+"fraction": "Plastica e Metalli",
+"rule": "Svuotale, schiacciale per il lungo e riavvita il tappo: vanno in Plastica e Metalli (mastello giallo).",
+"emoji": "🧴"
+},
+{
+"name": "Piatti e bicchieri di plastica usa e getta",
+"keywords": "piatti bicchieri plastica usa getta feste",
+"fraction": "Plastica e Metalli",
+"rule": "Piatti e bicchieri di plastica (privi di residui di cibo) sono ammessi in Plastica e Metalli (mastello giallo). Le POSATE di plastica vanno invece nel Non Riciclabile!",
+"emoji": "🥤"
+},
+{
+"name": "Flaconi di detersivi, shampoo e saponi",
+"keywords": "flaconi detersivi shampoo bagnoschiuma candeggina",
+"fraction": "Plastica e Metalli",
+"rule": "Svuotati completamente del contenuto, vanno in Plastica e Metalli (mastello giallo). Se hanno simboli di pericolo (T/F), vanno al CCR Ortolini.",
+"emoji": "🧼"
+},
+{
+"name": "Vaschette alimentari e pellicole da imballaggio",
+"keywords": "vaschette alimentari prosciutto formaggio pellicola buste plastica",
+"fraction": "Plastica e Metalli",
+"rule": "Vaschette in plastica/polistirolo per alimenti (pulite da residui), buste della spesa e film da imballaggio vanno in Plastica e Metalli (mastello giallo).",
+"emoji": "🥡"
+},
+{
+"name": "Lattine in alluminio e scatolette di tonno/pelati",
+"keywords": "lattine alluminio bibite scatolette tonno pelati legumi",
+"fraction": "Plastica e Metalli",
+"rule": "Sciacquale velocemente e conferiscile insieme alla Plastica e Metalli (mastello giallo).",
+"emoji": "🥫"
+},
+{
+"name": "Tappi corona, coperchi metallici e vaschette alluminio",
+"keywords": "tappi corona coperchi barattoli vaschette alluminio carta stagnola",
+"fraction": "Plastica e Metalli",
+"rule": "Tappi dei barattoli di vetro, tappi corona e vaschette/fogli di alluminio puliti vanno in Plastica e Metalli (mastello giallo).",
+"emoji": "🔘"
+},
+{
+"name": "Bombolette spray esaurite (deodoranti, panna)",
+"keywords": "bombolette spray deodorante lacca panna",
+"fraction": "Plastica e Metalli",
+"rule": "Se completamente vuote e NON etichettate con simboli di pericolo tossico/infiammabile (T/F), vanno in Plastica e Metalli.",
+"emoji": "💨"
+},
+{
+"name": "Polistirolo da imballaggio",
+"keywords": "polistirolo imballaggio elettrodomestici vaschette",
+"fraction": "Plastica e Metalli",
+"rule": "Vaschette e piccoli gusci di polistirolo da imballaggio vanno in Plastica e Metalli (mastello giallo).",
+"emoji": "🧊"
+},
+{
+"name": "Bottiglie di vetro (vino, olio, birra, acqua)",
+"keywords": "bottiglie vetro vino birra olio aceto",
+"fraction": "Vetro",
+"rule": "Svuotate e senza tappo, vanno nel Vetro (mastello verde) sfuse senza sacchetto.",
+"emoji": "🍾"
+},
+{
+"name": "Vasetti e barattoli di vetro (marmellata, sughi)",
+"keywords": "vasetti barattoli vetro marmellata sugo sottaceti omogeneizzati",
+"fraction": "Vetro",
+"rule": "Sciacquati e senza coperchio metallico, vanno nel Vetro (mastello verde).",
+"emoji": "🫙"
+},
+{
+"name": "Scontrini su carta termica",
+"keywords": "scontrino scontrini carta termica ricevute pos",
+"fraction": "Non Riciclabile",
+"rule": "TRABOCCHETTO! Gli scontrini su carta termica NON vanno nella carta, ma nel Non Riciclabile (mastello grigio)!",
+"emoji": "🧾"
+},
+{
+"name": "Bicchieri di vetro da tavola, calici e cristallo",
+"keywords": "bicchiere vetro cristallo calici brocca vetro",
+"fraction": "Non Riciclabile",
+"rule": "TRABOCCHETTO! Bicchieri, calici e cristallo non sono imballaggi in vetro: vanno nel Non Riciclabile (mastello grigio)!",
+"emoji": "🥂"
+},
+{
+"name": "Posate di plastica (forchette, coltelli, cucchiaini)",
+"keywords": "posate plastica forchette coltelli cucchiaini",
+"fraction": "Non Riciclabile",
+"rule": "A differenza di piatti e bicchieri, le posate di plastica vanno conferite nel Non Riciclabile (mastello grigio).",
+"emoji": "🍴"
+},
+{
+"name": "Ceramica, porcellana, terracotta e pirofile Pyrex",
+"keywords": "ceramica porcellana tazze piatti rotto terracotta pyrex",
+"fraction": "Non Riciclabile",
+"rule": "Tazzine, piatti in ceramica, vasi in terracotta e pirofile da forno (Pyrex) NON vanno mai nel vetro: vanno nel Non Riciclabile.",
+"emoji": "🏺"
+},
+{
+"name": "Pannolini, pannoloni e assorbenti igienici",
+"keywords": "pannolini pannoloni assorbenti traverse",
+"fraction": "Non Riciclabile",
+"rule": "Vanno nel Non Riciclabile (mastello grigio). È attivo il ritiro dedicato extra (martedì e sabato) su attivazione presso l'Infopoint GIAL.",
+"emoji": "👶"
+},
+{
+"name": "Lettiere per animali domestici (non compostabili)",
+"keywords": "lettiera gatto sabbia gatti animali",
+"fraction": "Non Riciclabile",
+"rule": "Le lettiere minerali o al silicio vanno nel Non Riciclabile (mastello grigio).",
+"emoji": "🐈"
+},
+{
+"name": "Mozziconi di sigaretta, spugne, gomma e polvere",
+"keywords": "mozziconi sigarette spugne gomma polvere aspirapolvere",
+"fraction": "Non Riciclabile",
+"rule": "Conferire ben chiusi nel Non Riciclabile (mastello grigio).",
+"emoji": "🧹"
+},
+{
+"name": "Carta forno, carta plastificata e carta oleata",
+"keywords": "carta forno carta oleata plastificata salumi",
+"fraction": "Non Riciclabile",
+"rule": "La carta forno e la carta oleata/plastificata dei salumi non sono riciclabili: vanno nel Non Riciclabile (mastello grigio).",
+"emoji": "📜"
+},
+{
+"name": "Lampadine ad incandescenza o alogene",
+"keywords": "lampadine incandescenza alogene",
+"fraction": "Non Riciclabile",
+"rule": "Le vecchie lampadine a filamento vanno nel Non Riciclabile. Neon e lampadine LED vanno invece al CCR Ortolini (RAEE)!",
+"emoji": "💡"
+},
+{
+"name": "Olio vegetale esausto (olio di frittura o sottoli)",
+"keywords": "olio frittura esausto vegetale cucina padella",
+"fraction": "CCR / Raccolta Dedicata",
+"rule": "MAI versarlo nel lavandino! Raccoglilo in una bottiglia chiusa e conferiscilo nei contenitori stradali dedicati o al CCR di Contrada Ortolini.",
+"emoji": "🍳"
+},
+{
+"name": "Farmaci scaduti e blister medicinali",
+"keywords": "farmaci scaduti medicine pillole sciroppi",
+"fraction": "CCR / Raccolta Dedicata",
+"rule": "Conferisci i farmaci scaduti negli appositi contenitori presso le Farmacie di Martina Franca (scatola e bugiardino vanno nella Carta).",
+"emoji": "💊"
+},
+{
+"name": "Pile scariche e batterie portatili",
+"keywords": "pile batterie scariche stilo telecomando",
+"fraction": "CCR / Raccolta Dedicata",
+"rule": "Conferisci le pile negli appositi contenitori presso rivenditori, tabaccai, supermercati o al CCR di Contrada Ortolini.",
+"emoji": "🔋"
+},
+{
+"name": "RAEE (Elettrodomestici, cellulari, TV, lampade LED/Neon)",
+"keywords": "raee elettrodomestici cellulari tv computer frigorifero lavatrice neon led",
+"fraction": "CCR / Raccolta Dedicata",
+"rule": "Portali gratuitamente al CCR di Contrada Ortolini (con Tessera Sanitaria) oppure prenota il ritiro gratuito chiamando GIAL al 800 150 078.",
+"emoji": "📺"
+},
+{
+"name": "Mobili vecchi, materassi e rifiuti ingombranti",
+"keywords": "ingombranti mobili materassi divano armadio reti",
+"fraction": "CCR / Raccolta Dedicata",
+"rule": "Prenota il ritiro gratuito a domicilio chiamando il Numero Verde GIAL 800 150 078 (o 080 222 3245 da cellulare), oppure conferisci al CCR Ortolini.",
+"emoji": "🛋️"
+},
+{
+"name": "Vernici, solventi, bombolette tossiche e toner",
+"keywords": "vernici solventi smalti toner cartucce stampante",
+"fraction": "CCR / Raccolta Dedicata",
+"rule": "Sono rifiuti pericolosi (RUP): conferiscili esclusivamente presso il Centro Comunale di Raccolta (CCR) in Contrada Ortolini.",
+"emoji": "🎨"
+},
+{
+"name": "Indumenti usati, scarpe e borse",
+"keywords": "indumenti vestiti usati scarpe borse tessili",
+"fraction": "CCR / Raccolta Dedicata",
+"rule": "Se in buono stato, conferiscili nei cassonetti bianchi dedicati agli abiti usati o al CCR Ortolini; se strappati/inutilizzabili nel Non Riciclabile.",
+"emoji": "👕"
+}
+]

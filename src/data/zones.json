@@ -1,0 +1,841 @@
+[
+{
+"id": "u_centro",
+"type": "urbano",
+"name": "Centro Storico - Extramurale",
+"subtitle": "Zone Centro Storico & Extramurale: Piazza Plebiscito, Corso Vittorio Emanuele, Corso Italia, Via Mazzini, Via Rossini",
+"note": "Esposizione dalla sera prima dalle 20:00 entro le 06:00. Per la ZONA CENTRO STORICO lo stesso giorno dalle 05:00 entro le 08:00. Vietato il sacco nero.",
+"schedule": {
+"0": [
+"Nessun ritiro previsto"
+],
+"1": [
+"Organico"
+],
+"2": [
+"Non Riciclabile"
+],
+"3": [
+"Organico",
+"Carta e Cartone"
+],
+"4": [
+"Plastica e Metalli"
+],
+"5": [
+"Organico",
+"Vetro"
+],
+"6": [
+"Plastica e Metalli"
+]
+},
+"streets": [
+"Tutte le vie del centro storico",
+"Via G. Lanucara",
+"Via Principe di Napoli",
+"Via Abate Fighera",
+"Via M. Santovito",
+"Via Giuseppe Verdi",
+"Piazza 20 Settembre",
+"Via Principessa Elena",
+"Piazza Umberto I",
+"Via Vodice",
+"Via Giuseppe Battaglini",
+"Via Giuseppe Testa (stradina da via Carmine a vico Secondo Giuseppe Testa)",
+"Via Livio Andronico",
+"Via Cristo La Grotta",
+"Via Spirito Santo",
+"Via Umberto Giordano",
+"Via Provvidenza",
+"Vico Trieste",
+"Via Archita",
+"Via Niccolò Piccinni",
+"Via Gaetano Donizetti",
+"Via Puccini",
+"Via Pietro Mascagni",
+"Via Giovanni Simonetti",
+"Vico Terzo Malta",
+"Via Giovanni Paisiello",
+"Via Antonio Simeone",
+"Vico Secondo Malta",
+"Via Vincenzo Bellini",
+"Via Leonardo Olivieri",
+"Vico I Malta",
+"Via Gioacchino Rossini",
+"Via Giuseppe Aprile",
+"Via Saverio Mercadante",
+"Vico Primo Mulino San Martino",
+"Via Giovanbattista Pergolesi",
+"Via Rocco Goffredo",
+"Via Luigi Maffei",
+"Via Serramancone",
+"Via Carlo Fedele",
+"Via Antonio Marraffa",
+"Vico Secondo dei Mille",
+"Via Raimondo da Martina",
+"Piazza Mario Pagano",
+"Via della Valle",
+"Vico Votano",
+"Vico Primo Gioacchino Rossini",
+"Vico Primo Votano",
+"Via Votano",
+"Via Pietro Barnaba",
+"Vico Gaetano Donizetti",
+"Vico I Mario Pagano",
+"Via Don Lorenzo Perosi",
+"Via Mulino S. Martino dal 2 al 12 e dal 1 al 25",
+"Via Trento",
+"Via Trieste (dal 1 al 21) e (dal 2 al 28)",
+"Via Malta",
+"Corso Italia",
+"Via Luigi Galvani",
+"Via Paolotti incluso vico I Paolotti escluso (2-4-6)",
+"Via Costa",
+"Via Carmine fino al 53 dispari e fino al 4 pari",
+"Via Valle d'Itria",
+"Via E. Montale dal 1 al 3 e dal 2 al 16",
+"Via E. Vittorini dal 1 al 3 e dal 2 al 10",
+"Via Francesco Caramia",
+"Via Martino Marinosci"
+]
+},
+{
+"id": "u_carmine",
+"type": "urbano",
+"name": "Carmine - Palombelle",
+"subtitle": "Via Carmine, Via Mottola, Via Alberobello, Via Chiancaro, Via Cesare Pavese, Piazzale Giubileo 2000",
+"note": "Esposizione dalla sera prima dalle 20:00 entro e non oltre le ore 06:00. Vietato il sacco nero.",
+"schedule": {
+"0": [
+"Nessun ritiro previsto"
+],
+"1": [
+"Organico",
+"Carta e Cartone"
+],
+"2": [
+"Plastica e Metalli"
+],
+"3": [
+"Organico",
+"Non Riciclabile"
+],
+"4": [
+"Vetro"
+],
+"5": [
+"Organico",
+"Plastica e Metalli"
+],
+"6": [
+"Nessun ritiro previsto"
+]
+},
+"streets": [
+"Via Carmine dal 55 al 97 o dal 2 al 36",
+"Via Antonio Chionna",
+"Via della Resistenza",
+"Via Prima Traversa Alberobello",
+"Via Salvatore Quasimodo",
+"Via Eugenio Montale dal 15 in poi e dal 18 in poi",
+"Via Francesco Borromini",
+"Via Cesare Pavese",
+"Via Nicola dei Greci",
+"Via Luigi Vanvitelli",
+"Via Mottola dal 1 al 13 e dal 2 al 82",
+"Via Seconda Traversa Alberobello",
+"Via Chiancaro",
+"Via Carlo Colucci",
+"Via Angelo Raffaele Magli",
+"Via Don Minzoni",
+"Via Ugo Foscolo",
+"Via Avvocato Mario Greco",
+"Via Elio Vittorini dal 15 in poi e dal 12 in poi",
+"Vico Primo Giuseppe Testa",
+"Via Arrigo Boito",
+"Vico Secondo Giuseppe Testa",
+"Via Guido Gozzano",
+"Via Giuseppe Testa (esclusa stradina da via Carmine a vico Secondo Giuseppe Testa)",
+"Via Augusto Righi",
+"Via Edmondo De Amicis",
+"Via Francesco De Sanctis",
+"Via Antonio Gramsci",
+"Via Belvedere",
+"Via Donato Lella",
+"Via Leonardo da Vinci",
+"Via dei Lavoratori",
+"Vico dei Lavoratori",
+"Via Fratelli Griffi",
+"Via Miravalle",
+"Via Bellavista",
+"Via Enrico Fermi",
+"Via Alberobello",
+"Via Locorotondo 1-1A-1B-1C-1D-1E",
+"Piazzale Giubileo 2000",
+"Via Sebastiano Carucci",
+"Via A. Pizzigallo"
+]
+},
+{
+"id": "u_stazione",
+"type": "urbano",
+"name": "Stazione - San Paolo",
+"subtitle": "Zone Stazione & San Paolo: Via della Stazione, Via Pergolo, Via Marconi, Strada San Paolo, Strada Lanzo",
+"note": "Esposizione dalla sera prima dalle 20:00 entro e non oltre le ore 06:00. Vietato il sacco nero.",
+"schedule": {
+"0": [
+"Nessun ritiro previsto"
+],
+"1": [
+"Plastica e Metalli"
+],
+"2": [
+"Organico",
+"Non Riciclabile"
+],
+"3": [
+"Carta e Cartone"
+],
+"4": [
+"Organico",
+"Plastica e Metalli"
+],
+"5": [
+"Vetro"
+],
+"6": [
+"Organico"
+]
+},
+"streets": [
+"Via Giuseppe Guglielmi tutti i numeri dispari",
+"Strada Saliscendi zona F",
+"Strada Tiro a Segno",
+"Via delle Murge",
+"Via Carlo Pisacane",
+"Via Pergolo solo dispari",
+"Via Giovanni Giolitti",
+"Via dei Fiori",
+"Via Mulino San Martino dal 14 al 22 e dal 27 al 41",
+"Via Teano dal 58 in poi e dal 79 in poi",
+"Via Galileo Galilei",
+"Via Antonio Genovesi",
+"Via Michelangelo Semeraro",
+"Via Alfredo Fighera",
+"Via Antonio Pulito",
+"Via Gaetano Filangieri",
+"Via della Libertà dal 132 in poi e dal 79 in poi",
+"Via Avvocato Giovanni Serio",
+"Via Antonio Fogazzaro",
+"Via Grazia Deledda",
+"Via Giovanni Bovio",
+"Prima Traversa Giolitti",
+"Via Depretis",
+"Via Antonio Rosmini",
+"Via Italo Svevo",
+"Corso dei Mille dal 148 in poi e dal 109 in poi (compreso vico V)",
+"Via della Stazione",
+"Via Massafra dal 2 al 18 e dal 1 al 9",
+"Strada Lanzo",
+"Strada Franzullo",
+"Strada Terza Pizzo del Vento",
+"Strada Pilozzo",
+"Strada Prima Pizzo del Vento",
+"Strada Seconda Petrosa",
+"Strada Tagliente",
+"Strada Rossini",
+"Strada Petrosa",
+"Strada Pizzo del Vento",
+"Strada San Paolo"
+]
+},
+{
+"id": "u_mercato",
+"type": "urbano",
+"name": "Mercato",
+"subtitle": "Via Taranto, Corso Italia, Piazza Vittorio Veneto, Via Sant'Eligio, Via Giuseppe Toniolo, Via Madonna Piccola",
+"note": "Esposizione dalle 20:00 alle 06:00. Il mercoledì le utenze residenti nell'area mercatale devono esporre dalle 11:00 alle 14:00. Vietato il sacco nero.",
+"schedule": {
+"0": [
+"Nessun ritiro previsto"
+],
+"1": [
+"Plastica e Metalli"
+],
+"2": [
+"Organico"
+],
+"3": [
+"Vetro",
+"Plastica e Metalli"
+],
+"4": [
+"Organico"
+],
+"5": [
+"Non Riciclabile",
+"Carta e Cartone"
+],
+"6": [
+"Organico"
+]
+},
+"streets": [
+"Strada Madonna Piccola",
+"Via Leone XIII",
+"Via Maria D'Enghien solo il civico 14",
+"Via Vincenzo Lupoli",
+"Via Madonna Piccola",
+"Via Sant'Eligio",
+"Via Decio Raggi dal 2 al 8 e dal 1 al 17",
+"Via Stefano Orimini dal 2 al 16",
+"Via Fratelli Caramia",
+"Via Armando Micoli",
+"Via Giuseppe Toniolo",
+"Via Leonardantonio Fullone",
+"Via delle Arti",
+"Via Benedetto Croce",
+"Viale Domenico Carella",
+"Via Pantaleone Nardelli",
+"Via dei Cosmonauti",
+"Parallela Via Benedetto Croce",
+"Via Pietro Gaona",
+"Via Antonio Bruni",
+"Via Enrico Toti da Corso Messapia",
+"Via Guglielmo Oberdan",
+"Via Bainsizza",
+"Via Vito Basile",
+"Via Gaetano Grassi",
+"Via Nazario Sauro",
+"Via Giuseppe Grassi",
+"Via Francesco Barnaba",
+"Via Montegrappa",
+"Strada Santoro",
+"Via Francesco Zito dal 1 al 11",
+"Via Paolo Motolese",
+"Piazza Vittorio Veneto",
+"Via Francesco Fischetti",
+"Piazza Francesco Crispi",
+"Via Madonnina",
+"Via Francesco Caroli",
+"Via delle Scienze",
+"Via Giacomo Veneziano",
+"Via Leonida",
+"Piazzetta Sant'Antonio",
+"Via Serranuda dal 2 al 18 e dal 1 al 23",
+"Via Fabio Filzi",
+"Via Francesco Semeraro",
+"Via Albanese",
+"Via Giulio Recupero",
+"Piazza Filippo D'Angiò",
+"Via dello Stadio",
+"Via Monti del Duca dal 1 al 25 e dal 2 al 14",
+"Via della Sanità",
+"Via Armando Diaz",
+"Via Pietro Scialpi",
+"Via Taranto dal 1 al 107 e dal 2 al 70",
+"Corso Italia dal 29 al 45 e dal 96 al 120",
+"Piazza Guglielmo Marconi"
+]
+},
+{
+"id": "u_montetullio",
+"type": "urbano",
+"name": "Montetullio - Sanità",
+"subtitle": "Strada Montetullio, Via Mottola, Via Pergolo, Strada Crispiano, Via Massafra, Via Maria D'Enghien",
+"note": "Esposizione dalla sera prima dalle 20:00 entro e non oltre le ore 06:00. Vietato il sacco nero.",
+"schedule": {
+"0": [
+"Nessun ritiro previsto"
+],
+"1": [
+"Organico",
+"Vetro"
+],
+"2": [
+"Plastica e Metalli"
+],
+"3": [
+"Organico"
+],
+"4": [
+"Carta e Cartone",
+"Plastica e Metalli"
+],
+"5": [
+"Organico"
+],
+"6": [
+"Non Riciclabile"
+]
+},
+"streets": [
+"Via Giuseppe Guglielmi solo numeri pari",
+"Via Mottola dal 15 al 29",
+"Via Maria Russani",
+"Strada Montetullio dal 2 al 12 e dal 1 al 7",
+"Strada Casina Gemma dal 2 al 24 e dal 1 al 3",
+"Via Pergolo solo numeri pari fino al 58",
+"Via Santa Maria Mazzarullo",
+"Via Caduti in Russia",
+"Strada Crispiano dal 2 al 46 e dal 1 al 89",
+"Via Massafra dal 20 al 36 e dal 11 al 19 (dal 2 al 26 ZONA E e dal 1 al 69 ZONA F)",
+"Via Massafra II Tratturo a sx dopo Aeronautica direz. Massafra",
+"Via Stefano Raguso",
+"Via Maria D'Enghien tranne il civico 14",
+"Via Guicciardini",
+"Via Giuseppe Chiarelli",
+"Strada Villa Castelli fino al 14",
+"Strada Giuliani ZONA F",
+"Via Pietro Biancofiore",
+"Via Eva Acquaro",
+"Via Maria Pulito",
+"Via Antonio Fedele insegnante",
+"Via Donato Iacovazzo"
+]
+},
+{
+"id": "u_paolotti",
+"type": "urbano",
+"name": "Paolotti - Ospedale",
+"subtitle": "Presidio Ospedaliero Valle d'Itria, Viale Europa, Viale Alcide De Gasperi, Piazza San Francesco da Paola, Via Orazio Flacco, Via Ceglie",
+"note": "Esposizione dalla sera prima dalle 20:00 entro e non oltre le ore 06:00. Vietato il sacco nero.",
+"schedule": {
+"0": [
+"Nessun ritiro previsto"
+],
+"1": [
+"Organico"
+],
+"2": [
+"Organico",
+"Vetro"
+],
+"3": [
+"Non Riciclabile"
+],
+"4": [
+"Organico",
+"Plastica e Metalli"
+],
+"5": [
+"Carta e Cartone"
+],
+"6": [
+"Plastica e Metalli"
+]
+},
+"streets": [
+"Via Alfonso Motolese",
+"Via Brigata Regina",
+"Viale Europa",
+"Via Sallustio",
+"Via Pitagora",
+"Piazza San Francesco da Paola",
+"Via Stefano Orimini dal 18 e dal 1 in poi",
+"Via Orazio Flacco",
+"Via Filippo Corridoni",
+"Via Berardo Leone",
+"Via Letizia Marinosci",
+"Via Lelio Fanelli",
+"Via Magna Grecia",
+"Via Serranuda dal 18 in poi e dal 25 in poi",
+"Via Antonio Cantore",
+"Via Antonio Pacinotti",
+"Via Alessandro Volta",
+"Via Paolotti fino al 6",
+"Via Virgilio",
+"Via Galileo Ferraris",
+"Via Cesare Battisti",
+"Via Damiano Chiesa",
+"Via Enrico Toti fino Corso Messapia",
+"Via Francesco Zito dal 2 al 12",
+"Via Giuseppe Parini",
+"Via Generale Michele Semeraro",
+"Via San Michele",
+"Via Lorenzo Bernini",
+"Via degli Almiranti",
+"Via Irene Del Vecchio",
+"Via Ennio",
+"Via Celestino Basile",
+"Via Gabriele D'Annunzio",
+"Via Salvatore Basile",
+"Via Tenente Francesco Ippolito",
+"Via Lucrezio Caro",
+"Via Ceglie dal 2 al 28 e dal 1 al 3",
+"Via Decio Raggi dal 10 al 18 e dal 19 al 31",
+"Via Pietro del Tocco",
+"Via F. Corridoni",
+"Corso Messapia",
+"Via Alcide De Gasperi"
+]
+},
+{
+"id": "u_fabbricarossa",
+"type": "urbano",
+"name": "Fabbrica Rossa",
+"subtitle": "Corso dei Mille, Via della Libertà, Via Teano, Via Alessandro Fighera, Via Davide Carrieri, Via Taranto",
+"note": "Esposizione dalla sera prima dalle 20:00 entro e non oltre le ore 06:00. Vietato il sacco nero.",
+"schedule": {
+"0": [
+"Nessun ritiro previsto"
+],
+"1": [
+"Organico",
+"Carta e Cartone"
+],
+"2": [
+"Plastica e Metalli"
+],
+"3": [
+"Organico",
+"Non Riciclabile"
+],
+"4": [
+"Vetro"
+],
+"5": [
+"Organico",
+"Plastica e Metalli"
+],
+"6": [
+"Nessun ritiro previsto"
+]
+},
+"streets": [
+"Via Trieste dal 23 e dal 28 in poi",
+"Via Alessandro Fighera",
+"Via della Libertà dal 2 al 130 e dal 1 al 17",
+"Via Teano dal 2 al 56 e dal 1 al 79",
+"Via Volturno",
+"Viale dei Pini",
+"Via Capodiferro",
+"Via Agostino Bertani",
+"Via Giovanni Pascoli",
+"Via delle Ortensie",
+"Via Luigi Pirandello",
+"Via dei Cedri",
+"Via Antonio Micoli",
+"Via Giovanni Verga",
+"Via dei Giardini",
+"Via Oronzo Demita",
+"Vico Secondo dei Mille",
+"Via Vittorio Emanuele Orlando",
+"Via Palermo",
+"Via Michele Casavola",
+"Via Rocco Goffredo dal 30 al 36 e dal 29 al 33",
+"Via Davide Carrieri",
+"Via Giovanni Mongelli",
+"Via Quarto",
+"Via Piave",
+"Via Paolo Grassi",
+"Via Francesco Petrarca",
+"Via Marsala",
+"Via Aspromonte",
+"Via Calatafimi",
+"Via San Girolamo Emiliani",
+"Via Ungaretti",
+"Via Michele Giuliani",
+"Via Carlo Goldoni",
+"Via Giosuè Carducci",
+"Viale dei Lecci",
+"Corso dei Mille dal 2 al 149 e dal 1 al 107 (fino al vico V Corso dei Mille)",
+"Via Taranto dal 72 al 100",
+"Via Alessandro Marinosci",
+"Via Lorenzo D'Arcangelo",
+"Piazzetta Michele Carrieri",
+"Via Giuseppe Fanelli"
+]
+},
+{
+"id": "a_agro1",
+"type": "agro",
+"name": "Agro 1",
+"subtitle": "Zone A - B - C - D (Area delimitata da Via Locorotondo dir. Locorotondo lato sinistro a Via Mottola esclusa)",
+"note": "RITIRO OGNI 14 GIORNI (QUATTORDICINALE) • ATTENZIONE AGRO: Il ritiro porta a porta nell'Agro NON prevede l'Organico! L'organico va smaltito mediante compostaggio domestico oppure conferito direttamente ai Centri Comunali di Raccolta. Esposizione entro le ore 06:00.",
+"biweekly": true,
+"schedule": {
+"0": [
+"Nessun ritiro previsto"
+],
+"1": [
+"Plastica e Metalli"
+],
+"2": [
+"Vetro"
+],
+"3": [
+"Non Riciclabile"
+],
+"4": [
+"Carta e Cartone"
+],
+"5": [
+"Nessun ritiro ordinario"
+],
+"6": [
+"Nessun ritiro ordinario"
+]
+},
+"streets": [
+"Abbazia - Curcio",
+"Acquarulo",
+"Badessa",
+"Barratta I",
+"Battaglini",
+"Bellocchio",
+"Bellocchio II",
+"Bonfiglio",
+"Bradamonte",
+"Canonica",
+"Canonica II",
+"C.da Confine",
+"C.da Maranna",
+"C.da Signorangela Capitolo",
+"Capitolo",
+"Capitolo-Staffone",
+"Capo di Gallo-Zippo",
+"Caramia",
+"Carpini",
+"Chiafele",
+"Chiancaro",
+"Chirulli",
+"Colucci",
+"Colucci-Concofino",
+"Cupa-Battaglini",
+"Cupa-Rampone",
+"Curcio",
+"Delfini",
+"Donna Pasqua",
+"Falmegna",
+"Faraone - Battaglini",
+"Faraone - Pastore",
+"Finimondo",
+"Foggia di Barnaba",
+"Gelatura",
+"Giorgio La Femmina",
+"Grassitello Primo",
+"Lamia del Sughero",
+"Maccarone - Capitolo",
+"Madonna d'Andria",
+"Mangutello",
+"Maranna-Capitolo",
+"Masarana - Maccarone",
+"Martucci-Staffone",
+"Mongelli",
+"Monte Ilario",
+"Monte Tre Carlini",
+"Monte Tre Carlini II",
+"Mottola",
+"Nigri-Motolese",
+"Ospedale",
+"Papadomenico",
+"Pizzo Rosso",
+"Pozzo Scorzone-Pizzo Rosso",
+"Pozzo Tre Pile",
+"Risana",
+"Ritunno",
+"Rosato",
+"Sacramento",
+"Santalecchìa",
+"Sant'Elia-Monte Tre Carlini",
+"Seppelanardo",
+"Sorressa",
+"SP 56",
+"Spartacavalluzzi",
+"Str. Canonica (ZA)",
+"Str. Capitolo Colucci",
+"Str. Cureggia (ZB)",
+"Str. del Milanese",
+"Str. Falsegna",
+"Str. Foggia di Barnaba",
+"Str. Locorotondo (ZA)",
+"Str. M. Falsegna (ZA)",
+"Str. Maranna (ZB)",
+"Str. Ritunno",
+"Strada Alberobello",
+"Strada Capo di G. Zippo",
+"Strada Curcio (ZC)",
+"Strada Micela",
+"Strada Nigri (ZA)",
+"Strada Noci (ZD)",
+"Strada Santalecchìa",
+"Strada Statale 172 dei Trulli",
+"Strada Monte Ilario",
+"Traversa",
+"Uva Piena",
+"Vaccara",
+"Via Alagna (ZC)",
+"Via Alberobello (ZC)",
+"Volpe - Signorangela",
+"Volza"
+]
+},
+{
+"id": "a_agro2",
+"type": "agro",
+"name": "Agro 2",
+"subtitle": "Zone E - F - G - H (Solo San Domenico e Monti del Duca; area da Via Mottola a Via Monti del Duca e Via San Domenico; esclusa Zona Urbana)",
+"note": "RITIRO OGNI 14 GIORNI (QUATTORDICINALE) • ATTENZIONE AGRO: Il ritiro porta a porta nell'Agro NON prevede l'Organico! L'organico va smaltito mediante compostaggio domestico oppure conferito direttamente ai Centri Comunali di Raccolta. Esposizione entro le ore 06:00.",
+"biweekly": true,
+"schedule": {
+"0": [
+"Nessun ritiro previsto"
+],
+"1": [
+"Vetro"
+],
+"2": [
+"Carta e Cartone"
+],
+"3": [
+"Nessun ritiro ordinario"
+],
+"4": [
+"Nessun ritiro ordinario"
+],
+"5": [
+"Plastica e Metalli"
+],
+"6": [
+"Non Riciclabile"
+]
+},
+"streets": [
+"C.da San Domenico",
+"Carrucola",
+"Foggevo",
+"Infarinata",
+"Madonna del Pozzo",
+"Minco di Tata",
+"Mita",
+"Monti del Duca",
+"Padula cappa",
+"Pergolo",
+"Petrone-Conserva",
+"Pilozzo",
+"Pozzo del Vento",
+"Santoro",
+"Scattapignatta",
+"SP 51",
+"SP 52",
+"SP 53",
+"SP 54",
+"Strada Calcarello",
+"Strada Crispiano",
+"Strada Lamia vecchia",
+"Strada Mottola zona D",
+"Strada Porcile",
+"Strada Porcile Palei",
+"Strada Redentore Trasconi",
+"Strada Roviste",
+"Strada San Domenico",
+"Strada Voccola Zona F",
+"Tagliente",
+"Trasconi",
+"Trasconi-Chiancone",
+"Tre Piantelle",
+"Via Massafra",
+"Via Montetullio - Casina Gemma"
+]
+},
+{
+"id": "a_agro3",
+"type": "agro",
+"name": "Agro 3",
+"subtitle": "Zone H - I - L - M (Zona H escluso Str. San Domenico e Str. Monti del Duca; area da Str. Pasqualone, Casavola, Carbonico, Varrone, Falcecchia, Peppuccio fino a Via Locorotondo lato destro)",
+"note": "RITIRO OGNI 14 GIORNI (QUATTORDICINALE) • ATTENZIONE AGRO: Il ritiro porta a porta nell'Agro NON prevede l'Organico! L'organico va smaltito mediante compostaggio domestico oppure conferito direttamente ai Centri Comunali di Raccolta. Esposizione entro le ore 06:00.",
+"biweekly": true,
+"schedule": {
+"0": [
+"Nessun ritiro previsto"
+],
+"1": [
+"Nessun ritiro ordinario"
+],
+"2": [
+"Nessun ritiro ordinario"
+],
+"3": [
+"Vetro"
+],
+"4": [
+"Plastica e Metalli"
+],
+"5": [
+"Carta e Cartone"
+],
+"6": [
+"Non Riciclabile"
+]
+},
+"streets": [
+"C.da Caliandro",
+"C.da Falcecchia",
+"C.da Rospano",
+"Caliandro-Carvalò",
+"Capo di Gallo-San Carlo-Cicerone",
+"Cappuccini",
+"Cavaliere",
+"Conca d'oro",
+"Cuoco",
+"Cuoco II",
+"Cupina",
+"De Siati",
+"Del Monte",
+"Ferrera",
+"Chiancone",
+"Grotta",
+"Madonna del Rosario",
+"Madonna Dell'Arco",
+"Manampola",
+"Martellotta",
+"Monache",
+"Monache-Cicerone",
+"Monte Pelusiello",
+"Monte Stabile",
+"Montefellone",
+"Nuove Caselle-Spezzatarallo",
+"Padre Bonaventura Primo Tronco",
+"Padre Bonaventura Secondo Tronco",
+"Padre Bonaventura Terzo Tronco",
+"Paretone",
+"Pasqualone",
+"Picciorita",
+"Picciorita - Monache",
+"Pipiriello",
+"Pozzo-Salerno",
+"Presidente",
+"Presidente II",
+"San Cosimo-Trazzonara",
+"Sinisi",
+"SP 119",
+"Specchia Tarantina",
+"Str. 2ª Monache",
+"Str. Carlo",
+"Str. Crocifisso",
+"Str. Difesa (ZM)",
+"Str. Frasca Rosa",
+"Str. Mad. delle Grazie",
+"Str. Rospano (ZI)",
+"Str. Semeraro",
+"Strada Cisternino",
+"Strada Difesa",
+"Strada Ferrari",
+"Strada Grottaglie",
+"Strada Ostuni",
+"Strada Peppuccio",
+"Strada Rospano",
+"Strada Statale 172 dei Trulli",
+"Strada Villa Castelli",
+"Trappetto",
+"Vannella",
+"Varrone",
+"Votano - Paretone",
+"Via Ceglie",
+"Via Cisternino (ZM)",
+"Via Peppuccio"
+]
+}
+]
