@@ -1,1437 +1,784 @@
 [
-{
-"name": "Abiti",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Accendino/accendigas",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Accumulatore al piombo",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Acquario",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Agenda di carta o cartoncino",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Albero di natale",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Alimento avariato",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Anta (in ferro, legno, plastica)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Antenna parabolica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Armadio in ferro o in legno",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Asciugacapelli",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Aspirapolvere",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Asse da stiro",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Assorbente igienico",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Attaccapanni in metallo o in plastica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Avanzi di cucina crudi o cotti",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Bacinella e altri oggetti in plastica dura",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Barattolo per alimenti in metallo e alluminio",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Barattolo per alimenti in vetro",
-"cat": "Vetro",
-"official": "Raccolta domiciliare vetro"
-},
-{
-"name": "Barattolo per alimenti in plastica",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Batteria auto",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Batuffolo di cotone",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Baule di legno",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Biancheria intima",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Bicchiere di cristallo",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Bicchiere di vetro",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Bicchiere in plastica usa e getta",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Bicicletta",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Bomboletta spray vuota in alluminio (non infiammabile)",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Bomboletta spray vuota in plastica (non infiammabile)",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Bomboletta spray infiammabile (piena)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale T e/o F/ ecocentro"
-},
-{
-"name": "Borsa e borsetta da viaggio",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Bottiglia di plastica",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Bottiglia di vetro",
-"cat": "Vetro",
-"official": "Raccolta domiciliare vetro"
-},
-{
-"name": "Bottone",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Brick per latte, succhi, ecc. (tetra pak)",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Bucce di frutta o verdura",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Busta di carta",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Busta di plastica o nylon",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Bustina di prodotti cosmetici",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Calcinacci (piccole quantità)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Calcolatrice",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Calendario (privato delle parti non di carta)",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Calze di nylon",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Calze e calzini",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Cancelleria (matite, biro, righelli, ecc)",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Capelli e peli",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Capsula del caffè in alluminio",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Capsula del caffè in plastica",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Carne",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Carta assorbente unta",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Carta carbone",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Carta chimica (scontrini fiscali)",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Carta da forno",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Carta da pacco",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Carta oleata per alimenti",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Carta plastificata",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Carta sporca di prodotti detergenti",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Carta stagnola da cucina",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Cartoncino",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Cartone da pizza (senza residui di cibo)",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Cartone da pizza sporco",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Cartone per bevande (tetra pak)",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Cartuccia d'inchiostro per stampanti",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Cassa di legno",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Cassetta audio/video e relative custodie",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Cassetta per frutta di cartone",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Cassetta per frutta in legno",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Cassetta e altri oggetti in plastica dura",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Cavo elettrico",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Cd e relativa custodia",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Ceneri spente di caminetti",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Ceramica e terracotta (piccole quantità)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Cerotto",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Chewing gum",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Chiavetta usb",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Chiusura in carta stagnola dello yogurt",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Chiusura metallica per vasetti di vetro",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Cialda del caffè in alluminio",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Cialda del caffè in plastica",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Cialda del caffè in stoffa o carta",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Cicca di sigarette e sigaro",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Cintura",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Componenti elettronici",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Computer",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Condizionatore",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Confezione in plastica",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Confezione in cartone",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Damigiana in vetro",
-"cat": "Vetro",
-"official": "Raccolta domiciliare vetro"
-},
-{
-"name": "Divano",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Diluente (solo contenitore)",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Diserbante (solo contenitore)",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Dolci (privi di involucro)",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "DVD e relativa custodia",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Elastico",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Elettrodomestici",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Escrementi di animali domestici",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Etichetta adesiva",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Farmaco scaduto",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale medicinali scaduti/ecocentro"
-},
-{
-"name": "Fazzoletto di carta usato",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Ferro da stiro",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Filtro di tè, tisana e camomilla",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Fili elettrici",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Finestra di legno o alluminio",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Fiore reciso",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Fiore finto (plastica o tessuto)",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Fiore secco",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Foglio pubblicitario",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Foglie secche",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Fondi di caffè",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Forno elettrico",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Fotografia",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Frigorifero (con motore)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Frutta",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Garza",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Giocattolo di piccole dimensioni",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Giornale",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Girello per bambini",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Grattugia elettrica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Gusci di frutta secca o uova",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Gusci di molluschi o crostacei",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Imballaggi in plastica (buste del cibo, buste sottovuoto, ecc.)",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Imballaggi in carta e cartone",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Imballaggi mille bolle (pluriball)",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Indumenti",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Inerti del fai da te (piccole quantità)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Infisso alluminio, plastica e legno",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Insetticida (vuoto)",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Lametta",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Lampadario",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Lampadina basso consumo",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Lampadina tradizionale",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Latta e lattina per alimenti",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Lattina per bevande",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Lavandino in acciaio o in ceramica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Lavastoviglie",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Lavatrice",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Legno da potatura (da verde ornamentale)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Legno verniciato",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Lente di occhiali o a contatto",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Lettiera chimica per animali domestici",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Lettiera naturale per animali domestici (sabbia o segatura)",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Lettore blu ray, cd e dvd",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Libro",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Lisca di pesce",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Luci di natale",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Materasso",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Mattonelle e mattoni (piccole quantità)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Medicamento",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Medicinale scaduto",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale medicinali scaduti/ecocentro"
-},
-{
-"name": "Mensola in legno, plastica e vetro",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Mobile in legno e plastica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Monitor",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Mozzicone di sigaretta e sigaro",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Nastro adesivo",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Nastro per regali",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Neon",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Nylon da imballaggi",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Occhiali",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Olio minerale esausto (olio motore)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Olio vegetale esausto (olio da cucina)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale oli esausti/ecocentro"
-},
-{
-"name": "Ombrello ed ombrellone",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Ortaggi",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Ossi di carne",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Ovatta",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Pallet",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Pane",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Pannolini e pannoloni",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Pasta",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Pc, tablet e laptop",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Pedana in legno o in plastica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Pellicola per alimenti in alluminio",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Pellicola per alimenti in plastica",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Peluches",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Pentola",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Pesce",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Pesticida",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale T e/o F/ecocentro"
-},
-{
-"name": "Pettine e spazzola",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Phon",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Piastrelle (piccole quantità)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Piatto in ceramica o porcellana",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Piatto in plastica usa e getta (anche sporco)",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Pila e batteria a bottone",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale pile esauste/ecocentro"
-},
-{
-"name": "Pirofila",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Plaid",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Polistirolo per alimenti",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Poltrona",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Porcellana",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Porta di legno, ferro e plastica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Posate in acciaio",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Posate in plastica",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Profilattico",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Quaderno",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Quadro",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Raccoglitore in cartone",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Radio",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Radiografia",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Rami di potatura",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Rasoio",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Refrigeratore",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Resti di cucina crudi o cotti",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Rete in ferro per letti",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Retina in plastica per frutta e verdura",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Ringhiera in ferro, legno, plastica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Risonanza magnetica",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Rivista",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Rubinetteria",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Rullino fotografico",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Sacchetto dei surgelati",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Sacchetto dell'aspirapolvere",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Sacchetto di merendine, patatine, salatini",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Sacchetto di carta",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Sanitari",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Salvietta umidificata",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Scaffale in ferro",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Scaldabagno",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Scarpe",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Scatola in cartone e cartoncino",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Scatoletta in alluminio",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Sci e scarponi da sci",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Sciarpa",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Scontrino fiscale",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Scopa",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Secchiello di plastica vuoto e pulito",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Sedia a sdraio",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Sedia in legno, metallo e plastica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Seggiolone per bambini",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Sfalci di erba",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Shopper in plastica",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Siringa (con ago provvisto di cappuccio)",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Sigaretta elettronica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Smalto",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Spazzola e pettine",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Spazzolino da denti",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Specchio",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Spilla da balia",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Spugna",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Stampante",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Stereo",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Straccio e strofinaccio",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Struttura in ferro",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Tagliere in legno e in plastica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Tapparella",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Tappeto e tappetino",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Tappo a corona in metallo",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Tappo in sughero",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Tappo in alluminio",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Tastiera per computer",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Tavolo in legno, metallo e plastica",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Tegame",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Telecamera",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Telefono",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Televisore",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Termometro a mercurio",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Raccolta medicinali scaduti/ecocentro"
-},
-{
-"name": "Termometro elettrico",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Terracotta",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Tessuto",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Toner e inchiostro",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Tovagliolo di carta pulito",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Tovagliolo di carta sporco",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Trapunta",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Truciolato (piccole quantità)",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Tubetto del dentifricio",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Tubo in gomma",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Tubo da giardinaggio in polietilene",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Uova",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Utensile di piccole dimensioni",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Valigia",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Vaschetta per alimenti in plastica",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Vaschetta per alimenti in polistirolo",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Vaschetta per alimenti in alluminio",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Vaschetta in ovtene",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Vasetto in plastica",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Vasetto in metallo",
-"cat": "Plastica e Metalli",
-"official": "Raccolta domiciliare plastica e metalli"
-},
-{
-"name": "Vasetto in vetro",
-"cat": "Vetro",
-"official": "Raccolta domiciliare vetro"
-},
-{
-"name": "Vaso in terracotta",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro"
-},
-{
-"name": "Vassoio da pasticceria in cartone",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Ventilatore",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Verdura",
-"cat": "Organico",
-"official": "Raccolta domiciliare organico"
-},
-{
-"name": "Vernice",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale T e/o F/ecocentro"
-},
-{
-"name": "Vestito",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Contenitore stradale indumenti usati/ecocentro"
-},
-{
-"name": "Videoregistratore",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/Ritiro domiciliare su prenotazione"
-},
-{
-"name": "Volantino non plastificato",
-"cat": "Carta e Cartone",
-"official": "Raccolta domiciliare carta e cartone"
-},
-{
-"name": "Volantino plastificato",
-"cat": "Non Riciclabile",
-"official": "Raccolta domiciliare non riciclabile"
-},
-{
-"name": "Zaino",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Zanzariera",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-},
-{
-"name": "Zerbino",
-"cat": "CCR / Raccolta Dedicata",
-"official": "Ecocentro/raccolta domiciliare su prenotazione"
-}
+{"name":"Abiti","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Accappatoio","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Accendino/accendigas","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Accumulatore al piombo","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Acido muriatico","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Acquaragia","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Acquario","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Adesivi","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Aerosol e spray medicinali scaduti","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Agenda di carta o cartoncino","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Albero di natale","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Album da disegno","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Alimento avariato","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Altalena","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Ammoniaca (piena)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Anima del rotolo di carta da cucina","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Anima del rotolo di carta igienica","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Anta (in ferro, legno, plastica)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Antenna parabolica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Antibiotico scaduto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Antiparassitario","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Antiruggine","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Arance e bucce di agrumi","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Armadio in ferro o in legno","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Asciugacapelli","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Asciugamani","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Asciugatrice","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Aspirapolvere","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Aspirapolvere robot","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Asse da stiro","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Assorbente igienico","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Astuccio di cartone dei cosmetici","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Attaccapanni in metallo o in plastica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Avanzi del pranzo","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Avanzi di carne cotta","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Avanzi di cucina crudi o cotti","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Avanzi di pasta","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Bacchette cinesi in legno","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Bacinella e altri oggetti in plastica dura","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Banana e buccia di banana","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Barattolo dei sottoli o sottaceti (vuoto)","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Barattolo del miele","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Barattolo del pesto o del sugo","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Barattolo della crema spalmabile in vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Barattolo della maionese in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Barattolo della marmellata","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Barattolo delle conserve fatte in casa","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Barattolo di latta del caffè","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Barattolo per alimenti in metallo e alluminio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Barattolo per alimenti in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Barattolo per alimenti in vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Barbecue","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Bastoncino del gelato in legno","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Batteria al litio","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Batteria auto","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Batteria del cellulare","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Batteria del portatile","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Batteria dell'apparecchio acustico","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Batteria dell'orologio","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Batteria della fotocamera","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Batteria della moto","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Batterie ricaricabili","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Batuffolo di cotone","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Baule di legno","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Biancheria intima","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Biberon in plastica","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Bicchiere da tavola in vetro rotto","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Bicchiere di cristallo","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Bicchiere di vetro","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Bicchiere in plastica usa e getta","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bicchieri compostabili","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Bicchierino del caffè in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bicicletta","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Bicicletta elettrica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Bigiotteria","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Biglietto d'auguri (senza parti in plastica o glitter)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Biglietto del bus o del treno in carta","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Biglietto del cinema o del teatro","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Bilancia elettronica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Biscotti e crackers","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Blister trasparente di giocattoli e pile","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Boccetta di vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bollette e documenti cartacei (strappati)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Bollitore elettrico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Bombette e spiedini (senza stecchino in plastica)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Bomboletta della lacca vuota","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bomboletta della panna spray vuota","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bomboletta di vernice spray (piena)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Bomboletta spray infiammabile (piena)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ ecocentro"},
+{"name":"Bomboletta spray vuota in alluminio (non infiammabile)","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bomboletta spray vuota in plastica (non infiammabile)","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Borsa e borsetta da viaggio","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Borsa in tessuto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Bottiglia del ketchup","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bottiglia del latte in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bottiglia del latte in vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottiglia del liquore","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottiglia del succo in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bottiglia del vino","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottiglia dell'aceto","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottiglia dell'acqua in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bottiglia dell'acqua in vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottiglia dell'olio in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bottiglia dell'olio in vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottiglia della bibita in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bottiglia della birra","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottiglia della passata di pomodoro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottiglia dello sciroppo vuota","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottiglia dello spumante","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottiglia di plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Bottiglia di vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottiglietta della birra o della bibita","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Bottone","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Box doccia","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Box per bambini","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Brick per latte, succhi, ecc. (tetra pak)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Bucce di fichi d'india","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Bucce di frutta o verdura","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Bucce di lupini","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Bugiardino dei medicinali","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Busta del caffè sottovuoto","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Busta del pane in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Busta della lettiera vuota","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Busta della mozzarella","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Busta della pasta","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Busta della posta in carta","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Busta di carta","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Busta di plastica o nylon","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Busta imbottita con pluriball","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Busta per lettere (senza finestra in plastica)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Bustina di prodotti cosmetici","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Bustina di tè in carta","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Bustina di tè in nylon","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Caffè macinato scaduto","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Calcinacci (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Calcolatrice","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Caldaia","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Calendario (privato delle parti non di carta)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Calze di nylon","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Calze e calzini","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Camicia","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Cancelleria (matite, biro, righelli, ecc)","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Candeggina scaduta (piena)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Candela","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Cannuccia in plastica","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Capelli e peli","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Cappa aspirante","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Cappelli","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Cappotto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Capsula del caffè compostabile","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Capsula del caffè in alluminio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Capsula del caffè in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Capsula di stagnola delle bottiglie","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Caramelle (senza incarto)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Caricabatterie","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Carne","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Carrello della spesa","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Carrozzina","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Carta adesiva","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Carta assorbente unta","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Carta carbone","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Carta chimica (scontrini fiscali)","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Carta crespa","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Carta da forno","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Carta da pacco","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Carta da regalo (non metallizzata)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Carta da regalo metallizzata o plastificata","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Carta del pane sporca di cibo","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Carta oleata per alimenti","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Carta per alimenti pulita (pane, focaccia)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Carta plastificata","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Carta sporca di prodotti detergenti","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Carta stagnola da cucina","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Carta velina","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Carta vetrata","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Cartellina in cartoncino","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cartolina","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cartoncino","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cartoncino dei giocattoli (senza blister)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cartoncino delle camicie","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cartoncino delle confezioni multiple di lattine","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cartone da pizza (senza residui di cibo)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cartone da pizza sporco","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Cartone della birra","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cartone ondulato","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cartone per bevande (tetra pak)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cartongesso (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Cartuccia d'inchiostro per stampanti","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Cassa di legno","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Cassaforte","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Cassetta audio/video e relative custodie","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Cassetta e altri oggetti in plastica dura","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Cassetta per frutta di cartone","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cassetta per frutta in legno","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Cassettiera","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Catalogo e dépliant","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Cavo elettrico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Cd e relativa custodia","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Cellophane","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Cellulare","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Ceneri spente di caminetti","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Cera per pavimenti (piena)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Ceramica e terracotta (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Cereali per la colazione","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Cerone e cera per mobili (vuoto)","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Cerotto","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Cestino delle fragole","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Chewing gum","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Chiavetta usb","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Chips di polistirolo per imballaggio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Chiusura in carta stagnola dello yogurt","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Chiusura metallica per vasetti di vetro","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Ciabatte","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Cialda del caffè in alluminio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Cialda del caffè in carta compostabile","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Cialda del caffè in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Cialda del caffè in stoffa o carta","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Cicca di sigarette e sigaro","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Cime di rapa e cicorie","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Cintura","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Cioccolato","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Cipolle e aglio","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Citofono","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Ciuccio","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Colla con residui","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Colla stick","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Collirio scaduto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Comodino","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Componenti elettronici","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Compresse scadute","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Computer","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Condizionatore","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Confezione dei biscotti in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Confezione del formaggio in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Confezione della pasta in cartoncino","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Confezione delle pile (blister in plastica)","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Confezione delle uova in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Confezione in cartone","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Confezione in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Congelatore","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Console per videogiochi","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Contenitore della mozzarella","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Contenitore per asporto in alluminio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Contenitore per asporto in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Coperchio di latta","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Coperchio in alluminio del contenitore per asporto","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Coperchio in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Coperte","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Coppetta mestruale","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Coriandoli e stelle filanti","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Costume da bagno","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Cotton fioc","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Cravatta","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Credenza","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Cristalleria rotta (grandi quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Cucina componibile","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Cuffie e auricolari","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Culla","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Cuscino","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Custodia degli occhiali","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Cyclette e attrezzi ginnici","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Damigiana in vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Damigiana rotta","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Decespugliatore","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Deodorante spray vuoto","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Deumidificatore","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Diario scolastico (senza copertina in plastica)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Diluente (solo contenitore)","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Dischetti struccanti","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Diserbante (pieno)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Diserbante (solo contenitore)","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Disgorgante per tubature (pieno)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Dispenser del sapone con pompetta","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Divano","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Divano letto","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Dolci (privi di involucro)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"DVD e relativa custodia","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"E-reader","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Elastico","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Elenco telefonico","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Elettrodomestici","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Epilatore","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Escrementi di animali domestici","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Etichetta adesiva","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Etichetta in carta","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Evidenziatore","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Faretto","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Farina e crusca","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Farmaco scaduto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Farmaco veterinario scaduto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Fave e piselli (baccelli)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Fazzoletto di carta usato","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Federe","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Fermacapelli e mollette per capelli","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Ferro da stiro","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Fertilizzante chimico","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Fiala di medicinale scaduto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Fiala di vetro vuota","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Fiammiferi usati","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Fili elettrici","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Film estensibile da imballaggio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Filo interdentale","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Filtro dell'olio dell'auto","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Filtro della cappa","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Filtro della caraffa filtrante","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Filtro di tè, tisana e camomilla","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Finestra di legno o alluminio","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Fiore finto (plastica o tessuto)","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Fiore reciso","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Fiore secco","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Fiori del mazzo (senza nastri e plastica)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Flacone del bagnoschiuma","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Flacone del collutorio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Flacone del deodorante roll-on","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Flacone del detersivo","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Flacone del latte detergente","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Flacone del sapone liquido","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Flacone dell'ammorbidente","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Flacone dell'igienizzante mani","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Flacone della candeggina vuoto","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Flacone dello shampoo","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Flacone di profumo in vetro (vuoto, senza erogatore)","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Flacone di vitamina e integratori in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Floppy disk","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Focaccia e panzerotti avanzati","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Fogli e fotocopie","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Foglie di piante da appartamento","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Foglie secche","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Foglio pubblicitario","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Fondi di caffè","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Fondi di tisana","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Formaggio avariato","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Fornello elettrico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Forno a microonde","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Forno elettrico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Fotocamera digitale","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Fotografia","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Frangia del mocio","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Friggitrice ad aria","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Friggitrice elettrica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Frigorifero (con motore)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Friselle e taralli","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Frullatore","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Frutta","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Fumetti","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Fustino del detersivo in cartone","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Gabbietta del tappo di spumante","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Garza","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Gazebo","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Gelato sciolto (senza contenitore)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Giocattolo di piccole dimensioni","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Giocattolo elettronico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Giornale","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Girello per bambini","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Giubbotto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Gocce medicinali scadute","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Gomma da cancellare","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Gomma per capelli (elastico)","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Gommapiuma (piccole quantità)","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Grasso di carne","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Grasso di cottura liquido","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale oli esausti/ecocentro"},
+{"name":"Grattugia elettrica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Grissini e crostini","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Guaina impermeabilizzante (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Guanti da cucina in gomma","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Guanti di lana","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Guanti in lattice o monouso","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Guarnizioni in gomma","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Gusci di castagne","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Gusci di frutta secca o uova","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Gusci di mandorle","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Gusci di molluschi o crostacei","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Gusci di noci e nocciole","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Hard disk","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Idropulitrice","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Imballaggi in carta e cartone","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Imballaggi in plastica (buste del cibo, buste sottovuoto, ecc.)","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Imballaggi mille bolle (pluriball)","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Imballo di elettrodomestico in cartone (ridotto in pezzi)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Impregnante per legno","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Incarto delle caramelle","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Incenso","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Indumenti","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Inerti del fai da te (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Infisso alluminio, plastica e legno","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Insalata e verdure a foglia","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Insetticida (pieno)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Insetticida (vuoto)","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Involucro delle merendine","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Jeans","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Lacci per scarpe","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Lametta","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Lampada a risparmio energetico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Lampada al neon","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Lampada da tavolo","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Lampadario","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Lampadario in vetro","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Lampadina alogena","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Lampadina basso consumo","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Lampadina LED","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Lampadina tradizionale","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Lastra di vetro","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Latta dei pomodori pelati","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Latta e lattina per alimenti","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Lattina dell'olio vuota","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Lattina per bevande","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Lavabo","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Lavandino in acciaio o in ceramica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Lavastoviglie","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Lavatrice","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Legno da potatura (da verde ornamentale)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Legno verniciato","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Legumi secchi scaduti","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Lente di occhiali o a contatto","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Lenti a contatto usa e getta","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Lenzuola","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Lettiera chimica per animali domestici","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Lettiera compostabile per gatti","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Lettiera in silicio per gatti","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Lettiera naturale per animali domestici (sabbia o segatura)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Lettino per bambini","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Letto","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Lettore blu ray, cd e dvd","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Libreria","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Libro","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Libro di scuola","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Lima per unghie","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Linoleum","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Liquido antigelo","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Lisca di pesce","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Lische e teste di pesce","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Luci di natale","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Lucido per scarpe","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Macchina da cucire","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Macchina del caffè","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Macchinetta per il gelato","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Maglione","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Marmellata scaduta (senza vasetto)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Mascherina chirurgica","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Mascherina FFP2","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Mastice","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Materasso","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Matita","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Mattonelle (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Mattonelle e mattoni (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Medicamento","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Medicinale scaduto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Mensola in legno, plastica e vetro","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Mobile in legno e plastica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Mobile tv","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Mobili da giardino","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Mollette per bucato in plastica","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Monitor","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Monopattino elettrico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Moquette","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Motosega","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Mouse","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Mozzicone di sigaretta e sigaro","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Nastro adesivo","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Nastro per regali","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Navigatore satellitare","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Negativi fotografici","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Neon","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Noccioli di frutta (pesche, ciliegie, albicocche)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Noccioli di olive","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Nylon da imballaggi","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Occhiali","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Olio d'oliva rancido","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale oli esausti/ecocentro"},
+{"name":"Olio dei freni","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Olio dei sottoli","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale oli esausti/ecocentro"},
+{"name":"Olio del tonno in scatola","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale oli esausti/ecocentro"},
+{"name":"Olio di frittura","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale oli esausti/ecocentro"},
+{"name":"Olio di semi usato","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale oli esausti/ecocentro"},
+{"name":"Olio minerale esausto (olio motore)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Olio vegetale esausto (olio da cucina)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale oli esausti/ecocentro"},
+{"name":"Olive avanzate","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Ombrello ed ombrellone","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Opuscolo","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Orecchiette avanzate","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Ortaggi","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Ossi di carne","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Ovatta","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Pacco di Amazon e corrieri in cartone","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Paglia e fieno (piccole quantità)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Pagliette abrasive","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Pallet","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Palloncini","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Pallone","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Pane","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Panno in microfibra","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Pannocchia di mais (tutolo)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Pannolini e pannoloni","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Pannolino lavabile usurato","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Pantaloni","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Parquet (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Passeggino","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Pasta","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Pastelli e pennarelli colorati","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Patate e bucce di patate","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Pc, tablet e laptop","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Pedana in legno o in plastica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Pellicola per alimenti in alluminio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Pellicola per alimenti in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Pellicola trasparente delle riviste","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Peluches","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Penna","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Pennarello","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Pennello","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Pentola","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Persiana","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Pesce","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Pesce avariato","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Pesticida","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Pettine e spazzola","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Phon","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Piano cottura","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Pianoforte e tastiera elettronica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Piante d'appartamento (senza vaso)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Piastra per capelli","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Piastrelle (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Piatti compostabili (Mater-Bi, polpa di cellulosa)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Piatto in ceramica o porcellana","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Piatto in plastica usa e getta (anche sporco)","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Pigiama","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Pila da 9 volt","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Pila del telecomando","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Pila e batteria a bottone","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Pila ministilo","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Pila stilo","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Pirofila","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Pirofila in vetro (Pyrex)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Pirottino di carta per dolci sporco","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Piscina gonfiabile","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Pittura murale (con residui)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Piume","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Pizza avanzata","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Plafoniera","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Plaid","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Polaroid e foto istantanee","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Polistirolo da edilizia (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Polistirolo da imballaggio (elettrodomestici)","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Polistirolo per alimenti","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Poltrona","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Poltrona relax","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Polvere e sporcizia","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Pomata scaduta","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Pomodori","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Pongo e plastilina","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Popcorn","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Porcellana","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Porta blindata","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Porta di legno, ferro e plastica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Portauova in cartone","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Posate compostabili","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Posate in acciaio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Posate in plastica","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Post-it e foglietti adesivi","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Powerbank","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale pile esauste/ecocentro"},
+{"name":"Prodotti per la piscina (cloro)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Profilattico","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Purificatore d'aria","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Quaderno","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Quaderno ad anelli (senza anelli metallici)","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Quadro","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Raccoglitore in cartone","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Radio","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Radiografia","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Rami di potatura","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Rasoio","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Rasoio elettrico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Rasoio usa e getta","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Refrigeratore","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Reggetta in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Resti di cucina crudi o cotti","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Rete in ferro per letti","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Rete per agrumi","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Retina in plastica per frutta e verdura","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Rilevatore di fumo","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Ringhiera in ferro, legno, plastica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Riso cotto","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Risonanza magnetica","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Rivista","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Robot da cucina","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Rossetto, mascara e trucchi","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Router e modem","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Rubinetteria","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Rullino fotografico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Sacchetto compostabile","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Sacchetto dei surgelati","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Sacchetto dell'aspirapolvere","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Sacchetto dell'aspirapolvere pieno","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Sacchetto dell'insalata in busta","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Sacchetto della farina","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Sacchetto delle verdure surgelate","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Sacchetto dello zucchero","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Sacchetto di carta","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Sacchetto di merendine, patatine, salatini","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Sacco del pellet vuoto","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Sacco del terriccio vuoto","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Sacco delle crocchette vuoto","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Salumi avariati","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Salvietta umidificata","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Salviette igienizzanti","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Salviette struccanti","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Sanitari","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Sanitari rotti","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Scaffale in ferro","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Scala","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Scaldabagno","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Scarpe","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Scarpe da ginnastica","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Scatola dei biscotti in cartone","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Scatola dei cereali","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Scatola dei medicinali","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Scatola del dentifricio","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Scatola del latte in polvere","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Scatola della pasta","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Scatola delle scarpe","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Scatola di latta dei biscotti","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Scatola in cartone e cartoncino","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Scatoletta di cibo per animali","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Scatoletta di tonno","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Scatoletta in alluminio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Schiuma da barba (bomboletta vuota)","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Sci e scarponi da sci","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Sciarpa","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Sciarpa di lana","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Sciroppo scaduto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Scivolo per bambini","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Scontrino fiscale","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Scopa","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Scopa elettrica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Scrivania","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Secchiello di plastica vuoto e pulito","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Sedia a sdraio","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Sedia in legno, metallo e plastica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Segatura e trucioli di legno naturale","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Seggiolino auto","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Seggiolone per bambini","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Semi di frutta e di zucca","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Sfalci di erba","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Shopper in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Sigaretta elettronica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Siringa (con ago provvisto di cappuccio)","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Smacchiatore tossico","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Smalto","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Smartphone","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Smartwatch","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Soda caustica","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Solvente","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Sottobicchiere in cartone","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Sottovaso in plastica","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Spazzola e pettine","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Spazzolino da denti","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Spazzolino elettrico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Spazzolone e scopino del wc","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Specchiera","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Specchio","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Spezie ed erbe aromatiche","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Spiedini in legno","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Spilla da balia","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Spremiagrumi elettrico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Spugna","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Spugna da cucina","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Stampante","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Stendino","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Stereo","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Stivali","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Straccio e strofinaccio","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Struttura in ferro","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Stucco e silicone (tubetto con residui)","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Stufa a pellet","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Stufa elettrica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Stuzzicadenti in legno","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Supposte scadute","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale medicinali scaduti/ecocentro"},
+{"name":"Sveglia elettronica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tagliaerba","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tagliere in legno e in plastica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tanica in plastica vuota","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Tapis roulant","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tapparella","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tapparella in pvc","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tappeto e tappetino","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tappo a corona in metallo","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Tappo a vite in metallo","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Tappo di metallo della birra","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Tappo in alluminio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Tappo in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Tappo in silicone","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Tappo in sughero","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Tastiera per computer","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tavolo in legno, metallo e plastica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tazza in ceramica","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Tazzina del caffè","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Tegame","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Teglia in alluminio usa e getta","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Telecamera","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Telecomando (senza pile)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Telefono","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Televisore","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Temperino","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Tenda da sole","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tende in tessuto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Termometro a mercurio","cat":"CCR / Raccolta Dedicata","official":"Raccolta medicinali scaduti/ecocentro"},
+{"name":"Termometro elettrico","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Termosifone","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Termostato","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Terra e sassi (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Terracotta","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Tessera magnetica o carta di credito scaduta","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Tessuto","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Test antigenico o tampone","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Testina dello spazzolino elettrico","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Tettarella del biberon","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Tisana sfusa","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Toner della stampante","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Toner e inchiostro","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Torsolo di mela o pera","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Torta e dolci avanzati","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Tostapane","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tovaglia di carta sporca di cibo","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Tovaglia in plastica","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Tovaglia in stoffa","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Tovagliolo di carta pulito","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Tovagliolo di carta sporco","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Trapano","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Trapunta","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Trielina","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Tronchi e ceppi","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Truciolato (piccole quantità)","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Trucioli della gabbietta di criceti o conigli","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Tubetto del dentifricio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Tubetto della maionese o del ketchup","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Tubetto di colla vuoto","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Tubetto di crema cosmetica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Tubo da giardinaggio in polietilene","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Tubo in cartone","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Tubo in gomma","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Unghie tagliate","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Uova","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Utensile di piccole dimensioni","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Valigia","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Vasca da bagno","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Vaschetta dei salumi","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vaschetta del gelato in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vaschetta della carne in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vaschetta in alluminio del cibo per animali","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vaschetta in ovtene","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vaschetta per alimenti in alluminio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vaschetta per alimenti in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vaschetta per alimenti in polistirolo","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vasetto degli omogeneizzati","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Vasetto delle spezie in vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Vasetto dello yogurt in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vasetto dello yogurt in vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Vasetto di crema cosmetica in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vasetto di crema cosmetica in vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Vasetto in metallo","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vasetto in plastica","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vasetto in vetro","cat":"Vetro","official":"Raccolta domiciliare vetro"},
+{"name":"Vaso grande in plastica","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Vaso in ceramica (piccolo)","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Vaso in plastica del vivaio","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Vaso in terracotta","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Vassoio da pasticceria in cartone","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Vassoio in plastica della torta","cat":"Plastica e Metalli","official":"Raccolta domiciliare plastica e metalli"},
+{"name":"Veleno per topi","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Ventilatore","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Verdura","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Vernice","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale T e/o F/ecocentro"},
+{"name":"Vestito","cat":"CCR / Raccolta Dedicata","official":"Contenitore stradale indumenti usati/ecocentro"},
+{"name":"Vetro di finestra","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Vetro retinato","cat":"CCR / Raccolta Dedicata","official":"Ecocentro"},
+{"name":"Videoregistratore","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/Ritiro domiciliare su prenotazione"},
+{"name":"Volantino non plastificato","cat":"Carta e Cartone","official":"Raccolta domiciliare carta e cartone"},
+{"name":"Volantino plastificato","cat":"Non Riciclabile","official":"Raccolta domiciliare non riciclabile"},
+{"name":"Water e bidet","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Yogurt scaduto (senza vasetto)","cat":"Organico","official":"Raccolta domiciliare organico"},
+{"name":"Zaino","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Zanzariera","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Zerbino","cat":"CCR / Raccolta Dedicata","official":"Ecocentro/raccolta domiciliare su prenotazione"},
+{"name":"Zucchero e dolcificanti in polvere","cat":"Organico","official":"Raccolta domiciliare organico"}
 ]

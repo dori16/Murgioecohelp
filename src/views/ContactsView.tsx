@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import QRCode from 'qrcode';
-import { CONTACTS, whatsappLink } from '../data/index.ts';
+import { CONTACTS, LINKS, whatsappLink } from '../data/index.ts';
 import { Icon } from '../components/Icon.tsx';
 import { Tile, toast } from '../components/ui.tsx';
 import { ReminderCard } from '../components/ReminderCard.tsx';
@@ -61,6 +61,34 @@ export function ContactsView() {
             </div>
             <a className="small" style={{ display: 'inline-block', marginTop: 12 }} href={`tel:${CONTACTS.canPhone}`}>
               Oppure chiama il {CONTACTS.canPhoneLabel}
+            </a>
+          </div>
+
+          <div className="section-label">Seguici</div>
+          <div className="glass list">
+            <a className="row" href={LINKS.canFacebook} target="_blank" rel="noreferrer">
+              <Tile icon="facebook" color="#1877f2" size={20} />
+              <span className="grow">
+                <span className="title">Facebook</span>
+                <span className="detail">Corpo Ambientale Nazionale · Martina Franca</span>
+              </span>
+              <span className="trail"><Icon name="external" size={16} /></span>
+            </a>
+            <a className="row" href={whatsappLink('Salve, vorrei ricevere aggiornamenti dal Corpo Ambientale Nazionale di Martina Franca.')} target="_blank" rel="noreferrer">
+              <Tile icon="whatsapp" color="#25d366" size={20} />
+              <span className="grow">
+                <span className="title">WhatsApp</span>
+                <span className="detail">Scrivi al nucleo di Martina Franca</span>
+              </span>
+              <span className="trail">{CONTACTS.canPhoneLabel}</span>
+            </a>
+            <a className="row" href={LINKS.canSite} target="_blank" rel="noreferrer">
+              <Tile icon="globe" color="var(--green)" />
+              <span className="grow">
+                <span className="title">Sito nazionale</span>
+                <span className="detail">corpoambientalenazionale.it</span>
+              </span>
+              <span className="trail"><Icon name="external" size={16} /></span>
             </a>
           </div>
 

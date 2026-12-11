@@ -182,6 +182,9 @@ function Trulli() {
       if (k) g.keys[k] = false;
     };
     const onResize = () => g.resize();
+    const releaseAll = () => { g.keys.left = g.keys.right = g.keys.jump = false; };
+    window.addEventListener('blur', releaseAll);
+    document.addEventListener('visibilitychange', releaseAll);
     window.addEventListener('keydown', down);
     window.addEventListener('keyup', up);
     window.addEventListener('resize', onResize);
@@ -190,19 +193,26 @@ function Trulli() {
       window.removeEventListener('keydown', down);
       window.removeEventListener('keyup', up);
       window.removeEventListener('resize', onResize);
+      window.removeEventListener('blur', releaseAll);
+      document.removeEventListener('visibilitychange', releaseAll);
     };
   }, []);
 
-  const hold = (k: keyof TrulliGame['keys']) => ({
-    onPointerDown: (e: PointerEvent) => {
-      e.preventDefault();
-      (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
-      if (game.current) game.current.keys[k] = true;
-    },
-    onPointerUp: () => game.current && (game.current.keys[k] = false),
-    onPointerCancel: () => game.current && (game.current.keys[k] = false),
-    onContextMenu: (e: MouseEvent) => e.preventDefault()
-  });
+  const hold = (k: keyof TrulliGame['keys']) => {
+    const release = () => game.current && (game.current.keys[k] = false);
+    return {
+      onPointerDown: (e: PointerEvent) => {
+        e.preventDefault();
+        const el = e.currentTarget as HTMLElement;
+        try { el.setPointerCapture(e.pointerId); } catch { /* pointer già rilasciato */ }
+        if (game.current) game.current.keys[k] = true;
+      },
+      onPointerUp: release,
+      onPointerCancel: release,
+      onLostPointerCapture: release,
+      onContextMenu: (e: MouseEvent) => e.preventDefault()
+    };
+  };
 
   const overlay = s && s.mode !== 'playing';
   const title = !s || s.mode === 'start'
@@ -233,7 +243,7 @@ function Trulli() {
             <div className="panel glass">
               <img src="/img/murgio-sprite.png" alt="" />
               <h3 style={{ margin: 0, fontSize: 21 }}>{title}</h3>
-              <p className="small muted" style={{ margin: '6px 0 0' }}>{desc}</p>
+              <p className="small muted desc" style={{ margin: '6px 0 0' }}>{desc}</p>
               <div className="btn-row" style={{ justifyContent: 'center' }}>
                 <button className="btn" onClick={() => game.current?.primary()}>
                   <Icon name="play" size={16} />
@@ -243,24 +253,27 @@ function Trulli() {
             </div>
           </div>
         )}
-        {s?.mode === 'playing' && (
-          <div className="pad">
-            <div>
-              <button aria-label="Sinistra" {...hold('left')}><Icon name="arrowLeft" size={26} /></button>
-              <button aria-label="Destra" {...hold('right')}><Icon name="arrowRight" size={26} /></button>
-            </div>
-            <div>
-              <button aria-label="Salta" {...hold('jump')}><Icon name="arrowUp" size={26} /></button>
-            </div>
-          </div>
-        )}
       </div>
+      {s?.mode === 'playing' && (
+        <div className="pad" onContextMenu={(e) => e.preventDefault()}>
+          <div>
+            <button aria-label="Sinistra" {...hold('left')}><Icon name="arrowLeft" size={26} /></button>
+            <button aria-label="Destra" {...hold('right')}><Icon name="arrowRight" size={26} /></button>
+          </div>
+          <div>
+            <button aria-label="Salta" {...hold('jump')}><Icon name="arrowUp" size={26} /></button>
+          </div>
+        </div>
+      )}
       <div className="note blue">
         <Icon name="sparkle" />
-        <span>{s?.tip ?? 'Colpisci i blocchi “?” dal basso: Murgio ti svela un consiglio sulla differenziata.'}</span>
+        <span>
+          {overlay && <span className="desc-mobile">{desc} </span>}
+          {s?.tip ?? 'Colpisci i blocchi “?” dal basso: Murgio ti svela un consiglio sulla differenziata.'}
+        </span>
       </div>
       <p className="small muted" style={{ margin: '0 4px' }}>
-        Tastiera: frecce o A/D per muoverti, spazio per saltare. Record: {s?.best ?? 0} punti.
+        <span className="kbd-hint">Tastiera: frecce o A/D per muoverti, spazio per saltare. </span>Record: {s?.best ?? 0} punti.
       </p>
     </div>
   );

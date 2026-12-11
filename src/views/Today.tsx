@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { CONTACTS, ZONE_BY_ID, DEFAULT_ZONE_ID, whatsappLink } from '../data/index.ts';
+import { CONTACTS, ZONE_BY_ID, DEFAULT_ZONE_ID, RIFIUTOLOGO, WASTE_GUIDE, whatsappLink } from '../data/index.ts';
 import { usePrefs } from '../lib/prefs.ts';
 import {
   formatDay, fractionsOn, joinFractions, relativeDayLabel, startOfDay, tonight, upcomingPickups, DAYS_IT, MONTHS_IT
@@ -37,7 +37,8 @@ export function Today({ go, pickStreet }: { go: (t: Tab) => void; pickStreet: ()
         <div className="hero-inner">
           <button className="where" onClick={pickStreet}>
             <Icon name="pin" size={15} />
-            <span>{prefs.street ? `${prefs.street} · ${zone.name}` : zone.name}</span>
+            <span className="zone">{zone.name}</span>
+            {prefs.street && <span className="street">{prefs.street}</span>}
             <Icon name="chevron" size={14} />
           </button>
           <div>
@@ -127,7 +128,7 @@ export function Today({ go, pickStreet }: { go: (t: Tab) => void; pickStreet: ()
             <span>
               <span className="kicker">Rifiutologo</span>
               <h3>Dove lo butto?</h3>
-              <p>Quasi 300 oggetti, con le regole ufficiali ARO TA/2.</p>
+              <p>Oltre {Math.floor((RIFIUTOLOGO.length + WASTE_GUIDE.length) / 50) * 50} oggetti, con le regole ufficiali ARO TA/2.</p>
             </span>
           </button>
 

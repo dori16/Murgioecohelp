@@ -116,6 +116,8 @@ export const CONTACTS = {
 } as const;
 
 export const LINKS = {
+  canFacebook: 'https://www.facebook.com/p/Corpo-Ambientale-Nazionale-Martina-Franca-61581734535168/',
+  canSite: 'https://corpoambientalenazionale.it/',
   riuso: 'https://riuso.arotaranto2.it',
   gial: 'https://gialambiente.it/comune-di-martina-franca/',
   gialCalendarPdf: 'https://gialambiente.it/wp-content/uploads/2025/11/Martina-Franca-Calendario-Utenze-Domestiche.pdf',

@@ -4,7 +4,7 @@ Ricostruzione in TypeScript (React + Vite) di <https://murgio-eco-help-by-canmf.
 
 - **Oggi** — cosa esporre stasera per la tua via, prossimi ritiri, numeri utili
 - **Calendario** — mese per mese per tutte le 10 zone (7 urbane settimanali, 3 agro quattordicinali con le date ufficiali 2026–2027), export `.ics` con avviso, stampa
-- **Rifiuti** — rifiutologo ARO TA2 (≈300 voci) con ricerca tollerante
+- **Rifiuti** — rifiutologo ARO TA2 (oltre 800 voci) con ricerca tollerante
 - **Riuso** — Centro del Riuso di Ortolini, verifica “Riuso o CCR?”, orari CCR/Infopoint
 - **Gioca** — quiz “Che mastello?” e platform “Murgio tra i trulli” (9 livelli)
 - **Contatti** — segnalazione WhatsApp al CAN con posizione GPS, Polizia Locale, GIAL, QR e locandina
