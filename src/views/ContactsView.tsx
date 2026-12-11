@@ -74,6 +74,14 @@ export function ContactsView() {
               </span>
               <span className="trail"><Icon name="external" size={16} /></span>
             </a>
+            <a className="row" href={LINKS.canInstagram} target="_blank" rel="noreferrer">
+              <Tile icon="instagram" color="#e1306c" size={20} />
+              <span className="grow">
+                <span className="title">Instagram</span>
+                <span className="detail">@c.a.n.martinafranca</span>
+              </span>
+              <span className="trail"><Icon name="external" size={16} /></span>
+            </a>
             <a className="row" href={whatsappLink('Salve, vorrei ricevere aggiornamenti dal Corpo Ambientale Nazionale di Martina Franca.')} target="_blank" rel="noreferrer">
               <Tile icon="whatsapp" color="#25d366" size={20} />
               <span className="grow">

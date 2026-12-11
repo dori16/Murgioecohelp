@@ -117,6 +117,7 @@ export const CONTACTS = {
 
 export const LINKS = {
   canFacebook: 'https://www.facebook.com/p/Corpo-Ambientale-Nazionale-Martina-Franca-61581734535168/',
+  canInstagram: 'https://www.instagram.com/c.a.n.martinafranca/',
   canSite: 'https://corpoambientalenazionale.it/',
   riuso: 'https://riuso.arotaranto2.it',
   gial: 'https://gialambiente.it/comune-di-martina-franca/',
