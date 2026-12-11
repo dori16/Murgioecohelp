@@ -7,6 +7,7 @@ import {
 import { Icon } from '../components/Icon.tsx';
 import { Bin, Tile } from '../components/ui.tsx';
 import { ReminderCard } from '../components/ReminderCard.tsx';
+import { InstallCard } from '../components/InstallCard.tsx';
 import type { Tab } from '../App.tsx';
 
 function relativeLong(d: Date, now: Date): string {
@@ -74,6 +75,7 @@ export function Today({ go, pickStreet }: { go: (t: Tab) => void; pickStreet: ()
 
       <div className="cols">
         <div className="stack">
+          <InstallCard />
           <ReminderCard />
 
           <div className="section-label">Prossimi ritiri</div>

@@ -112,9 +112,13 @@ export function ContactsView() {
           {install.canInstall && (
             <div className="glass card">
               <h3>Installa Murgio</h3>
-              <p>Aprila come un’app, funziona anche senza connessione.</p>
+              <p>
+                {install.apple
+                  ? 'Aggiungila alla schermata Home: serve anche per ricevere le notifiche su iPhone.'
+                  : 'Aprila come un’app, funziona anche senza connessione.'}
+              </p>
               <div className="btn-row">
-                <button className="btn" onClick={() => void install.prompt()}>
+                <button className="btn" onClick={() => install.open()}>
                   <Icon name="download" size={18} /> Installa
                 </button>
               </div>

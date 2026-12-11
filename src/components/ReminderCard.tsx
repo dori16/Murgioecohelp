@@ -3,6 +3,7 @@ import { usePrefs, setPrefs } from '../lib/prefs.ts';
 import { detectSupport, enableReminder, permission, refreshReminder, sendTestNotification } from '../lib/notify.ts';
 import { Icon } from './Icon.tsx';
 import { Switch, toast } from './ui.tsx';
+import { openInstall } from '../lib/install.ts';
 
 export function ReminderCard({ detailed = false }: { detailed?: boolean }) {
   const prefs = usePrefs();
@@ -17,7 +18,7 @@ export function ReminderCard({ detailed = false }: { detailed?: boolean }) {
       return;
     }
     if (on && iosNeedsInstall) {
-      toast('Su iPhone aggiungi prima Murgio alla schermata Home', 'warn');
+      if (!openInstall()) toast('Su iPhone aggiungi prima Murgio alla schermata Home', 'warn');
       return;
     }
     setBusy(true);
@@ -86,8 +87,10 @@ export function ReminderCard({ detailed = false }: { detailed?: boolean }) {
         <div className="note blue" style={{ marginTop: 12 }}>
           <Icon name="share" />
           <span>
-            Su iPhone le notifiche arrivano solo dall’app installata: tocca <b>Condividi</b> e poi{' '}
-            <b>Aggiungi alla schermata Home</b>.
+            Su iPhone le notifiche arrivano solo dall’app installata sulla schermata Home.{' '}
+            <button style={{ color: 'var(--blue)', fontWeight: 600 }} onClick={() => openInstall()}>
+              Mostrami come
+            </button>
           </span>
         </div>
       )}

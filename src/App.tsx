@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useRegisterSW } from 'virtual:pwa-register/react';
 import { Icon, type IconName } from './components/Icon.tsx';
 import { Toaster, toast } from './components/ui.tsx';
@@ -11,6 +11,7 @@ import { ContactsView } from './views/ContactsView.tsx';
 import { GamesView } from './views/GamesView.tsx';
 import { armLocalTimer } from './lib/notify.ts';
 import { getPrefs } from './lib/prefs.ts';
+import { maybeAutoPromptInstall } from './lib/install.ts';
 
 export type Tab = 'oggi' | 'calendario' | 'rifiuti' | 'riuso' | 'gioca' | 'contatti';
 
@@ -77,12 +78,25 @@ export function App() {
     return () => document.removeEventListener('visibilitychange', onVisible);
   }, []);
 
-  // primo avvio: chiedi la via
+  // Onboarding: al primo avvio prima la via, poi la proposta di installazione;
+  // alle visite successive la proposta torna con discrezione (max 3 volte, ogni 3+ giorni).
+  const firstRun = useRef(false);
   useEffect(() => {
     if (!getPrefs().street && !localStorage.getItem('murgio.onboarded')) {
       localStorage.setItem('murgio.onboarded', '1');
+      firstRun.current = true;
       const id = window.setTimeout(() => setPicking(true), 600);
       return () => window.clearTimeout(id);
+    }
+    const id = window.setTimeout(() => void maybeAutoPromptInstall(), 4000);
+    return () => window.clearTimeout(id);
+  }, []);
+
+  const closePicker = useCallback(() => {
+    setPicking(false);
+    if (firstRun.current) {
+      firstRun.current = false;
+      window.setTimeout(() => void maybeAutoPromptInstall(), 900);
     }
   }, []);
 
@@ -139,7 +153,7 @@ export function App() {
         ))}
       </nav>
 
-      {picking && <StreetPicker onClose={() => setPicking(false)} />}
+      {picking && <StreetPicker onClose={closePicker} />}
     </>
   );
 }

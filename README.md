@@ -33,6 +33,18 @@ Il promemoria parte la sera prima di un ritiro, all’orario scelto (default 19:
 
 Tutti usano lo stesso `tag`, quindi non arrivano doppioni. Le notifiche richiedono HTTPS (o `localhost`): per provarle dal telefono serve servire l’app in HTTPS.
 
+## Installazione (onboarding)
+
+Usa [khmyznikov/pwa-install](https://github.com/khmyznikov/pwa-install) (MIT, in italiano), caricato in un chunk separato:
+
+- **Chrome / Edge / Android**: finestra nativa con il pulsante “Installa” (il prompt viene catturato subito da `index.html`).
+- **iPhone / iPad / Safari su Mac**: istruzioni passo-passo “Condividi → Aggiungi alla schermata Home” e galleria con gli screenshot del manifest.
+- **Altri browser Android**: istruzioni di ripiego.
+
+Quando compare: al primo avvio dopo la scelta della via; poi al massimo altre 2 volte, a distanza di almeno 3 giorni. Su iPhone si apre anche quando si prova ad attivare le notifiche senza aver installato l’app. In più c’è una card richiudibile in “Oggi” e un pulsante in “Contatti”. Logica in `src/lib/install.ts`.
+
+Gli screenshot in `public/screenshots/` servono alla finestra di installazione di Chrome e alla galleria; sono esclusi dalla cache offline.
+
 ## Dati
 
 `src/data/*.json` sono estratti dal sito originale (zone e vie, date agro, rifiutologo, quiz, livelli). La logica dei ritiri è in `src/lib/schedule.ts`, condivisa tra app, service worker e server.

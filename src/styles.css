@@ -1328,3 +1328,34 @@ select.select {
   opacity: 0.4;
   pointer-events: none;
 }
+
+/* ---------------------------------------------------------------- install onboarding */
+
+.install-card {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  position: relative;
+}
+.install-card > img {
+  width: 56px;
+  height: 56px;
+  border-radius: 13px;
+  flex: none;
+  box-shadow: 0 4px 14px rgba(11, 37, 69, 0.3);
+}
+.install-card h3 {
+  padding-right: 28px;
+}
+.install-card .dismiss {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  background: var(--fill);
+  color: var(--label-2);
+}
+pwa-install {
+  font-family: var(--font);
+}
