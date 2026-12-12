@@ -4,6 +4,7 @@ Ricostruzione in TypeScript (React + Vite) di <https://murgio-eco-help-by-canmf.
 
 - **Oggi** — cosa esporre stasera per la tua via, prossimi ritiri, numeri utili
 - **Calendario** — mese per mese per tutte le 10 zone (7 urbane settimanali, 3 agro quattordicinali con le date ufficiali 2026–2027), export `.ics` con avviso, stampa
+- **Sosta** — EcoAlert, avvisi verificati sui divieti temporanei di sosta (vedi sotto)
 - **Rifiuti** — rifiutologo ARO TA2 (oltre 800 voci) con ricerca tollerante
 - **Riuso** — Centro del Riuso di Ortolini, verifica “Riuso o CCR?”, orari CCR/Infopoint
 - **Gioca** — quiz “Che mastello?” e platform “Murgio tra i trulli” (9 livelli)
@@ -44,6 +45,61 @@ Usa [khmyznikov/pwa-install](https://github.com/khmyznikov/pwa-install) (MIT, in
 Quando compare: al primo avvio dopo la scelta della via; poi al massimo altre 2 volte, a distanza di almeno 3 giorni. Su iPhone si apre anche quando si prova ad attivare le notifiche senza aver installato l’app. In più c’è una card richiudibile in “Oggi” e un pulsante in “Contatti”. Logica in `src/lib/install.ts`.
 
 Gli screenshot in `public/screenshots/` servono alla finestra di installazione di Chrome e alla galleria; sono esclusi dalla cache offline.
+
+## EcoAlert – divieti temporanei di sosta
+
+Scheda **Sosta** dell'app più pannello operatori su **`/admin`**. È l'implementazione del pacchetto tecnico EcoAlert, adattata allo stack esistente: server Node con archivio JSON al posto di Postgres/Supabase, Web Push VAPID già in uso, nessun account per i cittadini.
+
+**Cittadini**
+- Scelgono vie, contrade o quartieri dallo stradario GIAL (ricerca, suggerimento dalla via salvata, fino a 20 zone). Il GPS non serve.
+- Scelgono le categorie e gli anticipi: 48 h, 24 h e 2 h (di default 24 h e 2 h).
+- Vedono l'elenco degli avvisi ("Le mie zone" o "Tutta la città") e il dettaglio con tratto, orari, divieto, rimozione forzata, fonte e link all'atto. Gli avvisi restano consultabili anche offline.
+- Possono cancellare tutto dal dispositivo e dal server.
+- In "Oggi" compare un riquadro se c'è un divieto confermato nelle loro zone entro 3 giorni.
+
+**Regole** (documenti 01 e 03 del pacchetto)
+- Notifica "sposta l'auto" solo per avvisi `published` con divieto `confirmed`. Lavaggio o spazzamento senza ordinanza resta un'informazione di servizio.
+- Abbinamento per ID di area, mai per raggio:
+  - chi segue una via riceve gli avvisi della via e quelli del suo intero quartiere;
+  - chi segue un quartiere riceve solo quelli indicati per tutto il quartiere.
+- Un solo invio per ogni combinazione di evento, versione, iscritto e anticipo. Se l'avviso è pubblicato tardi, arriva una sola notifica "Nuovo divieto".
+- Una modifica rilevante fa salire la versione e manda "Avviso aggiornato" a chi era già stato avvisato. Un annullamento manda "Avviso annullato".
+- I testi usano sempre la data esplicita in Europe/Rome, mai "domani". Le notifiche non contengono dati personali.
+
+**Operatori**
+- Al primo avvio il server crea l'utente `admin` e scrive il token in `server/data/ECOALERT_PRIMO_ACCESSO.txt` (da cancellare dopo l'uso).
+- Gli altri utenti si gestiscono così:
+  ```bash
+  npm run ecoalert:user -- add mario editor      # admin | editor | reviewer | viewer
+  npm run ecoalert:user -- list | reset <nome> | remove <nome>
+  ```
+- Flusso: bozza → da verificare (redattore) → verificato, con checklist obbligatoria (revisore) → pubblicato (revisore). Gli stati alternativi sono "respinto" e "annullato"; gli avvisi passano a "scaduto" da soli quando finiscono.
+- Ogni azione finisce nel registro delle operazioni.
+- Import CSV con i modelli del pacchetto (`public/ecoalert/*.csv`):
+  - gli eventi diventano sempre bozze e non vengono mai pubblicati da soli;
+  - le aree (stradario ufficiale con alias) può importarle solo l'amministratore.
+- I token sono salvati solo come hash. Dopo 5 tentativi sbagliati l'accesso si blocca per 10 minuti.
+
+**Test di accettazione**
+
+```bash
+npm run test:ecoalert
+```
+
+Gli scenari del documento 05 girano su una cartella dati temporanea.
+
+**Ancora da fare, servono dati o decisioni esterne**
+- Stradario completo e ufficiale: allegati 12 e 14 del Comune, da importare in "Importa → Aree".
+- Calendari di lavaggio con il divieto esplicito.
+- Accordo di riutilizzo dei dati con Comune e GIAL. L'email modello è nel pacchetto.
+- Monitoraggio automatico dell'Albo Pretorio con estrazione delle bozze.
+- Geometrie GIS.
+- Informativa privacy validata da un consulente.
+
+Variabili utili:
+- `MURGIO_DATA_DIR`: cartella dati alternativa;
+- `ECOALERT_DRY_RUN=1`: scrive nel log invece di inviare le push;
+- `VAPID_SUBJECT`: contatto per le push.
 
 ## Dati
 

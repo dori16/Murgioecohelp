@@ -22,7 +22,13 @@ registerRoute(
   ({ request }) => request.destination === 'image',
   new CacheFirst({ cacheName: 'img', plugins: [new ExpirationPlugin({ maxEntries: 60, maxAgeSeconds: 30 * 86400 })] })
 );
-registerRoute(({ url }) => url.pathname.startsWith('/api/') && !url.pathname.startsWith('/api/push'), new NetworkFirst());
+// mai in cache: push, iscrizioni EcoAlert e pannello amministratore
+registerRoute(
+  ({ url, request }) =>
+    request.method === 'GET' && url.pathname.startsWith('/api/') &&
+    !url.pathname.startsWith('/api/push') && !url.pathname.startsWith('/api/admin') && !url.pathname.startsWith('/api/ecoalert/follow'),
+  new NetworkFirst()
+);
 
 self.addEventListener('message', (event) => {
   if (event.data?.type === 'SKIP_WAITING') void self.skipWaiting();
@@ -54,7 +60,7 @@ self.addEventListener('periodicsync', (event: Event) => {
 self.addEventListener('push', (event) => {
   event.waitUntil(
     (async () => {
-      let payload: { title?: string; body?: string; kind?: string } = {};
+      let payload: { title?: string; body?: string; kind?: string; url?: string; tag?: string } = {};
       try {
         payload = event.data?.json() ?? {};
       } catch {
@@ -63,11 +69,15 @@ self.addEventListener('push', (event) => {
       if (payload.kind === 'evening') {
         await idbSet('lastReminder', new Date().toDateString());
       }
+      // solo percorsi interni: il link della notifica non può portare fuori dall'app
+      const url = typeof payload.url === 'string' && payload.url.startsWith('/') && !payload.url.startsWith('//') ? payload.url : OPTS.data.url;
       await self.registration.showNotification(payload.title ?? 'Murgio Eco-Helper', {
         ...OPTS,
-        tag: payload.kind === 'evening' ? OPTS.tag : 'murgio-news',
-        body: payload.body ?? ''
-      });
+        tag: payload.kind === 'evening' ? OPTS.tag : payload.tag ?? 'murgio-news',
+        body: payload.body ?? '',
+        data: { url },
+        ...(payload.kind === 'ecoalert' ? { renotify: true, requireInteraction: false } : {})
+      } as NotificationOptions);
     })()
   );
 });
@@ -78,7 +88,7 @@ self.addEventListener('notificationclick', (event) => {
   event.waitUntil(
     (async () => {
       const all = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
-      const client = all.find((c) => new URL(c.url).origin === self.location.origin);
+      const client = all.find((c) => new URL(c.url).origin === self.location.origin && !new URL(c.url).pathname.startsWith('/admin'));
       if (client) {
         await client.focus();
         (client as WindowClient).navigate?.(url).catch(() => {});

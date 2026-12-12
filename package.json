@@ -9,7 +9,9 @@
     "build": "tsc -p tsconfig.json && vite build",
     "preview": "vite preview",
     "start": "SERVE_DIST=1 tsx server/index.ts",
-    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.server.json"
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.server.json",
+    "ecoalert:user": "tsx server/ecoalert-user.ts",
+    "test:ecoalert": "tsx server/ecoalert.test.ts"
   },
   "dependencies": {
     "@khmyznikov/pwa-install": "^0.7.0",

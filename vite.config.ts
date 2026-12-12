@@ -15,7 +15,7 @@ export default defineConfig({
       devOptions: { enabled: true, type: 'module' },
       injectManifest: {
         globPatterns: ['**/*.{js,css,html,png,jpg,svg,woff2}'],
-        globIgnores: ['screenshots/**'],
+        globIgnores: ['screenshots/**', 'ecoalert/**', 'assets/AdminApp-*'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024
       },
       includeAssets: ['favicon.png', 'apple-touch-icon.png', 'badge-96.png'],
@@ -47,7 +47,8 @@ export default defineConfig({
         ],
         shortcuts: [
           { name: 'Cosa esce stasera', url: '/?tab=oggi', icons: [{ src: 'pwa-192.png', sizes: '192x192' }] },
-          { name: 'Dove lo butto?', url: '/?tab=rifiuti', icons: [{ src: 'pwa-192.png', sizes: '192x192' }] }
+          { name: 'Dove lo butto?', url: '/?tab=rifiuti', icons: [{ src: 'pwa-192.png', sizes: '192x192' }] },
+          { name: 'Divieti di sosta', url: '/?tab=sosta', icons: [{ src: 'pwa-192.png', sizes: '192x192' }] }
         ]
       }
     })

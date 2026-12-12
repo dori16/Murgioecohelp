@@ -1,3 +1,4 @@
+import { createPortal } from 'react-dom';
 import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
 import { FRACTION_META, type Fraction } from '../data/index.ts';
 import { Icon, type IconName } from './Icon.tsx';
@@ -36,7 +37,8 @@ export function Sheet({ title, onClose, children }: { title: string; onClose: ()
       document.body.style.overflow = prev;
     };
   }, [onClose]);
-  return (
+  // portale sul body: dentro viste animate (transform) un elemento fixed finirebbe sotto il contenuto
+  return createPortal(
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet" role="dialog" aria-modal="true" aria-label={title} onClick={(e) => e.stopPropagation()}>
         <div className="grabber" />
@@ -48,7 +50,8 @@ export function Sheet({ title, onClose, children }: { title: string; onClose: ()
         </div>
         <div className="sheet-body">{children}</div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
 

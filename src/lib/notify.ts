@@ -100,7 +100,7 @@ async function syncPush(enabled: boolean): Promise<'push' | 'local'> {
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ endpoint: existing.endpoint })
       }).catch(() => {});
-      await existing.unsubscribe().catch(() => {});
+      await releasePushIfUnused();
     }
     return 'local';
   }
@@ -121,6 +121,50 @@ async function syncPush(enabled: boolean): Promise<'push' | 'local'> {
     })
   }).catch(() => null);
   return res?.ok ? 'push' : 'local';
+}
+
+// ---------------------------------------------------------------- iscrizione push condivisa
+
+/** EcoAlert usa la stessa iscrizione push del promemoria serale (letta da localStorage per evitare import circolari). */
+function ecoAlertWantsPush(): boolean {
+  try {
+    return (JSON.parse(localStorage.getItem('murgio.ecoalert.v1') ?? '{}') as { enabled?: boolean }).enabled === true;
+  } catch {
+    return false;
+  }
+}
+
+/** Disiscrive il browser dalle push solo se nessuna funzione le usa più. */
+export async function releasePushIfUnused(): Promise<void> {
+  if (getPrefs().reminder.enabled || ecoAlertWantsPush()) return;
+  const reg = await registration();
+  const existing = await reg?.pushManager?.getSubscription();
+  await existing?.unsubscribe().catch(() => {});
+}
+
+/**
+ * Restituisce l'iscrizione push del dispositivo, creandola se serve.
+ * Con `ask` chiede il permesso; 'denied' se l'utente lo nega, null se le push non sono disponibili.
+ */
+export async function ensurePushSubscription(ask: boolean): Promise<PushSubscriptionJSON | null | 'denied'> {
+  if (!('Notification' in window)) return null;
+  if (Notification.permission !== 'granted') {
+    if (!ask) return null;
+    if ((await Notification.requestPermission()) !== 'granted') return 'denied';
+  }
+  try {
+    const reg = await registration();
+    if (!reg || !('pushManager' in reg)) return null;
+    const existing = await reg.pushManager.getSubscription();
+    if (existing) return existing.toJSON();
+    const info = await serverInfo();
+    if (!info) return null;
+    const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToBytes(info.publicKey) });
+    return sub.toJSON();
+  } catch (err) {
+    console.warn('[murgio] push non disponibile:', err);
+    return null;
+  }
 }
 
 async function syncPeriodic(enabled: boolean): Promise<void> {

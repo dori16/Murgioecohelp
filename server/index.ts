@@ -14,9 +14,10 @@ import { fileURLToPath } from 'node:url';
 import * as webpush from 'web-push';
 import { reminderText } from '../src/lib/schedule.ts';
 import { ZONE_BY_ID } from '../src/data/index.ts';
+import { createEcoAlert } from './ecoalert.ts';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
-const DATA = path.join(ROOT, 'data');
+const DATA = process.env.MURGIO_DATA_DIR ? path.resolve(process.env.MURGIO_DATA_DIR) : path.join(ROOT, 'data');
 const DIST = path.join(ROOT, '..', 'dist');
 const SERVE_DIST = process.env.SERVE_DIST === '1';
 const PORT = Number(process.env.PORT ?? (SERVE_DIST ? 4350 : 4351));
@@ -48,6 +49,16 @@ interface Sub {
 const subsFile = path.join(DATA, 'subs.json');
 let subs: Record<string, Sub> = fs.existsSync(subsFile) ? JSON.parse(fs.readFileSync(subsFile, 'utf8')) : {};
 const save = () => fs.writeFileSync(subsFile, JSON.stringify(subs, null, 2));
+
+// ---------------------------------------------------------------- EcoAlert (divieti di sosta)
+
+const ecoalert = createEcoAlert({
+  dataDir: DATA,
+  dryRun: process.env.ECOALERT_DRY_RUN === '1',
+  send: async (sub, payload, ttl) => {
+    await webpush.sendNotification(sub, payload, { TTL: ttl, urgency: 'high' });
+  }
+});
 
 // ---------------------------------------------------------------- scheduler
 
@@ -137,6 +148,8 @@ const server = http.createServer(async (req, res) => {
       return json(res, 200, { ok: true });
     }
 
+    if (await ecoalert.handle(req, res, url)) return;
+
     if (url.pathname.startsWith('/api/')) return json(res, 404, { error: 'not found' });
 
     if (SERVE_DIST) {
@@ -147,7 +160,9 @@ const server = http.createServer(async (req, res) => {
       const immutable = rel.startsWith('assets/');
       res.writeHead(200, {
         'content-type': MIME[ext] ?? 'application/octet-stream',
-        'cache-control': immutable ? 'public, max-age=31536000, immutable' : 'no-cache'
+        'cache-control': immutable ? 'public, max-age=31536000, immutable' : 'no-cache',
+        'x-content-type-options': 'nosniff',
+        'referrer-policy': 'strict-origin-when-cross-origin'
       });
       return fs.createReadStream(file).pipe(res);
     }
@@ -158,5 +173,6 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`Murgio push server su http://localhost:${PORT} · ${Object.keys(subs).length} iscritti`);
+  const ea = ecoalert.stats();
+  console.log(`Murgio push server su http://localhost:${PORT} · ${Object.keys(subs).length} iscritti · EcoAlert: ${ea.events} avvisi, ${ea.followers} iscritti`);
 });

@@ -9,23 +9,25 @@ import { WasteView } from './views/WasteView.tsx';
 import { ReuseView } from './views/ReuseView.tsx';
 import { ContactsView } from './views/ContactsView.tsx';
 import { GamesView } from './views/GamesView.tsx';
+import { EcoAlertView } from './views/EcoAlertView.tsx';
 import { armLocalTimer } from './lib/notify.ts';
 import { getPrefs } from './lib/prefs.ts';
 import { maybeAutoPromptInstall } from './lib/install.ts';
 
-export type Tab = 'oggi' | 'calendario' | 'rifiuti' | 'riuso' | 'gioca' | 'contatti';
+export type Tab = 'oggi' | 'calendario' | 'rifiuti' | 'sosta' | 'riuso' | 'gioca' | 'contatti';
 
 const TABS: { id: Tab; label: string; icon: IconName; mobile: boolean }[] = [
   { id: 'oggi', label: 'Oggi', icon: 'moon', mobile: true },
   { id: 'calendario', label: 'Calendario', icon: 'calendar', mobile: true },
   { id: 'rifiuti', label: 'Rifiuti', icon: 'search', mobile: true },
-  { id: 'riuso', label: 'Riuso', icon: 'reuse', mobile: true },
+  { id: 'sosta', label: 'Sosta', icon: 'car', mobile: true },
+  { id: 'riuso', label: 'Riuso', icon: 'reuse', mobile: false },
   { id: 'gioca', label: 'Gioca', icon: 'game', mobile: false },
   { id: 'contatti', label: 'Contatti', icon: 'phone', mobile: true }
 ];
 
 const ALIASES: Record<string, Tab> = {
-  calendar: 'calendario', ask: 'rifiuti', rifiutologo: 'rifiuti', game: 'gioca', giochi: 'gioca', contacts: 'contatti'
+  calendar: 'calendario', ask: 'rifiuti', rifiutologo: 'rifiuti', game: 'gioca', giochi: 'gioca', contacts: 'contatti', ecoalert: 'sosta', parcheggio: 'sosta'
 };
 
 function tabFromUrl(): Tab {
@@ -134,6 +136,7 @@ export function App() {
           {tab === 'oggi' && <Today go={go} pickStreet={() => setPicking(true)} />}
           {tab === 'calendario' && <CalendarView pickStreet={() => setPicking(true)} />}
           {tab === 'rifiuti' && <WasteView go={go} />}
+          {tab === 'sosta' && <EcoAlertView openId={new URLSearchParams(location.search).get('avviso')} />}
           {tab === 'riuso' && <ReuseView />}
           {tab === 'gioca' && <GamesView />}
           {tab === 'contatti' && <ContactsView />}
