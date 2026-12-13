@@ -10,24 +10,27 @@ import { ReuseView } from './views/ReuseView.tsx';
 import { ContactsView } from './views/ContactsView.tsx';
 import { GamesView } from './views/GamesView.tsx';
 import { EcoAlertView } from './views/EcoAlertView.tsx';
+import { CittaView } from './views/CittaView.tsx';
+import { LANGS, setLang, t as tr, useLang } from './lib/i18n.ts';
 import { armLocalTimer } from './lib/notify.ts';
 import { getPrefs } from './lib/prefs.ts';
 import { maybeAutoPromptInstall } from './lib/install.ts';
 
-export type Tab = 'oggi' | 'calendario' | 'rifiuti' | 'sosta' | 'riuso' | 'gioca' | 'contatti';
+export type Tab = 'oggi' | 'calendario' | 'rifiuti' | 'sosta' | 'citta' | 'riuso' | 'gioca' | 'contatti';
 
 const TABS: { id: Tab; label: string; icon: IconName; mobile: boolean }[] = [
   { id: 'oggi', label: 'Oggi', icon: 'moon', mobile: true },
   { id: 'calendario', label: 'Calendario', icon: 'calendar', mobile: true },
   { id: 'rifiuti', label: 'Rifiuti', icon: 'search', mobile: true },
   { id: 'sosta', label: 'Sosta', icon: 'car', mobile: true },
+  { id: 'citta', label: 'Città', icon: 'map', mobile: true },
   { id: 'riuso', label: 'Riuso', icon: 'reuse', mobile: false },
   { id: 'gioca', label: 'Gioca', icon: 'game', mobile: false },
   { id: 'contatti', label: 'Contatti', icon: 'phone', mobile: true }
 ];
 
 const ALIASES: Record<string, Tab> = {
-  calendar: 'calendario', ask: 'rifiuti', rifiutologo: 'rifiuti', game: 'gioca', giochi: 'gioca', contacts: 'contatti', ecoalert: 'sosta', parcheggio: 'sosta'
+  calendar: 'calendario', ask: 'rifiuti', rifiutologo: 'rifiuti', game: 'gioca', giochi: 'gioca', contacts: 'contatti', ecoalert: 'sosta', parcheggio: 'sosta', guida: 'citta', city: 'citta', ambiente: 'citta', statistiche: 'citta'
 };
 
 function tabFromUrl(): Tab {
@@ -37,12 +40,13 @@ function tabFromUrl(): Tab {
 }
 
 export function App() {
+  const lang = useLang();
   const [tab, setTab] = useState<Tab>(tabFromUrl);
   const [picking, setPicking] = useState(false);
 
-  const go = useCallback((t: Tab) => {
+  const go = useCallback((t: Tab, query?: string) => {
     setTab(t);
-    history.replaceState(null, '', t === 'oggi' ? '/' : `/?tab=${t}`);
+    history.replaceState(null, '', t === 'oggi' ? '/' : `/?tab=${t}${query ? '&' + query : ''}`);
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
   }, []);
 
@@ -70,7 +74,7 @@ export function App() {
       if (reg) window.setInterval(() => void reg.update(), 60 * 60 * 1000);
     },
     onOfflineReady() {
-      toast('Pronta anche offline', 'ok');
+      toast(tr('Pronta anche offline'), 'ok');
     }
   });
 
@@ -108,17 +112,22 @@ export function App() {
       <Toaster />
       <div className="app">
         <header className="topbar">
-          <img className="crest" src="/img/murgio-thumbs.jpg" alt="Stemma Corpo Ambientale Nazionale Martina Franca" />
+          <img className="crest" src="/img/murgio-thumbs.jpg" alt={tr('Stemma Corpo Ambientale Nazionale Martina Franca')} />
           <div className="who">
             <b>Murgio Eco-Helper</b>
-            <span>Corpo Ambientale Nazionale · Martina Franca</span>
+            <span>{tr('Corpo Ambientale Nazionale · Martina Franca')}</span>
           </div>
           <div className="spacer" />
-          <nav className="nav-desktop glass" aria-label="Sezioni">
+          <div className="lang-switch no-print" role="group" aria-label="Lingua / Language">
+            {LANGS.map((l) => (
+              <button key={l.id} aria-pressed={lang === l.id} title={l.label} onClick={() => setLang(l.id)}>{l.flag}</button>
+            ))}
+          </div>
+          <nav className="nav-desktop glass" aria-label={tr("Sezioni")}>
             {TABS.map((t) => (
               <button key={t.id} aria-current={tab === t.id ? 'page' : undefined} onClick={() => go(t.id)}>
                 <Icon name={t.icon} size={16} />
-                {t.label}
+                {tr(t.label)}
               </button>
             ))}
           </nav>
@@ -127,31 +136,32 @@ export function App() {
         {needRefresh && (
           <div className="glass card no-print" style={{ display: 'flex', gap: 12, alignItems: 'center', marginBottom: 16 }}>
             <Icon name="refresh" />
-            <span style={{ flex: 1 }}>È disponibile una nuova versione.</span>
-            <button className="btn sm" onClick={() => void updateServiceWorker(true)}>Aggiorna</button>
+            <span style={{ flex: 1 }}>{tr('È disponibile una nuova versione.')}</span>
+            <button className="btn sm" onClick={() => void updateServiceWorker(true)}>{tr('Aggiorna')}</button>
           </div>
         )}
 
-        <main>
+        <main key={lang}>
           {tab === 'oggi' && <Today go={go} pickStreet={() => setPicking(true)} />}
           {tab === 'calendario' && <CalendarView pickStreet={() => setPicking(true)} />}
           {tab === 'rifiuti' && <WasteView go={go} />}
           {tab === 'sosta' && <EcoAlertView openId={new URLSearchParams(location.search).get('avviso')} />}
+          {tab === 'citta' && <CittaView initial={new URLSearchParams(location.search).get('sezione') ?? new URLSearchParams(location.search).get('tab')} />}
           {tab === 'riuso' && <ReuseView />}
           {tab === 'gioca' && <GamesView />}
           {tab === 'contatti' && <ContactsView />}
         </main>
 
         <footer className="small muted no-print" style={{ textAlign: 'center', marginTop: 36, lineHeight: 1.6 }}>
-          Dati: calendari GIAL Ambiente / ARO TA2. In caso di festività il servizio può variare: fa fede il calendario ufficiale.
+          {tr('Dati: calendari GIAL Ambiente / ARO TA2. In caso di festività il servizio può variare: fa fede il calendario ufficiale.')}
         </footer>
       </div>
 
-      <nav className="tabbar glass" aria-label="Sezioni">
+      <nav className="tabbar glass" aria-label={tr("Sezioni")}>
         {TABS.filter((t) => t.mobile).map((t) => (
           <button key={t.id} aria-current={tab === t.id ? 'page' : undefined} onClick={() => go(t.id)}>
             <Icon name={t.icon} size={23} />
-            {t.label}
+            {tr(t.label)}
           </button>
         ))}
       </nav>

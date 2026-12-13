@@ -2,10 +2,11 @@ import { useMemo, useState } from 'react';
 import { COLLECTED_FRACTIONS, DEFAULT_ZONE_ID, FRACTION_META, LINKS, ZONE_BY_ID } from '../data/index.ts';
 import { usePrefs } from '../lib/prefs.ts';
 import {
-  addDays, buildIcs, DAYS_SHORT, formatDay, fractionsOn, isAgro, MONTHS_IT, sameDay, startOfDay, upcomingPickups
+  addDays, buildIcs, daysShort, formatDay, fractionName, fractionsOn, isAgro, monthName, sameDay, startOfDay, upcomingPickups
 } from '../lib/schedule.ts';
 import { Icon } from '../components/Icon.tsx';
 import { Bin, binStyle, toast } from '../components/ui.tsx';
+import { lower, t } from '../lib/i18n.ts';
 
 const TIPS: { f: (typeof COLLECTED_FRACTIONS)[number]; text: string }[] = [
   { f: 'Plastica e Metalli', text: 'Svuota e sciacqua velocemente i contenitori; schiaccia bottiglie e lattine per ridurre il volume.' },
@@ -47,18 +48,18 @@ export function CalendarView({ pickStreet }: { pickStreet: () => void }) {
     a.download = `raccolta-${zone.id}-2026-2027.ics`;
     a.click();
     URL.revokeObjectURL(a.href);
-    toast('Calendario scaricato: aprilo per aggiungerlo', 'ok');
+    toast(t('Calendario scaricato: aprilo per aggiungerlo'), 'ok');
   };
 
   return (
     <div className="stack fade-in">
       <div>
-        <h1 className="page-title">Calendario</h1>
+        <h1 className="page-title">{t('Calendario')}</h1>
         <p className="page-sub">
           {zone.name}
-          {isAgro(zone) ? ' · ritiro ogni 14 giorni' : ' · ritiro settimanale'} ·{' '}
+          {isAgro(zone) ? ' · ' + t('ritiro ogni 14 giorni') : ' · ' + t('ritiro settimanale')} ·{' '}
           <button className="no-print" style={{ color: 'var(--blue)' }} onClick={pickStreet}>
-            cambia zona
+            {t('cambia zona')}
           </button>
         </p>
       </div>
@@ -67,7 +68,7 @@ export function CalendarView({ pickStreet }: { pickStreet: () => void }) {
         <div className="glass card">
           <div className="cal-head">
             <h2>
-              {MONTHS_IT[view.m]} <span className="muted" style={{ fontWeight: 400 }}>{view.y}</span>
+              {monthName(view.m)} <span className="muted" style={{ fontWeight: 400 }}>{view.y}</span>
             </h2>
             <div className="nav no-print">
               {(view.y !== today.getFullYear() || view.m !== today.getMonth()) && (
@@ -78,19 +79,19 @@ export function CalendarView({ pickStreet }: { pickStreet: () => void }) {
                     setSelected(today);
                   }}
                 >
-                  Oggi
+                  {t('Oggi')}
                 </button>
               )}
-              <button className="icon-btn" onClick={() => shift(-1)} aria-label="Mese precedente">
+              <button className="icon-btn" onClick={() => shift(-1)} aria-label={t('Mese precedente')}>
                 <Icon name="back" size={22} />
               </button>
-              <button className="icon-btn" onClick={() => shift(1)} aria-label="Mese successivo">
+              <button className="icon-btn" onClick={() => shift(1)} aria-label={t('Mese successivo')}>
                 <Icon name="chevron" size={22} />
               </button>
             </div>
           </div>
           <div className="cal-grid" role="grid">
-            {DAYS_SHORT.map((d) => (
+            {daysShort().map((d) => (
               <div key={d} className="dow">{d}</div>
             ))}
             {cells.map((d, i) => {
@@ -107,13 +108,13 @@ export function CalendarView({ pickStreet }: { pickStreet: () => void }) {
                   key={i}
                   className={cls}
                   onClick={() => setSelected(d)}
-                  aria-label={`${formatDay(d)}: ${fr.length ? fr.join(', ') : 'nessun ritiro'}`}
+                  aria-label={`${formatDay(d)}: ${fr.length ? fr.map(fractionName).join(', ') : t('nessun ritiro')}`}
                 >
                   <span className="n">{d.getDate()}</span>
                   <span className="marks">
                     {fr.map((f) => (
                       <i key={f} style={binStyle(f)}>
-                        <span>{FRACTION_META[f].short}</span>
+                        <span>{t(FRACTION_META[f].short)}</span>
                       </i>
                     ))}
                   </span>
@@ -123,25 +124,25 @@ export function CalendarView({ pickStreet }: { pickStreet: () => void }) {
           </div>
 
           <div style={{ marginTop: 14, paddingTop: 14, borderTop: '0.5px solid var(--sep)' }}>
-            <div className="muted small">Ritiro di {formatDay(selected).toLowerCase()}</div>
+            <div className="muted small">{t('Ritiro di {d}', { d: lower(formatDay(selected)) })}</div>
             <div className="btn-row" style={{ marginTop: 8 }}>
-              {selFr.length ? selFr.map((f) => <Bin key={f} f={f} />) : <span className="muted">Nessun ritiro previsto</span>}
+              {selFr.length ? selFr.map((f) => <Bin key={f} f={f} />) : <span className="muted">{t('Nessun ritiro previsto')}</span>}
             </div>
             {selFr.length > 0 && (
               <p className="small muted" style={{ marginTop: 8 }}>
-                Esponi {formatDay(addDays(selected, -1)).toLowerCase()} dalle 20:00.
+                {t('Esponi {d} dalle 20:00.', { d: lower(formatDay(addDays(selected, -1))) })}
               </p>
             )}
           </div>
         </div>
 
         <div className="stack">
-          <div className="section-label">In arrivo</div>
+          <div className="section-label">{t('In arrivo')}</div>
           <div className="glass list">
             {upcoming.map((p) => (
               <div key={p.date.toISOString()} className="row">
                 <span className="date-badge">
-                  <small>{MONTHS_IT[p.date.getMonth()].slice(0, 3)}</small>
+                  <small>{monthName(p.date.getMonth()).slice(0, 3)}</small>
                   <b>{p.date.getDate()}</b>
                 </span>
                 <span className="grow">
@@ -158,31 +159,31 @@ export function CalendarView({ pickStreet }: { pickStreet: () => void }) {
 
           <div className="note">
             <Icon name="info" />
-            <span>{zone.note}</span>
+            <span>{t(zone.note)}</span>
           </div>
 
           <div className="btn-row no-print" style={{ marginTop: 0 }}>
             <button className="btn" onClick={downloadIcs}>
-              <Icon name="download" size={18} /> Aggiungi al calendario
+              <Icon name="download" size={18} /> {t('Aggiungi al calendario')}
             </button>
             <button className="btn plain" onClick={() => window.print()}>
-              <Icon name="print" size={18} /> Stampa
+              <Icon name="print" size={18} /> {t('Stampa')}
             </button>
           </div>
         </div>
       </div>
 
-      <div className="section-label">Come preparare i mastelli</div>
+      <div className="section-label">{t('Come preparare i mastelli')}</div>
       <div className="cols cols-even">
-        {TIPS.map((t) => (
-          <div key={t.f} className="glass card">
-            <Bin f={t.f} soft />
-            <p style={{ marginTop: 10 }}>{t.text}</p>
+        {TIPS.map((tip) => (
+          <div key={tip.f} className="glass card">
+            <Bin f={tip.f} soft />
+            <p style={{ marginTop: 10 }}>{t(tip.text)}</p>
           </div>
         ))}
       </div>
 
-      <div className="section-label">Documenti ufficiali GIAL / ARO TA2</div>
+      <div className="section-label">{t('Documenti ufficiali GIAL / ARO TA2')}</div>
       <div className="glass list no-print">
         {[
           { href: LINKS.gialCalendarPdf, t: 'Calendario utenze domestiche', d: 'PDF · GIAL Ambiente' },
@@ -195,8 +196,8 @@ export function CalendarView({ pickStreet }: { pickStreet: () => void }) {
               <Icon name="map" size={16} />
             </span>
             <span className="grow">
-              <span className="title">{l.t}</span>
-              <span className="detail">{l.d}</span>
+              <span className="title">{t(l.t)}</span>
+              <span className="detail">{t(l.d)}</span>
             </span>
             <span className="trail"><Icon name="external" size={16} /></span>
           </a>

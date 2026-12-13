@@ -6,6 +6,7 @@
  * Lavaggio/spazzamento senza divieto confermato restano informazioni di servizio.
  */
 import { ZONES } from '../data/index.ts';
+import { getLang } from './i18n.ts';
 
 export const TZ = 'Europe/Rome';
 
@@ -304,20 +305,31 @@ export function parseWhen(s: string): string {
   return new Date(romeLocalToIso(t.replace(' ', 'T'))).toISOString();
 }
 
-const fmtDay = new Intl.DateTimeFormat('it-IT', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' });
-const fmtTime = new Intl.DateTimeFormat('it-IT', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
-const fmtFull = new Intl.DateTimeFormat('it-IT', { timeZone: TZ, day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+// formattatori per lingua (sul server e nel service worker la lingua è sempre l'italiano)
+const fmtCache = new Map<string, Intl.DateTimeFormat>();
+const fmt = (kind: 'day' | 'time' | 'full') => {
+  const key = kind + getLang();
+  if (!fmtCache.has(key)) {
+    const loc = getLang() === 'en' ? 'en-GB' : 'it-IT';
+    const o: Intl.DateTimeFormatOptions =
+      kind === 'day' ? { weekday: 'long', day: 'numeric', month: 'long' }
+      : kind === 'time' ? { hour: '2-digit', minute: '2-digit' }
+      : { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' };
+    fmtCache.set(key, new Intl.DateTimeFormat(loc, { timeZone: TZ, ...o }));
+  }
+  return fmtCache.get(key)!;
+};
 
 const romeDate = (d: Date) => isoToRomeLocal(d.toISOString()).slice(0, 10);
 
 export function formatDay(iso: string): string {
-  return fmtDay.format(new Date(iso));
+  return fmt('day').format(new Date(iso));
 }
 export function formatTime(iso: string): string {
-  return fmtTime.format(new Date(iso));
+  return fmt('time').format(new Date(iso));
 }
 export function formatStamp(iso: string): string {
-  return fmtFull.format(new Date(iso));
+  return fmt('full').format(new Date(iso));
 }
 
 /** "sabato 20 dicembre, 06:00–12:00" oppure su più giorni "dal … al …" — sempre con la data esplicita. */
@@ -325,7 +337,9 @@ export function formatSpan(startsAt: string, endsAt: string): string {
   const s = new Date(startsAt);
   const e = new Date(endsAt);
   if (romeDate(s) === romeDate(e)) return `${formatDay(startsAt)}, ${formatTime(startsAt)}–${formatTime(endsAt)}`;
-  return `dal ${formatDay(startsAt)} ore ${formatTime(startsAt)} al ${formatDay(endsAt)} ore ${formatTime(endsAt)}`;
+  return getLang() === 'en'
+    ? `from ${formatDay(startsAt)} ${formatTime(startsAt)} to ${formatDay(endsAt)} ${formatTime(endsAt)}`
+    : `dal ${formatDay(startsAt)} ore ${formatTime(startsAt)} al ${formatDay(endsAt)} ore ${formatTime(endsAt)}`;
 }
 
 /** Testo della notifica (01 §8): niente "domani", data sempre esplicita in Europe/Rome. */

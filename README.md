@@ -101,6 +101,30 @@ Variabili utili:
 - `ECOALERT_DRY_RUN=1`: scrive nel log invece di inviare le push;
 - `VAPID_SUBJECT`: contatto per le push.
 
+## Città – guida, ambiente, numeri
+
+Tab **Città** (`/?tab=citta&sezione=guida|ambiente|numeri`).
+
+- **Guida**: 18 luoghi del centro e dei dintorni (testi in IT/EN scritti per l'app, coordinate OpenStreetMap), ordinabili per distanza con “Vicino a me”.
+  Il pulsante **Cos'è questo monumento?** riconosce chiese e monumenti da una foto con Claude (modello `claude-opus-5-5`, effort basso, fallback lato server attivi).
+  Serve una credenziale sul server di notifiche:
+  ```bash
+  ant auth login   # oppure esporta ANTHROPIC_API_KEY prima di npm run server
+  ```
+  Senza credenziale la guida funziona lo stesso e il pulsante mostra “non attivo”.
+  La foto viene ridotta a 1280 px nel browser (i dati EXIF spariscono), inviata a `/api/citta/riconosci`, analizzata e **non salvata**.
+  Limiti: 12 foto/ora per IP, 300 al giorno. Ogni riconoscimento costa pochi decimi di centesimo.
+- **Ambiente**: eventi e notizie del Comune con argomento “Gestione dell'ambiente”, letti dall'API open data OpenCity del sito comunale (cache 3 ore).
+- **Numeri**: raccolta differenziata mese per mese dall'Osservatorio Regionale Rifiuti della Regione Puglia (ORP, codice ISTAT 073013), confronto con la media pugliese, tabella per anno (cache 12 ore; se l'ORP non risponde si usa `src/data/stats-snapshot.json`).
+
+Le risposte esterne sono in cache in `server/data/citta-cache.json` (non va nel repository). `MURGIO_DATA_DIR` permette di spostare la cartella dati.
+
+## Lingua
+
+Interruttore **IT / EN** in alto. La scelta resta salvata sul dispositivo; alla prima apertura vale la lingua del browser.
+Le frasi italiane sono le chiavi (`t('…')` in `src/lib/i18n.ts`), le traduzioni sono in `src/lib/i18n-en.ts`: una frase senza traduzione resta in italiano.
+Restano in italiano: il rifiutologo (nomi degli oggetti), le notizie del Comune, i testi delle notifiche push e il pannello operatori.
+
 ## Dati
 
 `src/data/*.json` sono estratti dal sito originale (zone e vie, date agro, rifiutologo, quiz, livelli). La logica dei ritiri è in `src/lib/schedule.ts`, condivisa tra app, service worker e server.

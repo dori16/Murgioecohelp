@@ -2,6 +2,7 @@ import { createPortal } from 'react-dom';
 import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
 import { FRACTION_META, type Fraction } from '../data/index.ts';
 import { Icon, type IconName } from './Icon.tsx';
+import { t } from '../lib/i18n.ts';
 
 export function binStyle(f: Fraction): CSSProperties {
   const m = FRACTION_META[f] ?? FRACTION_META['Non Riciclabile'];
@@ -13,7 +14,7 @@ export function Bin({ f, size, soft, label }: { f: Fraction; size?: 'lg'; soft?:
   return (
     <span className={`bin ${size ?? ''} ${soft ? 'soft' : ''}`} style={binStyle(f)}>
       <span className="dot" aria-hidden="true">{m.glyph}</span>
-      {label === 'short' ? m.short : f}
+      {label === 'short' ? t(m.short) : t(f)}
     </span>
   );
 }
@@ -44,7 +45,7 @@ export function Sheet({ title, onClose, children }: { title: string; onClose: ()
         <div className="grabber" />
         <div className="sheet-head">
           <h2>{title}</h2>
-          <button className="icon-btn" style={{ background: 'var(--fill)' }} onClick={onClose} aria-label="Chiudi">
+          <button className="icon-btn" style={{ background: 'var(--fill)' }} onClick={onClose} aria-label={t('Chiudi')}>
             <Icon name="close" size={18} />
           </button>
         </div>

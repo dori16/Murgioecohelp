@@ -1669,3 +1669,127 @@ select.input {
   background: color-mix(in srgb, var(--red) 13%, transparent);
   color: var(--red);
 }
+
+/* ------------------------------------------------------------------ Città */
+.stat-hero .stat-big {
+  font-family: var(--font-round);
+  font-size: clamp(48px, 13vw, 72px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  margin: 6px 0 8px;
+  color: var(--label);
+}
+.segmented.sm button {
+  padding: 5px 10px;
+  font-size: 13px;
+}
+.stat-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.stat-table th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--label-2);
+  font-size: 12px;
+  padding: 0 6px 6px 0;
+}
+.stat-table td {
+  padding: 8px 6px 8px 0;
+  border-top: 0.5px solid var(--sep);
+}
+.bars {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2px;
+  height: 190px;
+  padding: 0 0 22px 30px;
+}
+.bars-grid {
+  position: absolute;
+  inset: 0 0 22px 30px;
+  pointer-events: none;
+}
+.bars-grid span {
+  position: absolute;
+  left: -30px;
+  width: calc(100% + 30px);
+  border-top: 0.5px solid var(--sep);
+  font-size: 10px;
+  color: var(--label-3);
+  line-height: 1;
+  padding-top: 2px;
+}
+.bars-ref {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 1.5px dashed var(--label-2);
+  z-index: 2;
+}
+.bars-ref em {
+  position: absolute;
+  right: 0;
+  top: -16px;
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--label-2);
+  background: var(--glass-strong);
+  padding: 0 4px;
+  border-radius: 4px;
+}
+.bar {
+  position: relative;
+  height: 100%;
+  border-radius: 0;
+  background: none;
+  padding: 0;
+}
+.bar-fill {
+  position: absolute;
+  left: 18%;
+  right: 18%;
+  bottom: 0;
+  border-radius: 4px 4px 0 0;
+  background: var(--green);
+  opacity: 0.8;
+  transition: opacity 0.15s;
+}
+.bar:hover .bar-fill,
+.bar[aria-pressed='true'] .bar-fill {
+  opacity: 1;
+}
+.bar-label {
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 11px;
+  color: var(--label-2);
+  text-transform: uppercase;
+}
+.lang-switch {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--fill);
+}
+.lang-switch button {
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--label-2);
+}
+.lang-switch button[aria-pressed='true'] {
+  background: var(--glass-strong);
+  color: var(--label);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}

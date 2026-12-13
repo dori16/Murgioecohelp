@@ -5,6 +5,7 @@ import { getPrefs, setPrefs } from '../lib/prefs.ts';
 import { refreshReminder } from '../lib/notify.ts';
 import { Icon } from './Icon.tsx';
 import { Sheet, toast } from './ui.tsx';
+import { t } from '../lib/i18n.ts';
 
 export function StreetPicker({ onClose }: { onClose: () => void }) {
   const [q, setQ] = useState('');
@@ -15,38 +16,38 @@ export function StreetPicker({ onClose }: { onClose: () => void }) {
   const choose = (street: string | null, zoneId: string) => {
     setPrefs({ street, zoneId });
     void refreshReminder();
-    toast(`${street ?? ZONE_BY_ID[zoneId].name} salvata come tua zona`, 'ok');
+    toast(t('{n} salvata come tua zona', { n: street ?? ZONE_BY_ID[zoneId].name }), 'ok');
     onClose();
   };
 
   const gps = () => {
-    if (!navigator.geolocation) return toast('Il GPS non è disponibile su questo dispositivo', 'warn');
-    toast('Cerco la tua posizione…');
+    if (!navigator.geolocation) return toast(t('Il GPS non è disponibile su questo dispositivo'), 'warn');
+    toast(t('Cerco la tua posizione…'));
     navigator.geolocation.getCurrentPosition(
       (p) => {
         const id = zoneFromCoords(p.coords.latitude, p.coords.longitude);
-        choose('Posizione attuale (stimata)', id);
+        choose(t('Posizione attuale (stimata)'), id);
       },
-      () => toast('Non riesco a leggere la posizione', 'warn'),
+      () => toast(t('Non riesco a leggere la posizione'), 'warn'),
       { enableHighAccuracy: true, timeout: 8000 }
     );
   };
 
   return (
-    <Sheet title="La tua via" onClose={onClose}>
+    <Sheet title={t('La tua via')} onClose={onClose}>
       <label className="search">
         <Icon name="search" size={18} />
-        <span className="sr-only">Cerca via o contrada</span>
+        <span className="sr-only">{t('Cerca via o contrada')}</span>
         <input
           autoFocus
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="Via, corso, contrada…"
+          placeholder={t('Via, corso, contrada…')}
           enterKeyHint="search"
           autoComplete="off"
         />
         {q && (
-          <button onClick={() => setQ('')} aria-label="Cancella">
+          <button onClick={() => setQ('')} aria-label={t('Cancella')}>
             <Icon name="close" size={16} />
           </button>
         )}
@@ -69,19 +70,19 @@ export function StreetPicker({ onClose }: { onClose: () => void }) {
           <div className="note blue">
             <Icon name="info" />
             <span>
-              Non trovo “{q}”. Scegli la zona qui sotto: trovi le mappe ufficiali nella pagina Calendario.
+              {t('Non trovo “{q}”. Scegli la zona qui sotto: trovi le mappe ufficiali nella pagina Calendario.', { q })}
             </span>
           </div>
         )
       ) : (
         <button className="btn tinted block" onClick={gps}>
-          <Icon name="locate" size={18} /> Usa la mia posizione
+          <Icon name="locate" size={18} /> {t('Usa la mia posizione')}
         </button>
       )}
 
-      <div className="segmented" role="group" aria-label="Tipo di zona">
-        <button aria-pressed={area === 'urbano'} onClick={() => setArea('urbano')}>Centro abitato</button>
-        <button aria-pressed={area === 'agro'} onClick={() => setArea('agro')}>Agro</button>
+      <div className="segmented" role="group" aria-label={t('Tipo di zona')}>
+        <button aria-pressed={area === 'urbano'} onClick={() => setArea('urbano')}>{t('Centro abitato')}</button>
+        <button aria-pressed={area === 'agro'} onClick={() => setArea('agro')}>{t('Agro')}</button>
       </div>
       <div className="glass list">
         {ZONES.filter((z) => z.type === area).map((z) => (

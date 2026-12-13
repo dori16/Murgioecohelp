@@ -10,5 +10,5 @@
     "allowImportingTsExtensions": true,
     "types": ["node"]
   },
-  "include": ["server", "src/lib/schedule.ts", "src/lib/ecoalert.ts", "src/data"]
+  "include": ["server", "src/lib/schedule.ts", "src/lib/ecoalert.ts", "src/lib/citta.ts", "src/data"]
 }

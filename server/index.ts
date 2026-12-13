@@ -15,6 +15,7 @@ import * as webpush from 'web-push';
 import { reminderText } from '../src/lib/schedule.ts';
 import { ZONE_BY_ID } from '../src/data/index.ts';
 import { createEcoAlert } from './ecoalert.ts';
+import { createCitta } from './citta.ts';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.MURGIO_DATA_DIR ? path.resolve(process.env.MURGIO_DATA_DIR) : path.join(ROOT, 'data');
@@ -49,6 +50,10 @@ interface Sub {
 const subsFile = path.join(DATA, 'subs.json');
 let subs: Record<string, Sub> = fs.existsSync(subsFile) ? JSON.parse(fs.readFileSync(subsFile, 'utf8')) : {};
 const save = () => fs.writeFileSync(subsFile, JSON.stringify(subs, null, 2));
+
+// ---------------------------------------------------------------- Città: statistiche, ambiente, guida
+
+const citta = createCitta({ dataDir: DATA });
 
 // ---------------------------------------------------------------- EcoAlert (divieti di sosta)
 
@@ -149,6 +154,7 @@ const server = http.createServer(async (req, res) => {
     }
 
     if (await ecoalert.handle(req, res, url)) return;
+    if (await citta.handle(req, res, url)) return;
 
     if (url.pathname.startsWith('/api/')) return json(res, 404, { error: 'not found' });
 
@@ -174,5 +180,5 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, () => {
   const ea = ecoalert.stats();
-  console.log(`Murgio push server su http://localhost:${PORT} · ${Object.keys(subs).length} iscritti · EcoAlert: ${ea.events} avvisi, ${ea.followers} iscritti`);
+  console.log(`Murgio push server su http://localhost:${PORT} · ${Object.keys(subs).length} iscritti · EcoAlert: ${ea.events} avvisi, ${ea.followers} iscritti · guida foto: ${citta.photoEnabled ? "attiva" : "non attiva (manca ANTHROPIC_API_KEY)"}`);
 });

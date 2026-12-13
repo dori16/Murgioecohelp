@@ -5,6 +5,7 @@
  * Lo usiamo in modalità manuale: decidiamo noi quando mostrarlo.
  */
 import { useEffect, useState } from 'react';
+import { t } from './i18n.ts';
 
 interface PwaInstallElement extends HTMLElement {
   showDialog(forced?: boolean): void;
@@ -35,7 +36,7 @@ function mount(): PwaInstallElement {
   el.setAttribute('manual-chrome', '');
   el.setAttribute(
     'install-description',
-    'Aggiungi Murgio alla schermata Home: si apre come un’app, funziona anche senza connessione e ti avvisa la sera prima del ritiro.'
+    t('Aggiungi Murgio alla schermata Home: si apre come un’app, funziona anche senza connessione e ti avvisa la sera prima del ritiro.')
   );
   el.styles = { '--tint-color': '#007aff' };
   const early = (window as Window & { __bip?: Event }).__bip;

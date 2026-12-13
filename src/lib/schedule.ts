@@ -1,4 +1,5 @@
 import { AGRO_DATES, ZONE_BY_ID, type Fraction, type Zone } from '../data/index.ts';
+import { getLang, t } from './i18n.ts';
 
 export const DAYS_IT = ['Domenica', 'Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì', 'Sabato'];
 export const DAYS_SHORT = ['Lun', 'Mar', 'Mer', 'Gio', 'Ven', 'Sab', 'Dom'];
@@ -6,6 +7,18 @@ export const MONTHS_IT = [
   'Gennaio', 'Febbraio', 'Marzo', 'Aprile', 'Maggio', 'Giugno',
   'Luglio', 'Agosto', 'Settembre', 'Ottobre', 'Novembre', 'Dicembre'
 ];
+
+const DAYS_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const DAYS_SHORT_EN = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+const MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+/** Nome del giorno (0 = domenica) nella lingua dell'interfaccia. */
+export const dayName = (i: number) => (getLang() === 'en' ? DAYS_EN : DAYS_IT)[i];
+/** Abbreviazioni da lunedì a domenica. */
+export const daysShort = () => (getLang() === 'en' ? DAYS_SHORT_EN : DAYS_SHORT);
+export const monthName = (i: number) => (getLang() === 'en' ? MONTHS_EN : MONTHS_IT)[i];
+/** Nome di una frazione nella lingua dell'interfaccia. */
+export const fractionName = (f: string) => t(f);
 
 const DAY_MS = 86_400_000;
 
@@ -76,20 +89,23 @@ export function tonight(zone: Zone, now = new Date()): Pickup {
 }
 
 export function formatDay(d: Date): string {
-  return `${DAYS_IT[d.getDay()]} ${d.getDate()} ${MONTHS_IT[d.getMonth()]}`;
+  return getLang() === 'en'
+    ? `${DAYS_EN[d.getDay()]} ${d.getDate()} ${MONTHS_EN[d.getMonth()]}`
+    : `${DAYS_IT[d.getDay()]} ${d.getDate()} ${MONTHS_IT[d.getMonth()]}`;
 }
 
 export function relativeDayLabel(d: Date, now = new Date()): string {
   const diff = Math.round((startOfDay(d).getTime() - startOfDay(now).getTime()) / DAY_MS);
-  if (diff === 0) return 'Oggi';
-  if (diff === 1) return 'Domani';
-  if (diff === 2) return 'Dopodomani';
-  return DAYS_IT[d.getDay()];
+  if (diff === 0) return t('Oggi');
+  if (diff === 1) return t('Domani');
+  if (diff === 2) return t('Dopodomani');
+  return dayName(d.getDay());
 }
 
 export function joinFractions(fr: Fraction[]): string {
-  if (fr.length <= 1) return fr.join('');
-  return `${fr.slice(0, -1).join(', ')} e ${fr[fr.length - 1]}`;
+  const names = fr.map(fractionName);
+  if (names.length <= 1) return names.join('');
+  return `${names.slice(0, -1).join(', ')} ${t('e')} ${names[names.length - 1]}`;
 }
 
 /** Testo della notifica serale per una zona, o null se domattina non c'è ritiro. */

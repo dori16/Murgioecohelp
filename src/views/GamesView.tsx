@@ -3,18 +3,19 @@ import { FRACTION_META, QUIZ_ITEMS, type Fraction, type QuizItem } from '../data
 import { TrulliGame, type GameSnapshot } from '../game/platformer.ts';
 import { Icon } from '../components/Icon.tsx';
 import { binStyle } from '../components/ui.tsx';
+import { t } from '../lib/i18n.ts';
 
 export function GamesView() {
   const [mode, setMode] = useState<'quiz' | 'trulli'>('quiz');
   return (
     <div className="stack fade-in">
       <div>
-        <h1 className="page-title">Gioca con Murgio</h1>
-        <p className="page-sub">Impara la differenziata giocando — perfetto anche a scuola</p>
+        <h1 className="page-title">{t('Gioca con Murgio')}</h1>
+        <p className="page-sub">{t('Impara la differenziata giocando — perfetto anche a scuola')}</p>
       </div>
       <div className="segmented" style={{ maxWidth: 420 }}>
-        <button aria-pressed={mode === 'quiz'} onClick={() => setMode('quiz')}>Che mastello?</button>
-        <button aria-pressed={mode === 'trulli'} onClick={() => setMode('trulli')}>Tra i trulli</button>
+        <button aria-pressed={mode === 'quiz'} onClick={() => setMode('quiz')}>{t('Che mastello?')}</button>
+        <button aria-pressed={mode === 'trulli'} onClick={() => setMode('trulli')}>{t('Tra i trulli')}</button>
       </div>
       {mode === 'quiz' ? <Quiz /> : <Trulli />}
     </div>
@@ -72,7 +73,7 @@ function Quiz() {
       }
       setFeedback({
         ok,
-        text: ok ? `Giusto! ${item.tip}` : `${f ? 'No' : 'Tempo scaduto'}: va in ${item.answer}. ${item.tip}`
+        text: ok ? `${t('Giusto!')} ${t(item.tip)}` : `${f ? t('No') : t('Tempo scaduto')}: ${t('va in {f}.', { f: t(item.answer) })} ${t(item.tip)}`
       });
     },
     [item, feedback, left, combo]
@@ -103,15 +104,15 @@ function Quiz() {
     return (
       <div className="glass card quiz-card">
         <img src="/img/murgio-sticker.png" alt="" style={{ width: 110, margin: '0 auto' }} />
-        <h3>{state === 'over' ? `Hai fatto ${score} punti` : 'Che mastello?'}</h3>
+        <h3>{state === 'over' ? t('Hai fatto {n} punti', { n: score }) : t('Che mastello?')}</h3>
         <p>
           {state === 'over'
-            ? score > best ? 'Nuovo record!' : `Il tuo record è ${best}.`
-            : `Ti mostro un rifiuto, hai ${ROUND_S} secondi per scegliere il mastello giusto. Tre errori e si ricomincia.`}
+            ? score > best ? t('Nuovo record!') : t('Il tuo record è {n}.', { n: best })
+            : t('Ti mostro un rifiuto, hai {n} secondi per scegliere il mastello giusto. Tre errori e si ricomincia.', { n: ROUND_S })}
         </p>
         <div className="btn-row" style={{ justifyContent: 'center' }}>
           <button className="btn" onClick={start}>
-            <Icon name="play" size={16} /> {state === 'over' ? 'Gioca ancora' : 'Inizia'}
+            <Icon name="play" size={16} /> {state === 'over' ? t('Gioca ancora') : t('Inizia')}
           </button>
         </div>
       </div>
@@ -127,8 +128,8 @@ function Quiz() {
           <span><b style={{ color: 'var(--label)' }}>{score}</b> punti{combo > 1 ? ` · x${combo}` : ''}</span>
         </div>
         <div className="emoji" style={{ marginTop: 14 }}>{item.emoji}</div>
-        <h3>{item.name}</h3>
-        <p>{item.sub}</p>
+        <h3>{t(item.name)}</h3>
+        <p>{t(item.sub)}</p>
         <div className="timer"><i style={{ width: `${(left / ROUND_S) * 100}%` }} /></div>
       </div>
       <div className="stack">
@@ -139,7 +140,7 @@ function Quiz() {
               <span>{feedback.text}</span>
             </div>
             <button className="btn block" onClick={next} autoFocus>
-              {lives <= 0 ? 'Vedi il punteggio' : 'Avanti'} <Icon name="arrowRight" size={16} />
+              {lives <= 0 ? t('Vedi il punteggio') : t('Avanti')} <Icon name="arrowRight" size={16} />
             </button>
           </div>
         ) : (
@@ -147,7 +148,7 @@ function Quiz() {
             {ANSWERS.map((f) => (
               <button key={f} style={binStyle(f)} onClick={() => answer(f)}>
                 <i />
-                {f === 'CCR / Raccolta Dedicata' ? 'Centro di raccolta' : FRACTION_META[f].short === 'Secco' ? 'Non riciclabile' : f}
+                {f === 'CCR / Raccolta Dedicata' ? t('Centro di raccolta') : FRACTION_META[f].short === 'Secco' ? t('Non riciclabile') : t(f)}
               </button>
             ))}
           </div>
@@ -216,23 +217,23 @@ function Trulli() {
 
   const overlay = s && s.mode !== 'playing';
   const title = !s || s.mode === 'start'
-    ? 'Murgio tra i trulli'
+    ? t('Murgio tra i trulli')
     : s.mode === 'levelDone' ? `Livello ${s.level} completato`
-    : s.mode === 'victory' ? 'Valle d’Itria pulita!'
-    : 'Missione fallita';
+    : s.mode === 'victory' ? t('Valle d’Itria pulita!')
+    : t('Missione fallita');
   const desc = !s || s.mode === 'start'
-    ? `Raccogli i rifiuti, salta sui sacchi neri abbandonati e arriva alla bandiera del CAN. ${9} livelli dalla città all’agro.`
-    : s.mode === 'levelDone' ? `${s.score} punti finora. Prossima tappa: livello ${s.level + 1}.`
-    : s.mode === 'victory' ? `Tutti i ${s.levels} livelli con ${s.score} punti. Record: ${Math.max(s.best, s.score)}.`
-    : `${s.score} punti. Salta sopra i sacchi neri e occhio alle buche.`;
+    ? t('Raccogli i rifiuti, salta sui sacchi neri abbandonati e arriva alla bandiera del CAN. {n} livelli dalla città all’agro.', { n: 9 })
+    : s.mode === 'levelDone' ? t('{s} punti finora. Prossima tappa: livello {n}.', { s: s.score, n: s.level + 1 })
+    : s.mode === 'victory' ? t('Tutti i {n} livelli con {s} punti. Record: {r}.', { n: s.levels, s: s.score, r: Math.max(s.best, s.score) })
+    : t('{s} punti. Salta sopra i sacchi neri e occhio alle buche.', { s: s.score });
 
   return (
     <div className="stack">
       <div className="game-stage">
-        <canvas ref={canvas} aria-label="Gioco Murgio tra i trulli" />
+        <canvas ref={canvas} aria-label={t('Gioco Murgio tra i trulli')} />
         {s && s.mode === 'playing' && (
           <div className="hud">
-            <span>Liv. {s.level} · {s.levelName}</span>
+            <span>{t('Liv.')} {s.level} · {t(s.levelName)}</span>
             <span>{s.score} pt</span>
             <span>{s.collected}/{s.totalTrash} rifiuti</span>
             <span>{'♥'.repeat(s.lives)}</span>
@@ -247,7 +248,7 @@ function Trulli() {
               <div className="btn-row" style={{ justifyContent: 'center' }}>
                 <button className="btn" onClick={() => game.current?.primary()}>
                   <Icon name="play" size={16} />
-                  {s?.mode === 'levelDone' ? 'Prossimo livello' : s?.mode === 'start' ? 'Gioca' : 'Ricomincia'}
+                  {s?.mode === 'levelDone' ? t('Prossimo livello') : s?.mode === 'start' ? t('Gioca') : t('Ricomincia')}
                 </button>
               </div>
             </div>
@@ -257,11 +258,11 @@ function Trulli() {
       {s?.mode === 'playing' && (
         <div className="pad" onContextMenu={(e) => e.preventDefault()}>
           <div>
-            <button aria-label="Sinistra" {...hold('left')}><Icon name="arrowLeft" size={26} /></button>
-            <button aria-label="Destra" {...hold('right')}><Icon name="arrowRight" size={26} /></button>
+            <button aria-label={t('Sinistra')} {...hold('left')}><Icon name="arrowLeft" size={26} /></button>
+            <button aria-label={t('Destra')} {...hold('right')}><Icon name="arrowRight" size={26} /></button>
           </div>
           <div>
-            <button aria-label="Salta" {...hold('jump')}><Icon name="arrowUp" size={26} /></button>
+            <button aria-label={t('Salta')} {...hold('jump')}><Icon name="arrowUp" size={26} /></button>
           </div>
         </div>
       )}
@@ -269,11 +270,11 @@ function Trulli() {
         <Icon name="sparkle" />
         <span>
           {overlay && <span className="desc-mobile">{desc} </span>}
-          {s?.tip ?? 'Colpisci i blocchi “?” dal basso: Murgio ti svela un consiglio sulla differenziata.'}
+          {s?.tip ? t(s.tip) : t('Colpisci i blocchi “?” dal basso: Murgio ti svela un consiglio sulla differenziata.')}
         </span>
       </div>
       <p className="small muted" style={{ margin: '0 4px' }}>
-        <span className="kbd-hint">Tastiera: frecce o A/D per muoverti, spazio per saltare. </span>Record: {s?.best ?? 0} punti.
+        <span className="kbd-hint">{t('Tastiera: frecce o A/D per muoverti, spazio per saltare.')} </span>{t('Record: {n} punti.', { n: s?.best ?? 0 })}
       </p>
     </div>
   );

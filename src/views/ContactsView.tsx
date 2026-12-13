@@ -5,6 +5,7 @@ import { Icon } from '../components/Icon.tsx';
 import { Tile, toast } from '../components/ui.tsx';
 import { ReminderCard } from '../components/ReminderCard.tsx';
 import { useInstall } from '../lib/install.ts';
+import { t } from '../lib/i18n.ts';
 
 const REPORT = 'Salve Corpo Ambientale Nazionale Martina Franca, vorrei segnalare un abbandono di rifiuti o un’emergenza ambientale';
 
@@ -13,14 +14,14 @@ export function ContactsView() {
   const install = useInstall();
 
   const attachGps = () => {
-    if (!navigator.geolocation) return toast('GPS non disponibile', 'warn');
+    if (!navigator.geolocation) return toast(t('GPS non disponibile'), 'warn');
     navigator.geolocation.getCurrentPosition(
       (p) => {
         const url = `https://maps.google.com/?q=${p.coords.latitude.toFixed(6)},${p.coords.longitude.toFixed(6)}`;
         setGps(url);
-        toast('Posizione aggiunta al messaggio', 'ok');
+        toast(t('Posizione aggiunta al messaggio'), 'ok');
       },
-      () => toast('Non riesco a leggere la posizione', 'warn'),
+      () => toast(t('Non riesco a leggere la posizione'), 'warn'),
       { enableHighAccuracy: true, timeout: 8000 }
     );
   };
@@ -28,8 +29,8 @@ export function ContactsView() {
   return (
     <div className="stack fade-in">
       <div>
-        <h1 className="page-title">Contatti</h1>
-        <p className="page-sub">Segnalazioni, ritiri a domicilio e impostazioni dell’app</p>
+        <h1 className="page-title">{t('Contatti')}</h1>
+        <p className="page-sub">{t('Segnalazioni, ritiri a domicilio e impostazioni dell’app')}</p>
       </div>
 
       <div className="cols">
@@ -38,13 +39,12 @@ export function ContactsView() {
             <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
               <img src="/img/murgio-thumbs.jpg" alt="" style={{ width: 52, height: 52, borderRadius: '50%' }} />
               <div>
-                <h2 style={{ fontSize: 19 }}>Corpo Ambientale Nazionale</h2>
-                <div className="muted small">Delegazione di Martina Franca</div>
+                <h2 style={{ fontSize: 19 }}>{t('Corpo Ambientale Nazionale')}</h2>
+                <div className="muted small">{t('Delegazione di Martina Franca')}</div>
               </div>
             </div>
             <p style={{ marginTop: 12 }}>
-              Rifiuti abbandonati in campagna, discariche abusive, emergenze ambientali: manda una foto e la posizione su
-              WhatsApp.
+              {t('Rifiuti abbandonati in campagna, discariche abusive, emergenze ambientali: manda una foto e la posizione su WhatsApp.')}
             </p>
             <div className="btn-row">
               <a
@@ -53,88 +53,88 @@ export function ContactsView() {
                 target="_blank"
                 rel="noreferrer"
               >
-                <Icon name="whatsapp" size={20} /> Segnala su WhatsApp
+                <Icon name="whatsapp" size={20} /> {t('Segnala su WhatsApp')}
               </a>
               <button className="btn plain" onClick={attachGps}>
-                <Icon name={gps ? 'check' : 'locate'} size={18} /> {gps ? 'Posizione allegata' : 'Allega posizione'}
+                <Icon name={gps ? 'check' : 'locate'} size={18} /> {gps ? t('Posizione allegata') : t('Allega posizione')}
               </button>
             </div>
             <a className="small" style={{ display: 'inline-block', marginTop: 12 }} href={`tel:${CONTACTS.canPhone}`}>
-              Oppure chiama il {CONTACTS.canPhoneLabel}
+              {t('Oppure chiama il')} {CONTACTS.canPhoneLabel}
             </a>
           </div>
 
-          <div className="section-label">Seguici</div>
+          <div className="section-label">{t('Seguici')}</div>
           <div className="glass list">
             <a className="row" href={LINKS.canFacebook} target="_blank" rel="noreferrer">
               <Tile icon="facebook" color="#1877f2" size={20} />
               <span className="grow">
-                <span className="title">Facebook</span>
-                <span className="detail">Corpo Ambientale Nazionale · Martina Franca</span>
+                <span className="title">{t('Facebook')}</span>
+                <span className="detail">{t('Corpo Ambientale Nazionale · Martina Franca')}</span>
               </span>
               <span className="trail"><Icon name="external" size={16} /></span>
             </a>
             <a className="row" href={LINKS.canInstagram} target="_blank" rel="noreferrer">
               <Tile icon="instagram" color="#e1306c" size={20} />
               <span className="grow">
-                <span className="title">Instagram</span>
-                <span className="detail">@c.a.n.martinafranca</span>
+                <span className="title">{t('Instagram')}</span>
+                <span className="detail">{t('@c.a.n.martinafranca')}</span>
               </span>
               <span className="trail"><Icon name="external" size={16} /></span>
             </a>
             <a className="row" href={whatsappLink('Salve, vorrei ricevere aggiornamenti dal Corpo Ambientale Nazionale di Martina Franca.')} target="_blank" rel="noreferrer">
               <Tile icon="whatsapp" color="#25d366" size={20} />
               <span className="grow">
-                <span className="title">WhatsApp</span>
-                <span className="detail">Scrivi al nucleo di Martina Franca</span>
+                <span className="title">{t('WhatsApp')}</span>
+                <span className="detail">{t('Scrivi al nucleo di Martina Franca')}</span>
               </span>
               <span className="trail">{CONTACTS.canPhoneLabel}</span>
             </a>
             <a className="row" href={LINKS.canSite} target="_blank" rel="noreferrer">
               <Tile icon="globe" color="var(--green)" />
               <span className="grow">
-                <span className="title">Sito nazionale</span>
-                <span className="detail">corpoambientalenazionale.it</span>
+                <span className="title">{t('Sito nazionale')}</span>
+                <span className="detail">{t('corpoambientalenazionale.it')}</span>
               </span>
               <span className="trail"><Icon name="external" size={16} /></span>
             </a>
           </div>
 
-          <div className="section-label">Polizia Locale di Martina Franca</div>
+          <div className="section-label">{t('Polizia Locale di Martina Franca')}</div>
           <div className="glass list">
             <a className="row" href={`tel:${CONTACTS.policeOps}`}>
               <Tile icon="shield" color="var(--blue)" />
               <span className="grow">
-                <span className="title">Centrale operativa</span>
-                <span className="detail">Pronto intervento e vigilanza</span>
+                <span className="title">{t('Centrale operativa')}</span>
+                <span className="detail">{t('Pronto intervento e vigilanza')}</span>
               </span>
               <span className="trail">{CONTACTS.policeOpsLabel}</span>
             </a>
             <a className="row" href={`tel:${CONTACTS.policeHq}`}>
               <Tile icon="phone" color="var(--blue)" />
               <span className="grow">
-                <span className="title">Comando e segreteria</span>
-                <span className="detail">Sanzioni per abbandono rifiuti</span>
+                <span className="title">{t('Comando e segreteria')}</span>
+                <span className="detail">{t('Sanzioni per abbandono rifiuti')}</span>
               </span>
               <span className="trail">{CONTACTS.policeHqLabel}</span>
             </a>
           </div>
 
-          <div className="section-label">GIAL Ambiente · ARO TA/2</div>
+          <div className="section-label">{t('GIAL Ambiente · ARO TA/2')}</div>
           <div className="glass list">
             <a className="row" href={`tel:${CONTACTS.gialGreen}`}>
               <Tile icon="truck" color="var(--orange)" />
               <span className="grow">
-                <span className="title">Numero verde</span>
-                <span className="detail">Ingombranti, sfalci, RAEE · gratis da fisso</span>
+                <span className="title">{t('Numero verde')}</span>
+                <span className="detail">{t('Ingombranti, sfalci, RAEE · gratis da fisso')}</span>
               </span>
               <span className="trail">{CONTACTS.gialGreenLabel}</span>
             </a>
             <a className="row" href={`tel:${CONTACTS.gialMobile}`}>
               <Tile icon="phone" color="var(--orange)" />
               <span className="grow">
-                <span className="title">Da cellulare o WhatsApp</span>
-                <span className="detail">Anche per segnalare un mancato ritiro</span>
+                <span className="title">{t('Da cellulare o WhatsApp')}</span>
+                <span className="detail">{t('Anche per segnalare un mancato ritiro')}</span>
               </span>
               <span className="trail">{CONTACTS.gialMobileLabel}</span>
             </a>
@@ -142,20 +142,20 @@ export function ContactsView() {
         </div>
 
         <div className="stack">
-          <div className="section-label">Notifiche</div>
+          <div className="section-label">{t('Notifiche')}</div>
           <ReminderCard detailed />
 
           {install.canInstall && (
             <div className="glass card">
-              <h3>Installa Murgio</h3>
+              <h3>{t('Installa Murgio')}</h3>
               <p>
                 {install.apple
-                  ? 'Aggiungila alla schermata Home: serve anche per ricevere le notifiche su iPhone.'
-                  : 'Aprila come un’app, funziona anche senza connessione.'}
+                  ? t('Aggiungila alla schermata Home: serve anche per ricevere le notifiche su iPhone.')
+                  : t('Aprila come un’app, funziona anche senza connessione.')}
               </p>
               <div className="btn-row">
                 <button className="btn" onClick={() => install.open()}>
-                  <Icon name="download" size={18} /> Installa
+                  <Icon name="download" size={18} /> {t('Installa')}
                 </button>
               </div>
             </div>
@@ -178,12 +178,12 @@ function SharePoster() {
   }, [url]);
 
   const share = async () => {
-    const data = { title: 'Murgio Eco-Helper', text: 'Calendario della differenziata di Martina Franca, con promemoria la sera prima.', url };
+    const data = { title: t('Murgio Eco-Helper'), text: t('Calendario della differenziata di Martina Franca, con promemoria la sera prima.'), url };
     if (navigator.share) {
       await navigator.share(data).catch(() => {});
     } else {
       await navigator.clipboard.writeText(url);
-      toast('Link copiato', 'ok');
+      toast(t('Link copiato'), 'ok');
     }
   };
 
@@ -237,16 +237,16 @@ function SharePoster() {
 
   return (
     <div className="glass card">
-      <h3>Fai conoscere l’app</h3>
-      <p>Per il condominio, il negozio o la scuola: un QR che porta dritto a Murgio.</p>
+      <h3>{t('Fai conoscere l’app')}</h3>
+      <p>{t('Per il condominio, il negozio o la scuola: un QR che porta dritto a Murgio.')}</p>
       <div style={{ display: 'flex', gap: 16, alignItems: 'center', marginTop: 14, flexWrap: 'wrap' }}>
         <canvas ref={canvas} style={{ borderRadius: 14, background: '#fff', width: 132, height: 132 }} />
         <div className="stack" style={{ gap: 8, flex: 1, minWidth: 160 }}>
           <button className="btn" onClick={() => void share()}>
-            <Icon name="share" size={18} /> Condividi link
+            <Icon name="share" size={18} /> {t('Condividi link')}
           </button>
           <button className="btn plain" onClick={() => void poster()}>
-            <Icon name="download" size={18} /> Scarica locandina
+            <Icon name="download" size={18} /> {t('Scarica locandina')}
           </button>
         </div>
       </div>

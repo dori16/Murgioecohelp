@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { CONTACTS, ZONE_BY_ID, DEFAULT_ZONE_ID, RIFIUTOLOGO, WASTE_GUIDE, whatsappLink } from '../data/index.ts';
 import { usePrefs } from '../lib/prefs.ts';
 import {
-  formatDay, fractionsOn, joinFractions, relativeDayLabel, startOfDay, tonight, upcomingPickups, DAYS_IT, MONTHS_IT
+  dayName, formatDay, fractionsOn, joinFractions, monthName, relativeDayLabel, startOfDay, tonight, upcomingPickups
 } from '../lib/schedule.ts';
 import { Icon } from '../components/Icon.tsx';
 import { Bin, Tile } from '../components/ui.tsx';
@@ -10,30 +10,32 @@ import { ReminderCard } from '../components/ReminderCard.tsx';
 import { UpcomingBanCard } from './EcoAlertView.tsx';
 import { InstallCard } from '../components/InstallCard.tsx';
 import type { Tab } from '../App.tsx';
+import { getLang, lower, t } from '../lib/i18n.ts';
+import { latest, useStats } from '../lib/citta.ts';
 
 function relativeLong(d: Date, now: Date): string {
   const r = relativeDayLabel(d, now);
-  return r === DAYS_IT[d.getDay()] ? formatDay(d) : `${r}, ${formatDay(d).toLowerCase()}`;
+  return r === dayName(d.getDay()) ? formatDay(d) : `${r}, ${lower(formatDay(d))}`;
 }
 
-export function Today({ go, pickStreet }: { go: (t: Tab) => void; pickStreet: () => void }) {
+export function Today({ go, pickStreet }: { go: (t: Tab, query?: string) => void; pickStreet: () => void }) {
   const prefs = usePrefs();
   const zone = ZONE_BY_ID[prefs.zoneId] ?? ZONE_BY_ID[DEFAULT_ZONE_ID];
   const now = new Date();
   const hour = now.getHours();
   const night = hour < 6; // dopo mezzanotte conta il ritiro di stamattina
   const dayKey = now.toDateString() + night;
-  const t = useMemo(
+  const t0 = useMemo(
     () => (night ? { date: startOfDay(now), fractions: fractionsOn(zone, now) } : tonight(zone, now)),
     [zone, dayKey] // eslint-disable-line react-hooks/exhaustive-deps
   );
   const next = useMemo(() => upcomingPickups(zone, now, 5, night), [zone, dayKey]); // eslint-disable-line react-hooks/exhaustive-deps
-  const afterTonight = t.fractions.length ? next.slice(1) : next;
-  const when = night ? 'entro le 06:00' : hour >= 20 ? 'stasera, adesso' : 'stasera dalle 20:00';
+  const afterTonight = t0.fractions.length ? next.slice(1) : next;
+  const when = night ? t('entro le 06:00') : hour >= 20 ? t('stasera, adesso') : t('stasera dalle 20:00');
 
   return (
     <div className="stack fade-in">
-      <section className="hero" aria-label="Cosa esporre stasera">
+      <section className="hero" aria-label={t('Cosa esporre stasera')}>
         <img src="/img/murgio-scenic.jpg" alt="" />
         <div className="hero-inner">
           <button className="where" onClick={pickStreet}>
@@ -44,22 +46,22 @@ export function Today({ go, pickStreet }: { go: (t: Tab) => void; pickStreet: ()
           </button>
           <div>
             <div className="eyebrow">
-              {DAYS_IT[now.getDay()]} {now.getDate()} {MONTHS_IT[now.getMonth()].toLowerCase()} · {when}
+              {dayName(now.getDay())} {now.getDate()} {lower(monthName(now.getMonth()))} · {when}
             </div>
             <h1 className="headline">
-              {t.fractions.length ? `Esponi ${joinFractions(t.fractions).toLowerCase()}` : night ? 'Stamattina niente ritiro' : 'Stasera niente mastelli'}
+              {t0.fractions.length ? t('Esponi {f}', { f: joinFractions(t0.fractions).toLowerCase() }) : night ? t('Stamattina niente ritiro') : t('Stasera niente mastelli')}
             </h1>
           </div>
-          {t.fractions.length > 0 ? (
+          {t0.fractions.length > 0 ? (
             <div className="bins">
-              {t.fractions.map((f) => (
+              {t0.fractions.map((f) => (
                 <Bin key={f} f={f} size="lg" />
               ))}
             </div>
           ) : (
             next[0] && (
               <div className="bins">
-                <span className="foot">Prossimo ritiro {formatDay(next[0].date).toLowerCase()}:</span>
+                <span className="foot">{t('Prossimo ritiro {d}:', { d: lower(formatDay(next[0].date)) })}</span>
                 {next[0].fractions.map((f) => (
                   <Bin key={f} f={f} />
                 ))}
@@ -69,8 +71,8 @@ export function Today({ go, pickStreet }: { go: (t: Tab) => void; pickStreet: ()
           <div className="foot">
             <Icon name="clock" size={15} />
             {zone.id === 'u_centro'
-              ? 'Fuori 20:00–06:00 · centro storico 05:00–08:00 del giorno stesso'
-              : 'Fuori dalle 20:00, entro le 06:00 · niente sacco nero'}
+              ? t('Fuori 20:00–06:00 · centro storico 05:00–08:00 del giorno stesso')
+              : t('Fuori dalle 20:00, entro le 06:00 · niente sacco nero')}
           </div>
         </div>
       </section>
@@ -81,12 +83,12 @@ export function Today({ go, pickStreet }: { go: (t: Tab) => void; pickStreet: ()
           <InstallCard />
           <ReminderCard />
 
-          <div className="section-label">Prossimi ritiri</div>
+          <div className="section-label">{t('Prossimi ritiri')}</div>
           <div className="glass list">
             {afterTonight.slice(0, 4).map((p) => (
               <button key={p.date.toISOString()} className="row" onClick={() => go('calendario')}>
                 <span className="date-badge">
-                  <small>{DAYS_IT[p.date.getDay()].slice(0, 3)}</small>
+                  <small>{dayName(p.date.getDay()).slice(0, 3)}</small>
                   <b>{p.date.getDate()}</b>
                 </span>
                 <span className="grow">
@@ -106,21 +108,21 @@ export function Today({ go, pickStreet }: { go: (t: Tab) => void; pickStreet: ()
         </div>
 
         <div className="stack">
-          <div className="section-label">Numeri utili</div>
+          <div className="section-label">{t('Numeri utili')}</div>
           <div className="quick">
             <a className="glass" href={whatsappLink('Salve Corpo Ambientale Nazionale Martina Franca, vorrei segnalare un problema ambientale: ')} target="_blank" rel="noreferrer">
               <span className="tile" style={{ background: 'var(--wa)' }}><Icon name="whatsapp" size={22} /></span>
-              Segnala abbandono
+              {t('Segnala abbandono')}
               <small>{CONTACTS.canPhoneLabel}</small>
             </a>
             <a className="glass" href={`tel:${CONTACTS.gialGreen}`}>
               <Tile icon="truck" color="var(--orange)" size={22} />
-              Ingombranti
+              {t('Ingombranti')}
               <small>{CONTACTS.gialGreenLabel}</small>
             </a>
             <a className="glass" href={`tel:${CONTACTS.policeHq}`}>
               <Tile icon="shield" color="var(--blue)" size={22} />
-              Polizia Locale
+              {t('Polizia Locale')}
               <small>{CONTACTS.policeHqLabel}</small>
             </a>
           </div>
@@ -128,9 +130,9 @@ export function Today({ go, pickStreet }: { go: (t: Tab) => void; pickStreet: ()
           <button className="glass card promo" onClick={() => go('rifiuti')}>
             <img src="/img/murgio-sticker.png" alt="" />
             <span>
-              <span className="kicker">Rifiutologo</span>
-              <h3>Dove lo butto?</h3>
-              <p>Oltre {Math.floor((RIFIUTOLOGO.length + WASTE_GUIDE.length) / 50) * 50} oggetti, con le regole ufficiali ARO TA/2.</p>
+              <span className="kicker">{t('Rifiutologo')}</span>
+              <h3>{t('Dove lo butto?')}</h3>
+              <p>{t('Oltre {n} oggetti, con le regole ufficiali ARO TA/2.', { n: Math.floor((RIFIUTOLOGO.length + WASTE_GUIDE.length) / 50) * 50 })}</p>
             </span>
           </button>
 
@@ -139,24 +141,45 @@ export function Today({ go, pickStreet }: { go: (t: Tab) => void; pickStreet: ()
               <Icon name="reuse" size={24} />
             </span>
             <span>
-              <span className="kicker">Nuovo dal 1° dicembre</span>
-              <h3>Centro del Riuso a Ortolini</h3>
-              <p>Mobili, bici, giochi e libri ancora buoni: portali o prendili gratis, lun–sab 15–17.</p>
+              <span className="kicker">{t('Nuovo dal 1° dicembre')}</span>
+              <h3>{t('Centro del Riuso a Ortolini')}</h3>
+              <p>{t('Mobili, bici, giochi e libri ancora buoni: portali o prendili gratis, lun–sab 15–17.')}</p>
             </span>
           </button>
+
+          <StatsPromo onOpen={() => go('citta', 'sezione=numeri')} />
 
           <button className="glass card promo" onClick={() => go('gioca')} style={{ alignItems: 'flex-start' }}>
             <span className="tile" style={{ width: 44, height: 44, borderRadius: 12, background: 'var(--navy)' }}>
               <Icon name="game" size={24} />
             </span>
             <span>
-              <span className="kicker" style={{ color: 'var(--blue)' }}>Per i più piccoli</span>
-              <h3>Gioca con Murgio</h3>
-              <p>Un quiz a tempo e un’avventura tra i trulli per imparare la differenziata.</p>
+              <span className="kicker" style={{ color: 'var(--blue)' }}>{t('Per i più piccoli')}</span>
+              <h3>{t('Gioca con Murgio')}</h3>
+              <p>{t('Un quiz a tempo e un’avventura tra i trulli per imparare la differenziata.')}</p>
             </span>
           </button>
         </div>
       </div>
     </div>
+  );
+}
+
+/** Riquadro con l'ultima percentuale di differenziata: porta a Città → Numeri. */
+function StatsPromo({ onOpen }: { onOpen: () => void }) {
+  const { data } = useStats();
+  const { year, row } = latest(data);
+  const month = lower(monthName(row.m - 1));
+  return (
+    <button className="glass card promo" onClick={onOpen} style={{ alignItems: 'flex-start' }}>
+      <span className="tile" style={{ width: 44, height: 44, borderRadius: 12, background: 'var(--green)', fontWeight: 700, fontSize: 13 }}>
+        {Math.round(row.rd)}%
+      </span>
+      <span>
+        <span className="kicker">{t('I numeri di Martina')}</span>
+        <h3>{t('{p}% di differenziata a {m} {y}', { p: row.rd.toLocaleString(getLang() === 'en' ? 'en-GB' : 'it-IT', { maximumFractionDigits: 1 }), m: month, y: year })}</h3>
+        <p>{t('Mese per mese, confronto con la Puglia e dati ufficiali della Regione.')}</p>
+      </span>
+    </button>
   );
 }
