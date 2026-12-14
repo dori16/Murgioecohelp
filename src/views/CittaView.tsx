@@ -7,6 +7,7 @@ import {
   type AmbienteItem, type StatsData
 } from '../lib/citta.ts';
 import { getLang, loc, locale, t } from '../lib/i18n.ts';
+import { askCompassPermission, pickTarget, useCompass, useWatchPosition } from '../lib/pointing.ts';
 
 export type CittaSection = 'guida' | 'ambiente' | 'numeri';
 
@@ -94,42 +95,33 @@ function Guida() {
 
   return (
     <>
-      <div className="glass card">
-        <h2 style={{ display: 'flex', gap: 8, alignItems: 'center' }}><Icon name="sparkle" /> {t('Cos’è questo monumento?')}</h2>
-        {photoOn === false ? (
-          <p className="small muted">{t('Il riconoscimento da foto non è attivo in questo momento. Scegli dall’elenco o usa la tua posizione per vedere cosa c’è vicino.')}</p>
-        ) : (
-          <>
-            <p className="small muted">{t('Fotografa una chiesa, un palazzo o una porta del centro: ti diciamo cos’è e la sua storia.')}</p>
-            <input ref={fileRef} type="file" accept="image/*" capture="environment" hidden onChange={(e) => void onPhoto(e.target.files?.[0])} />
-            <div className="btn-row">
-              <button className="btn" disabled={busy || photoOn === null} onClick={() => fileRef.current?.click()}>
-                <Icon name="sparkle" size={18} /> {busy ? t('Riconosco…') : t('Scatta o scegli una foto')}
-              </button>
-              <button className="btn plain" disabled={locating} onClick={locate}>
-                <Icon name="locate" size={18} /> {locating ? t('Cerco…') : t('Vicino a me')}
-              </button>
-            </div>
-            {guess && (
-              <div className="note" style={{ marginTop: 12 }}>
-                <Icon name="info" />
-                <span>
-                  {guess.m
-                    ? <>{guess.confidence === 'bassa' ? t('Forse è') : t('Sembra')} <button className="linklike" onClick={() => setOpen(guess.m)}>{loc(guess.m.name)}</button>. {guess.reason}</>
-                    : <>{t('Non l’ho riconosciuto tra i luoghi della guida.')} {guess.reason}</>}
-                </span>
-              </div>
-            )}
-            <p className="small muted" style={{ margin: '10px 0 0' }}>
-              {t('La foto viene ridotta, inviata al nostro server e analizzata da un servizio di intelligenza artificiale (Anthropic). Non la conserviamo.')}
-            </p>
-          </>
-        )}
-        {photoOn === false && (
-          <button className="btn plain sm" disabled={locating} onClick={locate}><Icon name="locate" size={16} /> {locating ? t('Cerco…') : t('Vicino a me')}</button>
-        )}
-      </div>
+      <Pointer onOpen={setOpen} />
 
+      {photoOn && (
+        <div className="glass card">
+          <h2 style={{ display: 'flex', gap: 8, alignItems: 'center' }}><Icon name="sparkle" /> {t('Riconosci da una foto')}</h2>
+          <p className="small muted">{t('Serve internet: la foto viene ridotta, inviata al nostro server e analizzata da un servizio di intelligenza artificiale (Anthropic). Non la conserviamo.')}</p>
+          <input ref={fileRef} type="file" accept="image/*" capture="environment" hidden onChange={(e) => void onPhoto(e.target.files?.[0])} />
+          <button className="btn plain" disabled={busy} onClick={() => fileRef.current?.click()}>
+            <Icon name="sparkle" size={18} /> {busy ? t('Riconosco…') : t('Scatta o scegli una foto')}
+          </button>
+          {guess && (
+            <div className="note" style={{ marginTop: 12 }}>
+              <Icon name="info" />
+              <span>
+                {guess.m
+                  ? <>{guess.confidence === 'bassa' ? t('Forse è') : t('Sembra')} <button className="linklike" onClick={() => setOpen(guess.m)}>{loc(guess.m.name)}</button>. {guess.reason}</>
+                  : <>{t('Non l’ho riconosciuto tra i luoghi della guida.')} {guess.reason}</>}
+              </span>
+            </div>
+          )}
+        </div>
+      )}
+
+      <div className="row-head">
+        <div className="section-label" style={{ margin: 0 }}>{t('Tutti i luoghi')}</div>
+        <button className="btn plain sm" disabled={locating} onClick={locate}><Icon name="locate" size={16} /> {locating ? t('Cerco…') : t('Ordina per distanza')}</button>
+      </div>
       <div className="glass list">
         {list.map(({ m, d }) => (
           <button key={m.id} className="row" onClick={() => setOpen(m)}>
@@ -146,6 +138,78 @@ function Guida() {
 
       {open && <MonumentSheet m={open} onClose={() => setOpen(null)} />}
     </>
+  );
+}
+
+const fmtDist = (m: number) => (m < 1000 ? `${Math.round(m / 5) * 5} m` : `${(m / 1000).toLocaleString(locale(), { maximumFractionDigits: 1 })} km`);
+const CENTRO = { lat: 40.7055, lon: 17.3366 };
+
+/** "Cosa sto guardando?": GPS + bussola, funziona senza connessione. */
+function Pointer({ onOpen }: { onOpen: (m: Monument) => void }) {
+  const [on, setOn] = useState(false);
+  const { pos, error } = useWatchPosition(on);
+  const { heading, status } = useCompass(on);
+  const pick = pos ? pickTarget(pos, status === 'on' ? heading : null) : null;
+  const far = pos ? distanceKm(pos, CENTRO) > 3 : false;
+  const target = pick?.target ?? null;
+
+  async function start() {
+    await askCompassPermission(); // su iPhone va chiesto dentro il tocco; senza bussola si usa la sola posizione
+    setOn(true);
+  }
+
+  let body: React.ReactNode;
+  if (!on) {
+    body = (
+      <>
+        <p className="small muted">{t('Punta il telefono verso una chiesa, un palazzo o una porta del centro: ti diciamo cos’è e la sua storia. Usa GPS e bussola, funziona anche senza internet.')}</p>
+        <button className="btn" onClick={() => void start()}><Icon name="compass" size={18} /> {t('Inquadra un monumento')}</button>
+      </>
+    );
+  } else if (error) {
+    body = <p className="small muted">{error === 'denied' ? t('Per usare la guida serve il permesso alla posizione: attivalo dalle impostazioni del browser.') : t('Non riesco a leggere la posizione')}</p>;
+  } else if (!pos) {
+    body = <p className="small muted">{t('Cerco la tua posizione…')}</p>;
+  } else if (far) {
+    body = <p className="small muted">{t('Funziona nel centro di Martina Franca. Quando ci sei, punta il telefono verso un edificio. Intanto puoi sfogliare i luoghi qui sotto.')}</p>;
+  } else if (!pick!.nearby.length) {
+    body = <p className="small muted">{t('Nessun luogo della guida qui intorno. Avvicinati al centro storico o scegli dall’elenco.')}</p>;
+  } else {
+    const ahead = target && target.off != null ? Math.round(target.off) : null;
+    body = (
+      <>
+        {target ? (
+          <button className="pointer-hit" onClick={() => onOpen(target.m)}>
+            <span className="pointer-arrow" aria-hidden style={{ transform: `rotate(${ahead ?? 0}deg)` }}><Icon name="arrow" size={22} /></span>
+            <span className="grow">
+              <span className="small muted">{status === 'on' ? (target.dist <= 20 ? t('Sei davanti a') : t('Stai guardando')) : t('Il più vicino')}</span>
+              <span className="pointer-name">{loc(target.m.name)}</span>
+              <span className="small muted">{loc(KIND_LABEL[target.m.kind])} · {fmtDist(target.dist)}</span>
+            </span>
+            <Icon name="chevron" size={16} />
+          </button>
+        ) : (
+          <p className="small muted">{t('Ruota lentamente il telefono verso l’edificio che vuoi conoscere.')}</p>
+        )}
+        {status === 'none' && <p className="small muted" style={{ margin: '8px 0 0' }}>{t('Questo telefono non ci dà la bussola: ti mostriamo il luogo più vicino.')}</p>}
+        {pos.acc > 40 && <p className="small muted" style={{ margin: '8px 0 0' }}>{t('Il GPS è poco preciso qui (±{m} m): il risultato potrebbe sbagliare edificio.', { m: Math.round(pos.acc) })}</p>}
+        <div className="chips wrap" style={{ marginTop: 10 }}>
+          {pick!.nearby.filter((x) => x.m !== target?.m).slice(0, 4).map((x) => (
+            <button key={x.m.id} className="chip" onClick={() => onOpen(x.m)}>{loc(x.m.name)} · {fmtDist(x.dist)}</button>
+          ))}
+        </div>
+      </>
+    );
+  }
+
+  return (
+    <div className="glass card">
+      <div className="row-head">
+        <h2 style={{ display: 'flex', gap: 8, alignItems: 'center', margin: 0 }}><Icon name="compass" /> {t('Cosa sto guardando?')}</h2>
+        {on && <button className="btn plain sm" onClick={() => setOn(false)}>{t('Ferma')}</button>}
+      </div>
+      <div style={{ marginTop: 8 }}>{body}</div>
+    </div>
   );
 }
 

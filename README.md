@@ -105,15 +105,12 @@ Variabili utili:
 
 Tab **Città** (`/?tab=citta&sezione=guida|ambiente|numeri`).
 
-- **Guida**: 18 luoghi del centro e dei dintorni (testi in IT/EN scritti per l'app, coordinate OpenStreetMap), ordinabili per distanza con “Vicino a me”.
-  Il pulsante **Cos'è questo monumento?** riconosce chiese e monumenti da una foto con Claude (modello `claude-opus-5-5`, effort basso, fallback lato server attivi).
-  Serve una credenziale sul server di notifiche:
-  ```bash
-  ant auth login   # oppure esporta ANTHROPIC_API_KEY prima di npm run server
-  ```
-  Senza credenziale la guida funziona lo stesso e il pulsante mostra “non attivo”.
-  La foto viene ridotta a 1280 px nel browser (i dati EXIF spariscono), inviata a `/api/citta/riconosci`, analizzata e **non salvata**.
-  Limiti: 12 foto/ora per IP, 300 al giorno. Ogni riconoscimento costa pochi decimi di centesimo.
+- **Guida**: 18 luoghi del centro e dei dintorni (testi in IT/EN scritti per l'app, coordinate OpenStreetMap).
+  **Cosa sto guardando?** riconosce l'edificio verso cui punti il telefono con GPS + bussola (`src/lib/pointing.ts`):
+  niente internet, niente AI, nessun dato inviato. Senza bussola mostra il luogo più vicino.
+  Opzionale: se sul server c'è una credenziale Anthropic (`ant auth login` oppure `ANTHROPIC_API_KEY`), compare anche
+  **Riconosci da una foto** (Claude, `claude-opus-5-5`): la foto è ridotta a 1280 px senza EXIF, non viene salvata,
+  limiti 12 foto/ora per IP e 300 al giorno. Senza credenziale la sezione semplicemente non compare.
 - **Ambiente**: eventi e notizie del Comune con argomento “Gestione dell'ambiente”, letti dall'API open data OpenCity del sito comunale (cache 3 ore).
 - **Numeri**: raccolta differenziata mese per mese dall'Osservatorio Regionale Rifiuti della Regione Puglia (ORP, codice ISTAT 073013), confronto con la media pugliese, tabella per anno (cache 12 ore; se l'ORP non risponde si usa `src/data/stats-snapshot.json`).
 

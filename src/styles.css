@@ -1793,3 +1793,18 @@ select.input {
   color: var(--label);
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
 }
+
+/* Città · "Cosa sto guardando?" */
+.row-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 4px; }
+.glass.card .row-head { margin: 0; }
+.pointer-hit {
+  display: flex; align-items: center; gap: 12px; width: 100%; text-align: left;
+  padding: 12px; border-radius: var(--radius-sm); background: var(--fill); color: var(--label);
+}
+.pointer-hit .grow { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pointer-name { font-family: var(--font-display); font-size: 20px; font-weight: 700; line-height: 1.2; }
+.pointer-arrow {
+  flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--blue); color: #fff; transition: transform 0.25s ease-out;
+}
+@media (prefers-reduced-motion: reduce) { .pointer-arrow { transition: none; } }
