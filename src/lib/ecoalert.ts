@@ -310,7 +310,7 @@ const fmtCache = new Map<string, Intl.DateTimeFormat>();
 const fmt = (kind: 'day' | 'time' | 'full') => {
   const key = kind + getLang();
   if (!fmtCache.has(key)) {
-    const loc = getLang() === 'en' ? 'en-GB' : 'it-IT';
+    const loc = getLang() === 'en' ? 'en-GB' : getLang() === 'de' ? 'de-DE' : 'it-IT';
     const o: Intl.DateTimeFormatOptions =
       kind === 'day' ? { weekday: 'long', day: 'numeric', month: 'long' }
       : kind === 'time' ? { hour: '2-digit', minute: '2-digit' }
@@ -337,6 +337,7 @@ export function formatSpan(startsAt: string, endsAt: string): string {
   const s = new Date(startsAt);
   const e = new Date(endsAt);
   if (romeDate(s) === romeDate(e)) return `${formatDay(startsAt)}, ${formatTime(startsAt)}–${formatTime(endsAt)}`;
+  if (getLang() === 'de') return `vom ${formatDay(startsAt)}, ${formatTime(startsAt)} Uhr, bis ${formatDay(endsAt)}, ${formatTime(endsAt)} Uhr`;
   return getLang() === 'en'
     ? `from ${formatDay(startsAt)} ${formatTime(startsAt)} to ${formatDay(endsAt)} ${formatTime(endsAt)}`
     : `dal ${formatDay(startsAt)} ore ${formatTime(startsAt)} al ${formatDay(endsAt)} ore ${formatTime(endsAt)}`;

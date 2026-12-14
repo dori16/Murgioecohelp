@@ -11,12 +11,16 @@ export const MONTHS_IT = [
 const DAYS_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const DAYS_SHORT_EN = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 const MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const DAYS_DE = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
+const DAYS_SHORT_DE = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
+const MONTHS_DE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
+const pickL = <T,>(it: T, en: T, de: T): T => (getLang() === 'en' ? en : getLang() === 'de' ? de : it);
 
 /** Nome del giorno (0 = domenica) nella lingua dell'interfaccia. */
-export const dayName = (i: number) => (getLang() === 'en' ? DAYS_EN : DAYS_IT)[i];
+export const dayName = (i: number) => pickL(DAYS_IT, DAYS_EN, DAYS_DE)[i];
 /** Abbreviazioni da lunedì a domenica. */
-export const daysShort = () => (getLang() === 'en' ? DAYS_SHORT_EN : DAYS_SHORT);
-export const monthName = (i: number) => (getLang() === 'en' ? MONTHS_EN : MONTHS_IT)[i];
+export const daysShort = () => pickL(DAYS_SHORT, DAYS_SHORT_EN, DAYS_SHORT_DE);
+export const monthName = (i: number) => pickL(MONTHS_IT, MONTHS_EN, MONTHS_DE)[i];
 /** Nome di una frazione nella lingua dell'interfaccia. */
 export const fractionName = (f: string) => t(f);
 
@@ -89,9 +93,8 @@ export function tonight(zone: Zone, now = new Date()): Pickup {
 }
 
 export function formatDay(d: Date): string {
-  return getLang() === 'en'
-    ? `${DAYS_EN[d.getDay()]} ${d.getDate()} ${MONTHS_EN[d.getMonth()]}`
-    : `${DAYS_IT[d.getDay()]} ${d.getDate()} ${MONTHS_IT[d.getMonth()]}`;
+  if (getLang() === 'de') return `${DAYS_DE[d.getDay()]}, ${d.getDate()}. ${MONTHS_DE[d.getMonth()]}`;
+  return `${dayName(d.getDay())} ${d.getDate()} ${monthName(d.getMonth())}`;
 }
 
 export function relativeDayLabel(d: Date, now = new Date()): string {

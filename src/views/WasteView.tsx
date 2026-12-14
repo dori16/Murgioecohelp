@@ -23,7 +23,7 @@ export function WasteView({ go }: { go: (t: Tab) => void }) {
       <div>
         <h1 className="page-title">{t('Dove lo butto?')}</h1>
         <p className="page-sub">{t('Rifiutologo ufficiale ARO Taranto 2 · GIAL Ambiente')}</p>
-        {getLang() === 'en' && <p className="small muted" style={{ margin: '6px 0 0' }}>{t('Il rifiutologo ufficiale è in italiano: cerca il nome italiano dell’oggetto (es. “bottiglia”, “pile”, “cartone”).')}</p>}
+        {getLang() !== 'it' && <p className="small muted" style={{ margin: '6px 0 0' }}>{t('Il rifiutologo ufficiale è in italiano: cerca il nome italiano dell’oggetto (es. “bottiglia”, “pile”, “cartone”).')}</p>}
       </div>
 
       <label className="search glass" style={{ height: 52, borderRadius: 16, background: 'var(--glass-strong)' }}>

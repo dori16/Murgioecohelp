@@ -161,7 +161,7 @@ export function createCitta(opts: { dataDir: string; fetchImpl?: typeof fetch; a
     return true;
   }
 
-  async function recognize(image: string, mediaType: 'image/jpeg' | 'image/png' | 'image/webp', lang: 'it' | 'en') {
+  async function recognize(image: string, mediaType: 'image/jpeg' | 'image/png' | 'image/webp', lang: 'it' | 'en' | 'de') {
     const msg = await client!.beta.messages.parse({
       model: 'claude-opus-5-5',
       max_tokens: 2000,
@@ -174,7 +174,7 @@ export function createCitta(opts: { dataDir: string; fetchImpl?: typeof fetch; a
           role: 'user',
           content: [
             { type: 'image', source: { type: 'base64', media_type: mediaType, data: image } },
-            { type: 'text', text: `Quale luogo del catalogo è questo? Lingua per reason: ${lang === 'en' ? 'inglese' : 'italiano'}.` }
+            { type: 'text', text: `Quale luogo del catalogo è questo? Lingua per reason: ${lang === 'en' ? 'inglese' : lang === 'de' ? 'tedesco' : 'italiano'}.` }
           ]
         }
       ]
@@ -212,7 +212,7 @@ export function createCitta(opts: { dataDir: string; fetchImpl?: typeof fetch; a
       const m = /^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/=]+)$/.exec(b.image ?? '');
       if (!m) return json(res, 400, { error: 'immagine non valida' }), true;
       try {
-        const r = await recognize(m[2], m[1] as 'image/jpeg', b.lang === 'en' ? 'en' : 'it');
+        const r = await recognize(m[2], m[1] as 'image/jpeg', b.lang === 'en' || b.lang === 'de' ? b.lang : 'it');
         return json(res, 200, r), true;
       } catch (err) {
         if (err instanceof Anthropic.RateLimitError) return json(res, 429, { error: 'servizio occupato, riprova tra poco' }), true;

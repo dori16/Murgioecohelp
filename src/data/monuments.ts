@@ -4,7 +4,8 @@
  * (Martina Franca, Basilica di San Martino) e dalle schede del Comune.
  * `look` descrive ciò che si vede in una foto: serve al riconoscimento da immagine.
  */
-export type L10n = { it: string; en: string };
+export type L10n = { it: string; en: string; de?: string };
+import { MONUMENTS_DE } from './monuments-de.ts';
 
 export interface Monument {
   id: string;
@@ -244,3 +245,14 @@ export const MONUMENTS: Monument[] = [
 ];
 
 export const MONUMENT_BY_ID = new Map(MONUMENTS.map((m) => [m.id, m]));
+
+// testi tedeschi (file a parte per non appesantire questo)
+for (const m of MONUMENTS) {
+  const de = MONUMENTS_DE[m.id];
+  if (!de) continue;
+  m.name.de = de.name;
+  m.text.de = de.text;
+  if (m.era && de.era) m.era.de = de.era;
+}
+const KIND_DE: Record<Monument['kind'], string> = { chiesa: 'Kirche', palazzo: 'Palast', porta: 'Stadttor', torre: 'Turm', piazza: 'Platz', natura: 'Natur' };
+for (const k of Object.keys(KIND_DE) as Monument['kind'][]) KIND_LABEL[k].de = KIND_DE[k];

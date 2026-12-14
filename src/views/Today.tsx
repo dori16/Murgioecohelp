@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { CONTACTS, ZONE_BY_ID, DEFAULT_ZONE_ID, RIFIUTOLOGO, WASTE_GUIDE, whatsappLink } from '../data/index.ts';
 import { usePrefs } from '../lib/prefs.ts';
 import {
-  dayName, formatDay, fractionsOn, joinFractions, monthName, relativeDayLabel, startOfDay, tonight, upcomingPickups
+  dayName, daysShort, formatDay, fractionsOn, joinFractions, monthName, relativeDayLabel, startOfDay, tonight, upcomingPickups
 } from '../lib/schedule.ts';
 import { Icon } from '../components/Icon.tsx';
 import { Bin, Tile } from '../components/ui.tsx';
@@ -10,7 +10,7 @@ import { ReminderCard } from '../components/ReminderCard.tsx';
 import { UpcomingBanCard } from './EcoAlertView.tsx';
 import { InstallCard } from '../components/InstallCard.tsx';
 import type { Tab } from '../App.tsx';
-import { getLang, lower, t } from '../lib/i18n.ts';
+import { locale, lower, nounCase, t } from '../lib/i18n.ts';
 import { latest, useStats } from '../lib/citta.ts';
 
 function relativeLong(d: Date, now: Date): string {
@@ -46,10 +46,10 @@ export function Today({ go, pickStreet }: { go: (t: Tab, query?: string) => void
           </button>
           <div>
             <div className="eyebrow">
-              {dayName(now.getDay())} {now.getDate()} {lower(monthName(now.getMonth()))} · {when}
+              {lower(formatDay(now)).replace(/^./, (c) => c.toUpperCase())} · {when}
             </div>
             <h1 className="headline">
-              {t0.fractions.length ? t('Esponi {f}', { f: joinFractions(t0.fractions).toLowerCase() }) : night ? t('Stamattina niente ritiro') : t('Stasera niente mastelli')}
+              {t0.fractions.length ? t('Esponi {f}', { f: nounCase(joinFractions(t0.fractions)) }) : night ? t('Stamattina niente ritiro') : t('Stasera niente mastelli')}
             </h1>
           </div>
           {t0.fractions.length > 0 ? (
@@ -88,7 +88,7 @@ export function Today({ go, pickStreet }: { go: (t: Tab, query?: string) => void
             {afterTonight.slice(0, 4).map((p) => (
               <button key={p.date.toISOString()} className="row" onClick={() => go('calendario')}>
                 <span className="date-badge">
-                  <small>{dayName(p.date.getDay()).slice(0, 3)}</small>
+                  <small>{daysShort()[(p.date.getDay() + 6) % 7]}</small>
                   <b>{p.date.getDate()}</b>
                 </span>
                 <span className="grow">
@@ -177,7 +177,7 @@ function StatsPromo({ onOpen }: { onOpen: () => void }) {
       </span>
       <span>
         <span className="kicker">{t('I numeri di Martina')}</span>
-        <h3>{t('{p}% di differenziata a {m} {y}', { p: row.rd.toLocaleString(getLang() === 'en' ? 'en-GB' : 'it-IT', { maximumFractionDigits: 1 }), m: month, y: year })}</h3>
+        <h3>{t('{p}% di differenziata a {m} {y}', { p: row.rd.toLocaleString(locale(), { maximumFractionDigits: 1 }), m: month, y: year })}</h3>
         <p>{t('Mese per mese, confronto con la Puglia e dati ufficiali della Regione.')}</p>
       </span>
     </button>

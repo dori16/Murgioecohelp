@@ -118,7 +118,7 @@ export function App() {
             <span>{tr('Corpo Ambientale Nazionale · Martina Franca')}</span>
           </div>
           <div className="spacer" />
-          <div className="lang-switch no-print" role="group" aria-label="Lingua / Language">
+          <div className="lang-switch no-print" role="group" aria-label="Lingua / Language / Sprache">
             {LANGS.map((l) => (
               <button key={l.id} aria-pressed={lang === l.id} title={l.label} onClick={() => setLang(l.id)}>{l.flag}</button>
             ))}

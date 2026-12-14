@@ -264,7 +264,7 @@ function Ambiente() {
 
       <div className="glass card">
         <h2>{t('Notizie dal Comune')}</h2>
-        {getLang() === 'en' && <p className="small muted">{t('Le notizie sono pubblicate dal Comune in italiano.')}</p>}
+        {getLang() !== 'it' && <p className="small muted">{t('Le notizie sono pubblicate dal Comune in italiano.')}</p>}
         {rest.length ? (
           <div className="list flush">{rest.slice(0, 20).map((i) => <AmbienteRow key={i.id} i={i} />)}</div>
         ) : (

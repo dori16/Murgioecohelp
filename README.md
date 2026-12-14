@@ -118,8 +118,8 @@ Le risposte esterne sono in cache in `server/data/citta-cache.json` (non va nel 
 
 ## Lingua
 
-Interruttore **IT / EN** in alto. La scelta resta salvata sul dispositivo; alla prima apertura vale la lingua del browser.
-Le frasi italiane sono le chiavi (`t('…')` in `src/lib/i18n.ts`), le traduzioni sono in `src/lib/i18n-en.ts`: una frase senza traduzione resta in italiano.
+Interruttore **IT / EN / DE** in alto. La scelta resta salvata sul dispositivo; alla prima apertura vale la lingua del browser.
+Le frasi italiane sono le chiavi (`t('…')` in `src/lib/i18n.ts`), le traduzioni sono in `src/lib/i18n-en.ts` e `src/lib/i18n-de.ts` (tedesco con il «Sie»; testi dei monumenti in `src/data/monuments-de.ts`): una frase senza traduzione resta in italiano.
 Restano in italiano: il rifiutologo (nomi degli oggetti), le notizie del Comune, i testi delle notifiche push e il pannello operatori.
 
 ## Dati
