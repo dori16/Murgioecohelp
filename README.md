@@ -108,7 +108,7 @@ Tab **Città** (`/?tab=citta&sezione=guida|ambiente|numeri`).
 - **Guida**: 18 luoghi del centro e dei dintorni (testi in IT/EN scritti per l'app, coordinate OpenStreetMap).
   **Cosa sto guardando?** riconosce l'edificio verso cui punti il telefono con GPS + bussola (`src/lib/pointing.ts`):
   niente internet, niente AI, nessun dato inviato. Senza bussola mostra il luogo più vicino.
-  Opzionale: se sul server c'è una credenziale Anthropic (`ant auth login` oppure `ANTHROPIC_API_KEY`), compare anche
+  Opzionale: se il server parte con la variabile `ANTHROPIC_API_KEY`, compare anche
   **Riconosci da una foto** (Claude, `claude-opus-5-5`): la foto è ridotta a 1280 px senza EXIF, non viene salvata,
   limiti 12 foto/ora per IP e 300 al giorno. Senza credenziale la sezione semplicemente non compare.
 - **Ambiente**: eventi e notizie del Comune con argomento “Gestione dell'ambiente”, letti dall'API open data OpenCity del sito comunale (cache 3 ore).
