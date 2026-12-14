@@ -24,6 +24,25 @@ Produzione, un solo processo che serve app + API push:
 npm run build && npm start   # http://localhost:4350
 ```
 
+### Sul Mac, sempre acceso
+
+```bash
+./scripts/installa-mac.sh          # prima installazione, e dopo ogni modifica per aggiornare
+./scripts/installa-mac.sh log      # log in tempo reale
+./scripts/installa-mac.sh stop     # ferma e rimuove il servizio (i dati restano)
+```
+
+Il servizio (launchd, `it.murgio.server`) parte al login e si riavvia da solo. Gira da una copia in `~/Services/murgio`
+perché macOS non lascia leggere la Scrivania ai servizi in background; i dati (chiavi delle notifiche, iscritti, operatori)
+stanno in `~/Services/murgio-data`, insieme a `server.env` con `VAPID_SUBJECT` e l'eventuale `ANTHROPIC_API_KEY`.
+Per gestire gli operatori del servizio: `MURGIO_DATA_DIR=~/Services/murgio-data npm run ecoalert:user`.
+
+Indirizzo pubblico https con Tailscale Funnel (gratis, indirizzo fisso `https://<mac>.<tailnet>.ts.net`):
+
+```bash
+tailscale funnel --bg 4350
+```
+
 ## Notifiche
 
 Il promemoria parte la sera prima di un ritiro, all’orario scelto (default 19:30), solo se domattina c’è qualcosa da esporre. Tre canali, usati in automatico:

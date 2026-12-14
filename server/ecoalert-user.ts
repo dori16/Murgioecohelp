@@ -11,7 +11,8 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
-const FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), 'data', 'ecoalert-users.json');
+const DATA = process.env.MURGIO_DATA_DIR ? path.resolve(process.env.MURGIO_DATA_DIR) : path.join(path.dirname(fileURLToPath(import.meta.url)), 'data');
+const FILE = path.join(DATA, 'ecoalert-users.json');
 const ROLES = ['admin', 'editor', 'reviewer', 'viewer'];
 type Op = { name: string; role: string; tokenHash: string; createdAt: string };
 
