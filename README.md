@@ -124,4 +124,5 @@ Restano in italiano: il rifiutologo (nomi degli oggetti), le notizie del Comune,
 
 ## Dati
 
-`src/data/*.json` sono estratti dal sito originale (zone e vie, date agro, rifiutologo, quiz, livelli). La logica dei ritiri è in `src/lib/schedule.ts`, condivisa tra app, service worker e server.
+`src/data/*.json` sono estratti dal sito originale (zone e vie, date agro, rifiutologo, quiz, livelli).
+I giorni di ritiro delle 7 zone urbane e le date agro 2026 sono stati ricontrollati il 14/12/2026 sui calendari GIAL di marzo 2026 (un PDF per zona, link in `ZONE_PDF` in `src/data/index.ts`). Le date agro 2027 proseguono la cadenza di 14 giorni: GIAL non ha ancora pubblicato il calendario 2027. La logica dei ritiri è in `src/lib/schedule.ts`, condivisa tra app, service worker e server.

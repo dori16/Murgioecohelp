@@ -121,7 +121,7 @@ export const LINKS = {
   canSite: 'https://corpoambientalenazionale.it/',
   riuso: 'https://riuso.arotaranto2.it',
   gial: 'https://gialambiente.it/comune-di-martina-franca/',
-  gialCalendarPdf: 'https://gialambiente.it/wp-content/uploads/2025/11/Martina-Franca-Calendario-Utenze-Domestiche.pdf',
+  gialCalendarPdf: 'https://gialambiente.it/comune-di-martina-franca/',
   gialAgroMapPdf: 'https://gialambiente.it/wp-content/uploads/2025/12/mappa-martina-franca-agro.pdf',
   comune: 'https://www.comune.martinafranca.ta.it/Servizi/Servizio-di-Igiene-Urbana',
   ccrMaps: 'https://www.google.com/maps/search/?api=1&query=CCR+Ortolini+Strada+Padre+Bonaventura+Martina+Franca',
@@ -131,3 +131,18 @@ export const LINKS = {
 export function whatsappLink(text: string): string {
   return `https://wa.me/${CONTACTS.canWhatsapp}?text=${encodeURIComponent(text)}`;
 }
+
+/** Calendario ufficiale GIAL di ogni zona (marzo 2026, validi dal 2026). */
+const G = 'https://gialambiente.it/wp-content/uploads/2026/03/';
+export const ZONE_PDF: Record<string, string> = {
+  u_centro: G + 'Utz-Dom-Centro-Storico-Extramurale.pdf',
+  u_carmine: G + 'Utz-Dom-Carmine-Palombelle.pdf',
+  u_stazione: G + 'Utz-Dom-Stazione-SanPaolo.pdf',
+  u_mercato: G + 'Utz-Dom-Mercato.pdf',
+  u_montetullio: G + 'Utz-Dom-Montetullio-Sanita.pdf',
+  u_paolotti: G + 'Utz-Dom-Paolotti-Ospedale.pdf',
+  u_fabbricarossa: G + 'Utz-Dom-Fabbrica_Rossa.pdf',
+  a_agro1: G + 'calendari-agro1-1.pdf',
+  a_agro2: G + 'calendari-agro2-1.pdf',
+  a_agro3: G + 'calendari-agro3-1.pdf'
+};

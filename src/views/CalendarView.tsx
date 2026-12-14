@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { COLLECTED_FRACTIONS, DEFAULT_ZONE_ID, FRACTION_META, LINKS, ZONE_BY_ID } from '../data/index.ts';
+import { COLLECTED_FRACTIONS, DEFAULT_ZONE_ID, FRACTION_META, LINKS, ZONE_BY_ID, ZONE_PDF } from '../data/index.ts';
 import { usePrefs } from '../lib/prefs.ts';
 import {
   addDays, buildIcs, daysShort, formatDay, fractionName, fractionsOn, isAgro, monthName, sameDay, startOfDay, upcomingPickups
@@ -186,7 +186,7 @@ export function CalendarView({ pickStreet }: { pickStreet: () => void }) {
       <div className="section-label">{t('Documenti ufficiali GIAL / ARO TA2')}</div>
       <div className="glass list no-print">
         {[
-          { href: LINKS.gialCalendarPdf, t: 'Calendario utenze domestiche', d: 'PDF · GIAL Ambiente' },
+          { href: ZONE_PDF[zone.id] ?? LINKS.gialCalendarPdf, t: 'Calendario utenze domestiche', d: `${zone.name} · PDF GIAL` },
           { href: LINKS.gialAgroMapPdf, t: 'Mappa zone dell’agro', d: 'PDF · GIAL Ambiente' },
           { href: LINKS.gial, t: 'GIAL Ambiente — Martina Franca', d: 'gialambiente.it' },
           { href: LINKS.comune, t: 'Servizio di igiene urbana', d: 'Comune di Martina Franca' }

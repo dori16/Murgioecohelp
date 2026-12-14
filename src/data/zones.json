@@ -10,21 +10,21 @@
 "Nessun ritiro previsto"
 ],
 "1": [
-"Organico"
+"Organico",
+"Vetro"
 ],
 "2": [
 "Non Riciclabile"
 ],
 "3": [
 "Organico",
-"Carta e Cartone"
-],
-"4": [
 "Plastica e Metalli"
 ],
+"4": [
+"Carta e Cartone"
+],
 "5": [
-"Organico",
-"Vetro"
+"Organico"
 ],
 "6": [
 "Plastica e Metalli"
@@ -111,25 +111,25 @@
 "Nessun ritiro previsto"
 ],
 "1": [
+"Nessun ritiro previsto"
+],
+"2": [
 "Organico",
 "Carta e Cartone"
 ],
-"2": [
+"3": [
 "Plastica e Metalli"
 ],
-"3": [
+"4": [
 "Organico",
 "Non Riciclabile"
 ],
-"4": [
+"5": [
 "Vetro"
 ],
-"5": [
+"6": [
 "Organico",
 "Plastica e Metalli"
-],
-"6": [
-"Nessun ritiro previsto"
 ]
 },
 "streets": [
@@ -267,18 +267,18 @@
 "Organico"
 ],
 "3": [
-"Vetro",
-"Plastica e Metalli"
+"Vetro"
 ],
 "4": [
-"Organico"
+"Organico",
+"Plastica e Metalli"
 ],
 "5": [
-"Non Riciclabile",
-"Carta e Cartone"
+"Non Riciclabile"
 ],
 "6": [
-"Organico"
+"Organico",
+"Carta e Cartone"
 ]
 },
 "streets": [
@@ -360,11 +360,11 @@
 "Organico"
 ],
 "4": [
-"Carta e Cartone",
-"Plastica e Metalli"
+"Carta e Cartone"
 ],
 "5": [
-"Organico"
+"Organico",
+"Plastica e Metalli"
 ],
 "6": [
 "Non Riciclabile"
@@ -406,20 +406,21 @@
 "Nessun ritiro previsto"
 ],
 "1": [
-"Organico"
+"Organico",
+"Non Riciclabile"
 ],
 "2": [
-"Organico",
 "Vetro"
 ],
 "3": [
-"Non Riciclabile"
-],
-"4": [
 "Organico",
 "Plastica e Metalli"
 ],
+"4": [
+"Nessun ritiro previsto"
+],
 "5": [
+"Organico",
 "Carta e Cartone"
 ],
 "6": [
