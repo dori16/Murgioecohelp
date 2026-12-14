@@ -4,3 +4,4 @@ dev-dist
 server/data
 .env
 .env.local
+.netlify

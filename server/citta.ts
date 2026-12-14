@@ -11,6 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type http from 'node:http';
+import { clientIp } from './client-ip.ts';
 import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod';
@@ -206,7 +207,7 @@ export function createCitta(opts: { dataDir: string; fetchImpl?: typeof fetch; a
     if (p === 'guida' && req.method === 'GET') return json(res, 200, { photo: !!client }), true;
     if (p === 'riconosci' && req.method === 'POST') {
       if (!client) return json(res, 503, { error: 'riconoscimento foto non attivo' }), true;
-      const ip = String(req.headers['x-forwarded-for'] ?? '').split(',')[0].trim() || req.socket.remoteAddress || '?';
+      const ip = clientIp(req);
       if (!allow(ip)) return json(res, 429, { error: 'troppe richieste, riprova più tardi' }), true;
       const b = await readJson<{ image?: string; lang?: string }>(req, MAX_IMAGE + 200);
       const m = /^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/=]+)$/.exec(b.image ?? '');

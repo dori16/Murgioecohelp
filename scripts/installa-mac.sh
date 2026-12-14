@@ -69,7 +69,12 @@ ENV
 </plist>
 PL
     launchctl bootout "gui/$UID/$LABEL" 2>/dev/null || true
-    launchctl bootstrap "gui/$UID" "$PLIST"
+    # macOS impiega un attimo a scaricare il servizio vecchio: riprova qualche volta
+    for i in 1 2 3 4 5; do
+      launchctl bootstrap "gui/$UID" "$PLIST" 2>/dev/null && break
+      sleep 1
+    done
+    launchctl print "gui/$UID/$LABEL" >/dev/null 2>&1 || { echo "Avvio del servizio non riuscito"; exit 1; }
     echo "Murgio attivo su http://localhost:4350 · log: $LOG"
     ;;
 esac

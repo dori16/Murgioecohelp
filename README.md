@@ -43,6 +43,17 @@ Indirizzo pubblico https con Tailscale Funnel (gratis, indirizzo fisso `https://
 tailscale funnel --bg 4350
 ```
 
+### Sito pubblico su Netlify
+
+L'app è su <https://murgio-martinafranca.netlify.app>: Netlify serve le pagine (si aprono anche a Mac spento) e inoltra
+tutto ciò che inizia con `/api/` al server sul Mac tramite Tailscale Funnel, aggiungendo un'intestazione segreta
+(`PROXY_SECRET` in `~/Services/murgio-data/server.env`) che permette al server di fidarsi dell'IP vero del visitatore.
+
+```bash
+./scripts/pubblica-netlify.sh          # build + pubblicazione (il netlify.toml col segreto si genera al volo, mai nel repo)
+./scripts/pubblica-netlify.sh prova    # anteprima su un indirizzo provvisorio
+```
+
 ## Notifiche
 
 Il promemoria parte la sera prima di un ritiro, all’orario scelto (default 19:30), solo se domattina c’è qualcosa da esporre. Tre canali, usati in automatico:

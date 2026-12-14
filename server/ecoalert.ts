@@ -12,6 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import type http from 'node:http';
+import { clientIp } from './client-ip.ts';
 import {
   ADVANCES, BASE_AREAS, CATEGORIES, DEFAULT_ADVANCES, DEFAULT_CATEGORIES,
   areaIndex, eventTouches, idempotencyKey, parseWhen, pushText, resolveArea, reviewBlockers, scheduledInstant, shouldNotify,
@@ -111,7 +112,7 @@ export function createEcoAlert(opts: { dataDir: string; send: SendPush; dryRun?:
 
   const failures = new Map<string, { n: number; until: number }>();
   function authenticate(req: http.IncomingMessage): Operator {
-    const ip = req.socket.remoteAddress ?? '?';
+    const ip = clientIp(req);
     const f = failures.get(ip);
     if (f && f.until > Date.now()) throw new HttpError(429, 'Troppi tentativi: riprova tra qualche minuto');
     const token = /^Bearer (.+)$/.exec(req.headers.authorization ?? '')?.[1];
@@ -469,7 +470,7 @@ export function createEcoAlert(opts: { dataDir: string; send: SendPush; dryRun?:
 
   const followHits = new Map<string, number[]>();
   function rateLimit(req: http.IncomingMessage, limit = 30) {
-    const ip = req.socket.remoteAddress ?? '?';
+    const ip = clientIp(req);
     const t = Date.now();
     const hits = (followHits.get(ip) ?? []).filter((x) => x > t - 60_000);
     hits.push(t);
