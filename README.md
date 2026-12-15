@@ -54,6 +54,15 @@ tutto ciò che inizia con `/api/` al server sul Mac tramite Tailscale Funnel, ag
 ./scripts/pubblica-netlify.sh prova    # anteprima su un indirizzo provvisorio
 ```
 
+### Mappa, mercato e "Parla con Murgio"
+
+- **Città → Mappa** (Leaflet + tasselli OpenStreetMap): eventi del Comune (`/api/citta/eventi`, dall'open data del sito
+  comunale, con coordinate), locali da OpenStreetMap (`/api/citta/luoghi`, Overpass, aggiornati ogni settimana; copia di
+  riserva in `src/data/luoghi-snapshot.json`) e area del mercato.
+- **Mercato del mercoledì** (`src/lib/mercato.ts`): avviso in Oggi il giorno prima e la mattina, scheda fissa in Sosta.
+  Vie e orari sono **da verificare** (`VERIFIED = false`): niente ordinanza pubblicata online. Spostamenti in `CHANGES`.
+- **Parla con Murgio** (`src/lib/murgio-chat.ts`): risposte offline senza AI, a parole chiave (IT/EN/DE) sui dati dell'app.
+
 ## Notifiche
 
 Il promemoria parte la sera prima di un ritiro, all’orario scelto (default 19:30), solo se domattina c’è qualcosa da esporre. Tre canali, usati in automatico:

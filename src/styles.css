@@ -1808,3 +1808,39 @@ select.input {
   background: var(--blue); color: #fff; transition: transform 0.25s ease-out;
 }
 @media (prefers-reduced-motion: reduce) { .pointer-arrow { transition: none; } }
+
+/* ---------------------------------------------------------------- mappa città */
+.map-wrap { position: relative; padding: 0; overflow: hidden; border-radius: 22px; }
+.map-box { height: min(58vh, 460px); width: 100%; background: var(--fill); }
+.map-locate { position: absolute; top: 10px; right: 10px; z-index: 500; background: var(--glass-strong); box-shadow: var(--glass-shadow); color: var(--blue); }
+.map-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; box-shadow: 0 0 0 2px var(--glass-strong); }
+.leaflet-container { font: inherit; }
+.leaflet-tooltip { border-radius: 10px; border: 0; padding: 4px 8px; font-size: 13px; font-weight: 500; box-shadow: 0 6px 18px -8px rgba(0, 0, 0, 0.4); }
+.leaflet-control-zoom.leaflet-bar { border: 0; border-radius: 12px; overflow: hidden; box-shadow: var(--glass-shadow); }
+.leaflet-control-zoom a { background: var(--glass-strong); color: var(--label); border-color: var(--glass-edge); }
+.leaflet-control-attribution { font-size: 10px; }
+@media (prefers-color-scheme: dark) {
+  .map-box .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.88) saturate(0.6); }
+  .leaflet-control-attribution { background: rgba(0, 0, 0, 0.55) !important; color: #bbb; }
+  .leaflet-control-attribution a { color: #9cf; }
+}
+
+/* ---------------------------------------------------------------- parla con Murgio */
+.murgio-fab {
+  position: fixed; right: 16px; bottom: calc(env(safe-area-inset-bottom) + 92px); z-index: 60;
+  width: 56px; height: 56px; border-radius: 50%; padding: 0; overflow: hidden;
+  border: 0.5px solid var(--glass-edge); box-shadow: 0 10px 28px -10px rgba(0, 0, 0, 0.5);
+}
+.murgio-fab img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (min-width: 900px) { .murgio-fab { bottom: 28px; right: 28px; } }
+.chat { display: flex; flex-direction: column; gap: 10px; }
+.chat-log { display: flex; flex-direction: column; gap: 8px; max-height: 52vh; overflow-y: auto; padding: 2px; }
+.bubble { max-width: 86%; padding: 9px 13px; border-radius: 18px; line-height: 1.42; white-space: pre-line; font-size: 15px; }
+.bubble.me { align-self: flex-end; background: var(--blue); color: #fff; border-bottom-right-radius: 6px; }
+.bubble.bot { align-self: flex-start; background: var(--fill); border-bottom-left-radius: 6px; }
+.bubble .acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.chat-form { display: flex; gap: 8px; }
+.chat-form input { flex: 1; height: 42px; border-radius: 999px; border: 0; padding: 0 16px; background: var(--fill); color: var(--label); font: inherit; }
+.chat { min-width: 0; }
+.chat > * { min-width: 0; max-width: 100%; }
+.chat .chips { overflow-x: auto; }

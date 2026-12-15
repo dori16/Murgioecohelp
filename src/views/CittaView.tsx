@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react';
 import { Icon } from '../components/Icon.tsx';
 import { Sheet, toast } from '../components/ui.tsx';
 import { MONUMENTS, MONUMENT_BY_ID, KIND_LABEL, type Monument } from '../data/monuments.ts';
@@ -9,7 +9,8 @@ import {
 import { getLang, loc, locale, t } from '../lib/i18n.ts';
 import { askCompassPermission, pickTarget, useCompass, useWatchPosition } from '../lib/pointing.ts';
 
-export type CittaSection = 'guida' | 'ambiente' | 'numeri';
+export type CittaSection = 'guida' | 'mappa' | 'ambiente' | 'numeri';
+const MappaSection = lazy(() => import('./MappaSection.tsx'));
 
 const MONTHS = () => Array.from({ length: 12 }, (_, i) => new Date(2026, i, 1).toLocaleDateString(locale(), { month: 'long' }));
 const MONTHS_SHORT = () => Array.from({ length: 12 }, (_, i) => new Date(2026, i, 1).toLocaleDateString(locale(), { month: 'narrow' }));
@@ -19,7 +20,10 @@ const day = (iso: string, opts: Intl.DateTimeFormatOptions = { day: 'numeric', m
   new Date(iso).toLocaleDateString(locale(), { timeZone: 'Europe/Rome', ...opts });
 
 export function CittaView({ initial }: { initial?: string | null }) {
-  const [sec, setSec] = useState<CittaSection>(initial === 'ambiente' || initial === 'numeri' ? initial : 'guida');
+  const params = new URLSearchParams(location.search);
+  const [sec, setSec] = useState<CittaSection>(
+    initial === 'ambiente' || initial === 'numeri' || initial === 'mappa' ? initial : initial === 'eventi' ? 'mappa' : 'guida'
+  );
   const pick = (s: CittaSection) => {
     setSec(s);
     history.replaceState(null, '', `/?tab=citta&sezione=${s}`);
@@ -28,14 +32,20 @@ export function CittaView({ initial }: { initial?: string | null }) {
     <div className="stack fade-in">
       <div>
         <h1 className="page-title">{t('Città')}</h1>
-        <p className="muted" style={{ margin: '4px 0 0' }}>{t('Cosa vedere a Martina Franca, gli appuntamenti per l’ambiente e i numeri della raccolta.')}</p>
+        <p className="muted" style={{ margin: '4px 0 0' }}>{t('Cosa vedere a Martina Franca, la mappa di eventi e locali, gli appuntamenti per l’ambiente e i numeri della raccolta.')}</p>
       </div>
       <div className="segmented" role="group" aria-label={t('Sezione')}>
         <button aria-pressed={sec === 'guida'} onClick={() => pick('guida')}>{t('Guida')}</button>
+        <button aria-pressed={sec === 'mappa'} onClick={() => pick('mappa')}>{t('Mappa')}</button>
         <button aria-pressed={sec === 'ambiente'} onClick={() => pick('ambiente')}>{t('Ambiente')}</button>
         <button aria-pressed={sec === 'numeri'} onClick={() => pick('numeri')}>{t('Numeri')}</button>
       </div>
       {sec === 'guida' && <Guida />}
+      {sec === 'mappa' && (
+        <Suspense fallback={<div className="glass card muted">{t('Carico la mappa…')}</div>}>
+          <MappaSection initial={params.get('livello') ?? (initial === 'eventi' ? 'eventi' : null)} />
+        </Suspense>
+      )}
       {sec === 'ambiente' && <Ambiente />}
       {sec === 'numeri' && <Numeri />}
     </div>

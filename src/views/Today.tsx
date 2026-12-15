@@ -9,6 +9,7 @@ import { Bin, Tile } from '../components/ui.tsx';
 import { ReminderCard } from '../components/ReminderCard.tsx';
 import { UpcomingBanCard } from './EcoAlertView.tsx';
 import { InstallCard } from '../components/InstallCard.tsx';
+import { MercatoCard } from '../components/MercatoCard.tsx';
 import type { Tab } from '../App.tsx';
 import { locale, lower, nounCase, t } from '../lib/i18n.ts';
 import { latest, useStats } from '../lib/citta.ts';
@@ -80,6 +81,7 @@ export function Today({ go, pickStreet }: { go: (t: Tab, query?: string) => void
       <div className="cols">
         <div className="stack">
           <UpcomingBanCard onOpen={() => go('sosta')} />
+          <MercatoCard compact onMap={() => go('citta', 'sezione=mappa&livello=mercato')} />
           <InstallCard />
           <ReminderCard />
 

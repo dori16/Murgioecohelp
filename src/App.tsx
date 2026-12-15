@@ -11,6 +11,7 @@ import { ContactsView } from './views/ContactsView.tsx';
 import { GamesView } from './views/GamesView.tsx';
 import { EcoAlertView } from './views/EcoAlertView.tsx';
 import { CittaView } from './views/CittaView.tsx';
+import { MurgioFab } from './components/MurgioChat.tsx';
 import { LANGS, setLang, t as tr, useLang } from './lib/i18n.ts';
 import { armLocalTimer } from './lib/notify.ts';
 import { getPrefs } from './lib/prefs.ts';
@@ -30,7 +31,7 @@ const TABS: { id: Tab; label: string; icon: IconName; mobile: boolean }[] = [
 ];
 
 const ALIASES: Record<string, Tab> = {
-  calendar: 'calendario', ask: 'rifiuti', rifiutologo: 'rifiuti', game: 'gioca', giochi: 'gioca', contacts: 'contatti', ecoalert: 'sosta', parcheggio: 'sosta', guida: 'citta', city: 'citta', ambiente: 'citta', statistiche: 'citta'
+  calendar: 'calendario', ask: 'rifiuti', rifiutologo: 'rifiuti', game: 'gioca', giochi: 'gioca', contacts: 'contatti', ecoalert: 'sosta', parcheggio: 'sosta', guida: 'citta', city: 'citta', ambiente: 'citta', statistiche: 'citta', mappa: 'citta', eventi: 'citta', mercato: 'sosta'
 };
 
 function tabFromUrl(): Tab {
@@ -43,9 +44,11 @@ export function App() {
   const lang = useLang();
   const [tab, setTab] = useState<Tab>(tabFromUrl);
   const [picking, setPicking] = useState(false);
+  const [nav, setNav] = useState(0);
 
   const go = useCallback((t: Tab, query?: string) => {
     setTab(t);
+    setNav((n) => n + 1);
     history.replaceState(null, '', t === 'oggi' ? '/' : `/?tab=${t}${query ? '&' + query : ''}`);
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
   }, []);
@@ -141,11 +144,11 @@ export function App() {
           </div>
         )}
 
-        <main key={lang}>
+        <main key={`${lang}-${nav}`}>
           {tab === 'oggi' && <Today go={go} pickStreet={() => setPicking(true)} />}
           {tab === 'calendario' && <CalendarView pickStreet={() => setPicking(true)} />}
           {tab === 'rifiuti' && <WasteView go={go} />}
-          {tab === 'sosta' && <EcoAlertView openId={new URLSearchParams(location.search).get('avviso')} />}
+          {tab === 'sosta' && <EcoAlertView openId={new URLSearchParams(location.search).get('avviso')} onMarketMap={() => go('citta', 'sezione=mappa&livello=mercato')} />}
           {tab === 'citta' && <CittaView initial={new URLSearchParams(location.search).get('sezione') ?? new URLSearchParams(location.search).get('tab')} />}
           {tab === 'riuso' && <ReuseView />}
           {tab === 'gioca' && <GamesView />}
@@ -166,6 +169,7 @@ export function App() {
         ))}
       </nav>
 
+      <MurgioFab go={go} />
       {picking && <StreetPicker onClose={closePicker} />}
     </>
   );

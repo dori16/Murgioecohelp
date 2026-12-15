@@ -17,7 +17,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod';
 import { z } from 'zod';
 import { MONUMENTS } from '../src/data/monuments.ts';
-import type { AmbienteItem, StatsData, StatsRow } from '../src/lib/citta.ts';
+import type { AmbienteItem, CityEvent, Place, PlaceKind, StatsData, StatsRow } from '../src/lib/citta.ts';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const ORP = 'https://pugliacon.regione.puglia.it/orp-public/';
@@ -28,6 +28,13 @@ const UA = 'MurgioEcoHelper/1.0 (app civica)';
 
 const STATS_TTL = 12 * 3600_000;
 const AMBIENTE_TTL = 3 * 3600_000;
+const EVENTI_TTL = 3 * 3600_000;
+const LUOGHI_TTL = 7 * 24 * 3600_000;
+const OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter'];
+const PLACE_KIND: Record<string, PlaceKind> = {
+  restaurant: 'mangiare', fast_food: 'mangiare', ice_cream: 'bere', cafe: 'bere', bar: 'bere', pub: 'bere', biergarten: 'bere',
+  cinema: 'svago', theatre: 'svago', nightclub: 'svago', arts_centre: 'svago'
+};
 
 const PHOTO_PER_IP_HOUR = 12;
 const PHOTO_PER_DAY = 300;
@@ -42,7 +49,7 @@ export function createCitta(opts: { dataDir: string; fetchImpl?: typeof fetch; a
 
   // ------------------------------------------------------------- cache su disco
   const cacheFile = path.join(opts.dataDir, 'citta-cache.json');
-  type Cache = { stats?: StatsData; ambiente?: { updatedAt: string; items: AmbienteItem[] } };
+  type Cache = { stats?: StatsData; ambiente?: { updatedAt: string; items: AmbienteItem[] }; eventi?: { updatedAt: string; items: CityEvent[] }; luoghi?: { updatedAt: string; places: Place[] } };
   let cache: Cache = {};
   try { cache = JSON.parse(fs.readFileSync(cacheFile, 'utf8')); } catch { /* prima volta */ }
   const saveCache = () => fs.writeFileSync(cacheFile, JSON.stringify(cache));
@@ -87,10 +94,24 @@ export function createCitta(opts: { dataDir: string; fetchImpl?: typeof fetch; a
 
   // ------------------------------------------------------------- ambiente (Comune)
   type Hit = { metadata: { id: number; classIdentifier: string; mainNodeId: number; published: string; name: Record<string, string> }; data: Record<string, Record<string, unknown>> };
+  const ENT: Record<string, string> = {
+    nbsp: ' ', amp: '&', quot: '"', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', ndash: '–', mdash: '—', hellip: '…', laquo: '«', raquo: '»',
+    agrave: 'à', egrave: 'è', eacute: 'é', igrave: 'ì', ograve: 'ò', ugrave: 'ù', Agrave: 'À', Egrave: 'È', Eacute: 'É', Ograve: 'Ò', Ugrave: 'Ù', deg: '°', euro: '€'
+  };
   const strip = (h: unknown) =>
     typeof h === 'string'
-      ? h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#039;|&rsquo;/g, '’').replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim()
+      ? h.replace(/<[^>]+>/g, ' ')
+          .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+          .replace(/&([a-zA-Z]+);?/g, (m, n) => ENT[n] ?? m)
+          .replace(/&#039;/g, '’')
+          .replace(/\s+/g, ' ')
+          .trim()
       : '';
+  /** "Teatro Nuovo, Viale della Libertà 74015 Martina Franca" → "Teatro Nuovo, Viale della Libertà" */
+  const cleanPlace = (s: string) => {
+    const p = s.replace(/[\s,–-]*74015\b.*$/i, '').replace(/[\s,–-]*Martina Franca\s*(\(TA\))?$/i, '').replace(/[\s,–-]+$/, '').trim();
+    return p && !/^martina franca$/i.test(p) ? p : undefined;
+  };
   async function loadAmbiente() {
     if (fresh(cache.ambiente?.updatedAt, AMBIENTE_TTL)) return cache.ambiente!;
     return once('ambiente', async () => {
@@ -126,6 +147,101 @@ export function createCitta(opts: { dataDir: string; fetchImpl?: typeof fetch; a
         console.warn('[citta] notizie ambiente non aggiornate:', (err as Error).message);
         return cache.ambiente ?? { updatedAt: '', items: [] };
       }
+    });
+  }
+
+  // ------------------------------------------------------------- tutti gli eventi in città (Comune), con coordinate
+  async function loadEventi() {
+    if (fresh(cache.eventi?.updatedAt, EVENTI_TTL)) return cache.eventi!;
+    return once('eventi', async () => {
+      try {
+        const q = 'classes [event] and calendar[time_interval] = [now,*] sort [published=>desc] limit 80';
+        const hits = (await fetchJson<{ searchHits: Hit[] }>(`${COMUNE}/api/opendata/v2/content/search/${encodeURIComponent(q)}`)).searchHits;
+        const now = Date.now();
+        const items: CityEvent[] = [];
+        for (const h of hits) {
+          const it = h.data['ita-IT'] ?? {};
+          const ti = (it.time_interval as { input?: { startDateTime?: string; endDateTime?: string } } | undefined)?.input;
+          const geo = it.geo as { address?: string; latitude?: string | number; longitude?: string | number } | undefined;
+          if (!ti?.startDateTime) continue;
+          const end = ti.endDateTime ?? ti.startDateTime;
+          if (Date.parse(end) < now) continue;
+          const lat = Number(geo?.latitude), lon = Number(geo?.longitude);
+          items.push({
+            id: h.metadata.id,
+            title: strip(it.event_title) || h.metadata.name['ita-IT'] || '',
+            abstract: strip(it.event_abstract || it.short_event_title).slice(0, 320),
+            start: ti.startDateTime,
+            end,
+            place: cleanPlace(strip(geo?.address)),
+            lat: Number.isFinite(lat) && lat ? lat : undefined,
+            lon: Number.isFinite(lon) && lon ? lon : undefined,
+            url: `${COMUNE}/content/view/full/${h.metadata.mainNodeId}`
+          });
+        }
+        // stesso titolo e stesse date = doppione
+        const seen = new Set<string>();
+        const unique = items.filter((e) => {
+          const k = `${e.title.toLowerCase()}|${e.start}|${e.end}`;
+          return seen.has(k) ? false : (seen.add(k), true);
+        });
+        items.length = 0;
+        items.push(...unique.sort((a, b) => a.start.localeCompare(b.start)));
+        cache.eventi = { updatedAt: new Date().toISOString(), items };
+        saveCache();
+        return cache.eventi;
+      } catch (err) {
+        console.warn('[citta] eventi non aggiornati:', (err as Error).message);
+        return cache.eventi ?? { updatedAt: '', items: [] };
+      }
+    });
+  }
+
+  // ------------------------------------------------------------- locali (OpenStreetMap, © contributori OSM, ODbL)
+  async function loadLuoghi() {
+    if (fresh(cache.luoghi?.updatedAt, LUOGHI_TTL)) return cache.luoghi!;
+    return once('luoghi', async () => {
+      const query =
+        '[out:json][timeout:60];area["name"="Martina Franca"]["admin_level"="8"]->.a;' +
+        '(nwr(area.a)["amenity"~"^(restaurant|fast_food|cafe|bar|pub|ice_cream|biergarten|cinema|theatre|nightclub|arts_centre)$"]["name"];);out center tags;';
+      type El = { type: string; id: number; lat?: number; lon?: number; center?: { lat: number; lon: number }; tags: Record<string, string> };
+      for (const endpoint of OVERPASS) {
+        try {
+          const r = await (opts.fetchImpl ?? fetch)(endpoint, {
+            method: 'POST',
+            headers: { 'user-agent': UA, 'content-type': 'application/x-www-form-urlencoded' },
+            body: 'data=' + encodeURIComponent(query),
+            signal: AbortSignal.timeout(90_000)
+          });
+          if (!r.ok) throw new Error(String(r.status));
+          const els = ((await r.json()) as { elements: El[] }).elements;
+          const places: Place[] = [];
+          for (const e of els) {
+            const c = e.center ?? (e.lat != null ? { lat: e.lat, lon: e.lon! } : null);
+            const k = PLACE_KIND[e.tags.amenity];
+            if (!c || !k) continue;
+            const t = e.tags;
+            const addr = [t['addr:street'], t['addr:housenumber']].filter(Boolean).join(' ');
+            places.push({
+              id: `${e.type[0]}${e.id}`, n: t.name, k, a: t.amenity, lat: +c.lat.toFixed(6), lon: +c.lon.toFixed(6),
+              ...(addr && { addr }),
+              ...(t.cuisine && { cu: t.cuisine }),
+              ...(t.opening_hours && { oh: t.opening_hours }),
+              ...((t.website || t['contact:website']) && { web: t.website || t['contact:website'] }),
+              ...((t.phone || t['contact:phone']) && { tel: t.phone || t['contact:phone'] })
+            });
+          }
+          if (places.length < 10) throw new Error('troppo pochi risultati');
+          places.sort((a, b) => a.n.localeCompare(b.n, 'it'));
+          cache.luoghi = { updatedAt: new Date().toISOString(), places };
+          saveCache();
+          return cache.luoghi;
+        } catch (err) {
+          console.warn(`[citta] locali da ${new URL(endpoint).host} non aggiornati:`, (err as Error).message);
+        }
+      }
+      if (cache.luoghi) return cache.luoghi;
+      return JSON.parse(fs.readFileSync(path.join(ROOT, '..', 'src', 'data', 'luoghi-snapshot.json'), 'utf8')) as { updatedAt: string; places: Place[] };
     });
   }
 
@@ -204,6 +320,8 @@ export function createCitta(opts: { dataDir: string; fetchImpl?: typeof fetch; a
     const p = url.pathname.slice('/api/citta/'.length);
     if (p === 'stats' && req.method === 'GET') return json(res, 200, await loadStats(), 3600), true;
     if (p === 'ambiente' && req.method === 'GET') return json(res, 200, await loadAmbiente(), 900), true;
+    if (p === 'eventi' && req.method === 'GET') return json(res, 200, await loadEventi(), 900), true;
+    if (p === 'luoghi' && req.method === 'GET') return json(res, 200, await loadLuoghi(), 3600), true;
     if (p === 'guida' && req.method === 'GET') return json(res, 200, { photo: !!client }), true;
     if (p === 'riconosci' && req.method === 'POST') {
       if (!client) return json(res, 503, { error: 'riconoscimento foto non attivo' }), true;
@@ -226,5 +344,5 @@ export function createCitta(opts: { dataDir: string; fetchImpl?: typeof fetch; a
     return true;
   }
 
-  return { handle, loadStats, loadAmbiente, photoEnabled: !!client };
+  return { handle, loadStats, loadAmbiente, loadEventi, loadLuoghi, photoEnabled: !!client };
 }

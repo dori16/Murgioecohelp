@@ -1,6 +1,7 @@
 /** Tipi e client della sezione "Città" (statistiche, ambiente, guida). Condiviso col server. */
 import { useEffect, useState } from 'react';
 import snapshot from '../data/stats-snapshot.json';
+import luoghiSnapshot from '../data/luoghi-snapshot.json';
 
 export interface StatsRow { m: number; rd: number; dif: number; ind: number; pc: number }
 export interface StatsData {
@@ -20,6 +21,22 @@ export interface AmbienteItem {
   place?: string;
   url: string;
 }
+
+/** Evento in città dal Comune (tutte le categorie), con coordinate quando ci sono. */
+export interface CityEvent {
+  id: number;
+  title: string;
+  abstract: string;
+  start: string;
+  end: string;
+  place?: string;
+  lat?: number;
+  lon?: number;
+  url: string;
+}
+export type PlaceKind = 'mangiare' | 'bere' | 'svago';
+/** Locale da OpenStreetMap: n nome, k categoria, a amenity OSM, cu cucina, oh orari (formato OSM). */
+export interface Place { id: string; n: string; k: PlaceKind; a: string; lat: number; lon: number; addr?: string; cu?: string; oh?: string; web?: string; tel?: string }
 
 export const ORP_URL = 'https://pugliacon.regione.puglia.it/orp/public/servizi/rsu-per-comune';
 export const COMUNE_AMBIENTE_URL = 'https://www.comune.martinafranca.ta.it/Argomenti/Gestione-dell-ambiente';
@@ -52,6 +69,11 @@ function useRemote<T>(url: string, cacheKey: string, fallback: T): { data: T; of
 export const useStats = () => useRemote<StatsData>('/api/citta/stats', 'murgio.citta.stats', SNAPSHOT);
 export const useAmbiente = () =>
   useRemote<{ updatedAt: string; items: AmbienteItem[] }>('/api/citta/ambiente', 'murgio.citta.ambiente', { updatedAt: '', items: [] });
+
+export const useEventi = () =>
+  useRemote<{ updatedAt: string; items: CityEvent[] }>('/api/citta/eventi', 'murgio.citta.eventi', { updatedAt: '', items: [] });
+export const useLuoghi = () =>
+  useRemote<{ updatedAt: string; places: Place[] }>('/api/citta/luoghi', 'murgio.citta.luoghi', luoghiSnapshot as { updatedAt: string; places: Place[] });
 
 /** Ultimo mese disponibile e confronto con lo stesso mese dell'anno prima. */
 export function latest(s: StatsData) {

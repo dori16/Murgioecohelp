@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { MercatoCard } from '../components/MercatoCard.tsx';
 import {
   ADVANCES, ADVANCE_LABEL, AREA_TYPE_LABEL, CATEGORIES, CATEGORY_META, PARKING_BAN_LABEL,
   areaIndex, eventTouches, formatSpan, formatStamp, norm, searchAreas,
@@ -182,7 +183,7 @@ function AreaPicker({ areas, chosen, onAdd, onClose }: { areas: Area[]; chosen: 
 
 // ---------------------------------------------------------------- vista
 
-export function EcoAlertView({ openId }: { openId?: string | null }) {
+export function EcoAlertView({ openId, onMarketMap }: { openId?: string | null; onMarketMap: () => void }) {
   const prefs = useEcoPrefs();
   const areas = useAreas();
   const idx = useMemo(() => areaIndex(areas), [areas]);
@@ -268,6 +269,8 @@ export function EcoAlertView({ openId }: { openId?: string | null }) {
         <h1 className="page-title">{t('Sosta')}</h1>
         <p className="page-sub">{t('EcoAlert · divieti temporanei di sosta a Martina Franca, solo da fonti ufficiali verificate')}</p>
       </div>
+
+      <MercatoCard onMap={onMarketMap} />
 
       {!prefs.intro && (
         <div className="glass card">
