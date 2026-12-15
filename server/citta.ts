@@ -198,8 +198,13 @@ export function createCitta(opts: { dataDir: string; fetchImpl?: typeof fetch; a
   }
 
   // ------------------------------------------------------------- locali (OpenStreetMap, © contributori OSM, ODbL)
+  let luoghiFailedAt = 0;
+  const luoghiFallback = () =>
+    cache.luoghi ?? (JSON.parse(fs.readFileSync(path.join(ROOT, '..', 'src', 'data', 'luoghi-snapshot.json'), 'utf8')) as { updatedAt: string; places: Place[] });
   async function loadLuoghi() {
     if (fresh(cache.luoghi?.updatedAt, LUOGHI_TTL)) return cache.luoghi!;
+    // Overpass è spesso sovraccarico: dopo un fallimento riprova tra 6 ore, intanto usa l'ultima copia
+    if (Date.now() - luoghiFailedAt < 6 * 3600_000) return luoghiFallback();
     return once('luoghi', async () => {
       const query =
         '[out:json][timeout:60];area["name"="Martina Franca"]["admin_level"="8"]->.a;' +
@@ -240,8 +245,8 @@ export function createCitta(opts: { dataDir: string; fetchImpl?: typeof fetch; a
           console.warn(`[citta] locali da ${new URL(endpoint).host} non aggiornati:`, (err as Error).message);
         }
       }
-      if (cache.luoghi) return cache.luoghi;
-      return JSON.parse(fs.readFileSync(path.join(ROOT, '..', 'src', 'data', 'luoghi-snapshot.json'), 'utf8')) as { updatedAt: string; places: Place[] };
+      luoghiFailedAt = Date.now();
+      return luoghiFallback();
     });
   }
 
